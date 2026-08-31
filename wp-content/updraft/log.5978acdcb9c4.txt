@@ -1,0 +1,1465 @@
+0000.001 (0) Opened log file at time: Mon, 17 Aug 2026 11:14:52 +0000 on http://192.168.1.104/Zealver_website
+0000.052 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0.2 PHP: 8.2.12 (apache2handler, Windows NT DESKTOP-2BFO9BO 10.0 build 19045 (Windows 10) AMD64) MySQL: 10.4.32-MariaDB (max packet size=1048576) WPLANG: en_US Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 safe_mode: 0 max_execution_time: 900 memory_limit: 4048M (used: 118.4M | 122M) multisite: N openssl: OpenSSL 3.0.11 19 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.089 (0) Free space on disk containing Updraft's temporary directory: 186026.9 MB
+0000.157 (0) Tasks: Backup files: 1 (schedule: weekly) Backup DB:  (schedule: weekly)
+0000.209 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.822 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1759306584, seconds_ago=27658708)
+0000.962 (0) Set semaphore last lock (fd) time to 2026-08-17 11:14:53
+0001.014 (0) Semaphore lock (fd) complete
+0001.178 (0) Backup run: resumption=0, nonce=5978acdcb9c4, file_nonce=5978acdcb9c4 begun at=1786965292 (1s ago), job type=backup
+0001.236 (0) Scheduling a resumption (1) after 300 seconds (1786965593) in case this run gets aborted
+0001.506 (0) Checking if we have a zip executable available
+0001.653 (0) Creation of backups of directories: beginning
+0001.892 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0012.717 (0) Total entities for the zip file: 3473 directories, 18238 files (0 skipped as non-modified), 306.3 MB
+0012.852 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0013.518 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 100 files added (on-disk size: 628.9 KB)
+0013.697 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 200 files added (on-disk size: 628.9 KB)
+0013.758 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 300 files added (on-disk size: 628.9 KB)
+0013.810 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 400 files added (on-disk size: 628.9 KB)
+0013.871 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 500 files added (on-disk size: 628.9 KB)
+0013.959 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 600 files added (on-disk size: 628.9 KB)
+0014.060 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 700 files added (on-disk size: 628.9 KB)
+0014.211 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 800 files added (on-disk size: 628.9 KB)
+0014.299 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 900 files added (on-disk size: 628.9 KB)
+0014.406 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1000 files added (on-disk size: 628.9 KB)
+0014.534 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (17.1 MB, 18238 files batched, 1001 (1002) added so far); re-opening (prior size: 628.9 KB)
+0042.362 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1100 files added (on-disk size: 6521.5 KB)
+0042.450 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1200 files added (on-disk size: 6521.5 KB)
+0042.512 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1300 files added (on-disk size: 6521.5 KB)
+0042.614 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1400 files added (on-disk size: 6521.5 KB)
+0042.670 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1500 files added (on-disk size: 6521.5 KB)
+0042.726 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1600 files added (on-disk size: 6521.5 KB)
+0042.811 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1700 files added (on-disk size: 6521.5 KB)
+0042.857 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.2 MB, 18238 files batched, 710 (1712) added so far); re-opening (prior size: 6521.5 KB)
+0069.091 (0) A useful amount of data was added after this amount of zip processing: 27.3 s (normalised: 27.1 s, rate: 945.3 KB/s)
+0069.285 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1800 files added (on-disk size: 13435 KB)
+0069.341 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 1900 files added (on-disk size: 13435 KB)
+0069.418 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2000 files added (on-disk size: 13435 KB)
+0069.517 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2100 files added (on-disk size: 13435 KB)
+0069.642 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25 MB, 18238 files batched, 425 (2137) added so far); re-opening (prior size: 13435 KB)
+0087.291 (0) A useful amount of data was added after this amount of zip processing: 18.5 s (normalised: 18.5 s, rate: 1380.6 KB/s)
+0087.462 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2200 files added (on-disk size: 19331.8 KB)
+0087.542 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2300 files added (on-disk size: 19331.8 KB)
+0087.617 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2400 files added (on-disk size: 19331.8 KB)
+0087.697 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2500 files added (on-disk size: 19331.8 KB)
+0087.760 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2600 files added (on-disk size: 19331.8 KB)
+0087.837 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2700 files added (on-disk size: 19331.8 KB)
+0087.904 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2800 files added (on-disk size: 19331.8 KB)
+0087.954 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 2900 files added (on-disk size: 19331.8 KB)
+0088.021 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3000 files added (on-disk size: 19331.8 KB)
+0088.124 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3100 files added (on-disk size: 19331.8 KB)
+0088.308 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (14.3 MB, 18238 files batched, 1001 (3138) added so far); re-opening (prior size: 19331.8 KB)
+0112.127 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3200 files added (on-disk size: 24566.9 KB)
+0112.219 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3300 files added (on-disk size: 24566.9 KB)
+0112.323 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3400 files added (on-disk size: 24566.9 KB)
+0112.462 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3500 files added (on-disk size: 24566.9 KB)
+0112.546 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3600 files added (on-disk size: 24566.9 KB)
+0112.624 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3700 files added (on-disk size: 24566.9 KB)
+0112.693 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3800 files added (on-disk size: 24566.9 KB)
+0112.758 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 3900 files added (on-disk size: 24566.9 KB)
+0112.829 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4000 files added (on-disk size: 24566.9 KB)
+0112.945 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4100 files added (on-disk size: 24566.9 KB)
+0113.012 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (10.7 MB, 18238 files batched, 1001 (4139) added so far); re-opening (prior size: 24566.9 KB)
+0145.761 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4200 files added (on-disk size: 28096.9 KB)
+0145.863 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4300 files added (on-disk size: 28096.9 KB)
+0145.946 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4400 files added (on-disk size: 28096.9 KB)
+0146.012 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4500 files added (on-disk size: 28096.9 KB)
+0146.111 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4600 files added (on-disk size: 28096.9 KB)
+0146.190 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4700 files added (on-disk size: 28096.9 KB)
+0146.274 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4800 files added (on-disk size: 28096.9 KB)
+0146.428 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 4900 files added (on-disk size: 28096.9 KB)
+0146.541 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5000 files added (on-disk size: 28096.9 KB)
+0146.672 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5100 files added (on-disk size: 28096.9 KB)
+0146.745 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (9.7 MB, 18238 files batched, 1001 (5140) added so far); re-opening (prior size: 28096.9 KB)
+0172.962 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5200 files added (on-disk size: 30600.2 KB)
+0173.057 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5300 files added (on-disk size: 30600.2 KB)
+0173.133 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5400 files added (on-disk size: 30600.2 KB)
+0173.222 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5500 files added (on-disk size: 30600.2 KB)
+0173.318 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5600 files added (on-disk size: 30600.2 KB)
+0173.405 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5700 files added (on-disk size: 30600.2 KB)
+0173.462 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5800 files added (on-disk size: 30600.2 KB)
+0173.532 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 5900 files added (on-disk size: 30600.2 KB)
+0173.601 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6000 files added (on-disk size: 30600.2 KB)
+0173.679 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6100 files added (on-disk size: 30600.2 KB)
+0173.753 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (20.9 MB, 18238 files batched, 1001 (6141) added so far); re-opening (prior size: 30600.2 KB)
+0219.015 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6200 files added (on-disk size: 36502.6 KB)
+0219.090 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6300 files added (on-disk size: 36502.6 KB)
+0219.173 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6400 files added (on-disk size: 36502.6 KB)
+0219.237 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6500 files added (on-disk size: 36502.6 KB)
+0219.338 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6600 files added (on-disk size: 36502.6 KB)
+0219.417 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6700 files added (on-disk size: 36502.6 KB)
+0219.483 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6800 files added (on-disk size: 36502.6 KB)
+0219.571 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 6900 files added (on-disk size: 36502.6 KB)
+0219.650 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7000 files added (on-disk size: 36502.6 KB)
+0219.716 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7100 files added (on-disk size: 36502.6 KB)
+0219.765 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4.4 MB, 18238 files batched, 1001 (7142) added so far); re-opening (prior size: 36502.6 KB)
+0269.745 (0) The scheduled resumption is within 45 seconds - will reschedule
+0270.602 (0) Rescheduling resumption 1: moving to 345 seconds from now (1786965907)
+0271.657 (0) To decrease the likelihood of overlaps, increasing resumption interval to: 300 + 45 = 345
+0271.995 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7200 files added (on-disk size: 38140 KB)
+0272.592 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7300 files added (on-disk size: 38140 KB)
+0272.976 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7400 files added (on-disk size: 38140 KB)
+0273.348 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7500 files added (on-disk size: 38140 KB)
+0273.803 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7600 files added (on-disk size: 38140 KB)
+0274.205 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7700 files added (on-disk size: 38140 KB)
+0274.646 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7800 files added (on-disk size: 38140 KB)
+0274.995 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (16.2 MB, 659 (7801) files added so far); re-opening (prior size: 38140 KB)
+0356.243 (0) The time we have been running (355.8) is approaching the resumption interval (345) - increasing resumption interval to 386
+0356.505 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 7900 files added (on-disk size: 42137.2 KB)
+0356.618 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8000 files added (on-disk size: 42137.2 KB)
+0356.692 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8100 files added (on-disk size: 42137.2 KB)
+0356.779 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8200 files added (on-disk size: 42137.2 KB)
+0356.908 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8300 files added (on-disk size: 42137.2 KB)
+0357.029 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8400 files added (on-disk size: 42137.2 KB)
+0357.185 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8500 files added (on-disk size: 42137.2 KB)
+0357.288 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8600 files added (on-disk size: 42137.2 KB)
+0357.528 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8700 files added (on-disk size: 42137.2 KB)
+0357.664 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8800 files added (on-disk size: 42137.2 KB)
+0357.692 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (19.2 MB, 18238 files batched, 1001 (8802) added so far); re-opening (prior size: 42137.2 KB)
+0428.440 (0) The time we have been running (427.5) is approaching the resumption interval (386) - increasing resumption interval to 458
+0429.086 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 8900 files added (on-disk size: 47103.6 KB)
+0429.616 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9000 files added (on-disk size: 47103.6 KB)
+0430.201 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9100 files added (on-disk size: 47103.6 KB)
+0431.180 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9200 files added (on-disk size: 47103.6 KB)
+0431.751 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (13 MB, 399 (9201) files added so far); re-opening (prior size: 47103.6 KB)
+0486.836 (0) The time we have been running (486.1) is approaching the resumption interval (458) - increasing resumption interval to 517
+0487.328 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9300 files added (on-disk size: 51538.4 KB)
+0487.592 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9400 files added (on-disk size: 51538.4 KB)
+0487.982 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9500 files added (on-disk size: 51538.4 KB)
+0488.444 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9600 files added (on-disk size: 51538.4 KB)
+0488.889 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9700 files added (on-disk size: 51538.4 KB)
+0489.438 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9800 files added (on-disk size: 51538.4 KB)
+0489.791 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (10.7 MB, 668 (9869) files added so far); re-opening (prior size: 51538.4 KB)
+0548.435 (0) The time we have been running (547.2) is approaching the resumption interval (517) - increasing resumption interval to 578
+0549.572 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 9900 files added (on-disk size: 55269.5 KB)
+0549.923 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10000 files added (on-disk size: 55269.5 KB)
+0550.353 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10100 files added (on-disk size: 55269.5 KB)
+0550.864 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10200 files added (on-disk size: 55269.5 KB)
+0551.627 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10300 files added (on-disk size: 55269.5 KB)
+0551.762 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (5.8 MB, 432 (10301) files added so far); re-opening (prior size: 55269.5 KB)
+0638.072 (0) The time we have been running (636.5) is approaching the resumption interval (578) - increasing resumption interval to 667
+0640.814 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10400 files added (on-disk size: 56851.5 KB)
+0641.891 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (2.3 MB, 126 (10427) files added so far); re-opening (prior size: 56851.5 KB)
+0683.601 (0) The time we have been running (682.5) is approaching the resumption interval (667) - increasing resumption interval to 713
+0684.320 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10500 files added (on-disk size: 57385.9 KB)
+0685.513 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10600 files added (on-disk size: 57385.9 KB)
+0686.680 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10700 files added (on-disk size: 57385.9 KB)
+0687.023 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (6.1 MB, 274 (10701) files added so far); re-opening (prior size: 57385.9 KB)
+0761.708 (1) Opened log file at time: Mon, 17 Aug 2026 11:27:33 +0000 on http://192.168.1.104/Zealver_website
+0762.249 (1) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0.2 PHP: 8.2.12 (apache2handler, Windows NT DESKTOP-2BFO9BO 10.0 build 19045 (Windows 10) AMD64) MySQL: 10.4.32-MariaDB (max packet size=1048576) WPLANG: en_US Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 safe_mode: 0 max_execution_time: 900 memory_limit: 4048M (used: 112.6M | 116M) multisite: N openssl: OpenSSL 3.0.11 19 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0762.525 (1) Free space on disk containing Updraft's temporary directory: 185969.8 MB
+0762.630 (0) The time we have been running (761.7) is approaching the resumption interval (713) - increasing resumption interval to 792
+0762.948 (1) Requesting backup semaphore lock (udp_backupjob_5978acdcb9c4)
+0763.517 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10800 files added (on-disk size: 58521.1 KB)
+0764.238 (1) [Debug] Lock option (updraft_lock_udp_backupjob_5978acdcb9c4, 6z67J4d_options) was created in the database
+0764.551 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 10900 files added (on-disk size: 58521.1 KB)
+0764.616 (1) [Info] Lock (updraft_lock_udp_backupjob_5978acdcb9c4, 6z67J4d_options) acquired after initialising the database
+0764.925 (1) Backup run: resumption=1, nonce=5978acdcb9c4, file_nonce=5978acdcb9c4 begun at=1786965292 (765s ago), job type=backup, previous check-in=682.49s
+0765.023 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11000 files added (on-disk size: 58521.1 KB)
+0765.124 (1) Scheduling a resumption (2) after 713 seconds (1786966770) in case this run gets aborted
+0765.578 (1) Checking if we have a zip executable available
+0765.768 (1) Creation of backups of directories: had begun; will resume
+0765.768 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (7.6 MB, 364 (11065) files added so far); re-opening (prior size: 58521.1 KB)
+0766.108 (1) Beginning creation of dump of plugins (split every: 400 MB)
+0766.385 (1) Terminate: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp exists with activity within the last 30 seconds (time_mod=1786966058, time_now=1786966058, diff=0, size=58521.1KB). This likely means that another UpdraftPlus run is at work; so we will exit.
+0767.130 (1) Rescheduling resumption 2: moving to 600 seconds from now (1786966659)
+0767.800 (1) To decrease the likelihood of overlaps, increasing resumption interval to: 713 + 120 = 833
+0803.438 (0) The time we have been running (803.1) is approaching the resumption interval (792) - increasing resumption interval to 834
+0803.773 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11100 files added (on-disk size: 60106.3 KB)
+0803.880 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11200 files added (on-disk size: 60106.3 KB)
+0804.160 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11300 files added (on-disk size: 60106.3 KB)
+0804.420 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11400 files added (on-disk size: 60106.3 KB)
+0804.709 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11500 files added (on-disk size: 60106.3 KB)
+0804.917 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11600 files added (on-disk size: 60106.3 KB)
+0805.171 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11700 files added (on-disk size: 60106.3 KB)
+0805.704 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11800 files added (on-disk size: 60106.3 KB)
+0805.791 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (23.7 MB, 736 (11801) files added so far); re-opening (prior size: 60106.3 KB)
+0844.318 (0) The time we have been running (843.9) is approaching the resumption interval (834) - increasing resumption interval to 874
+0844.633 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 11900 files added (on-disk size: 67586.8 KB)
+0845.055 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12000 files added (on-disk size: 67586.8 KB)
+0845.228 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12100 files added (on-disk size: 67586.8 KB)
+0845.504 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12200 files added (on-disk size: 67586.8 KB)
+0845.674 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12300 files added (on-disk size: 67586.8 KB)
+0845.764 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12400 files added (on-disk size: 67586.8 KB)
+0845.905 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12500 files added (on-disk size: 67586.8 KB)
+0846.048 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12600 files added (on-disk size: 67586.8 KB)
+0846.246 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12700 files added (on-disk size: 67586.8 KB)
+0846.502 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12800 files added (on-disk size: 67586.8 KB)
+0846.565 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.3 MB, 18238 files batched, 1001 (12802) added so far); re-opening (prior size: 67586.8 KB)
+0879.663 (0) The time we have been running (879.4) is approaching the resumption interval (874) - increasing resumption interval to 910
+0879.950 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 12900 files added (on-disk size: 72640.7 KB)
+0880.073 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13000 files added (on-disk size: 72640.7 KB)
+0880.183 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13100 files added (on-disk size: 72640.7 KB)
+0880.343 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13200 files added (on-disk size: 72640.7 KB)
+0880.444 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13300 files added (on-disk size: 72640.7 KB)
+0880.836 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13400 files added (on-disk size: 72640.7 KB)
+0881.064 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13500 files added (on-disk size: 72640.7 KB)
+0881.189 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13600 files added (on-disk size: 72640.7 KB)
+0881.267 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13700 files added (on-disk size: 72640.7 KB)
+0881.362 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13800 files added (on-disk size: 72640.7 KB)
+0881.428 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (23.3 MB, 18238 files batched, 1001 (13803) added so far); re-opening (prior size: 72640.7 KB)
+0921.088 (0) The time we have been running (920.8) is approaching the resumption interval (910) - increasing resumption interval to 951
+0921.602 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 13900 files added (on-disk size: 82711.3 KB)
+0922.053 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14000 files added (on-disk size: 82711.3 KB)
+0922.356 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14100 files added (on-disk size: 82711.3 KB)
+0922.783 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14200 files added (on-disk size: 82711.3 KB)
+0923.404 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14300 files added (on-disk size: 82711.3 KB)
+0923.882 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (4 MB, 533 (14336) files added so far); re-opening (prior size: 82711.3 KB)
+0946.312 (0) The time we have been running (946.1) is approaching the resumption interval (951) - increasing resumption interval to 977
+0946.728 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14400 files added (on-disk size: 84226.4 KB)
+0946.826 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14500 files added (on-disk size: 84226.4 KB)
+0947.030 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14600 files added (on-disk size: 84226.4 KB)
+0947.291 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14700 files added (on-disk size: 84226.4 KB)
+0947.531 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14800 files added (on-disk size: 84226.4 KB)
+0947.716 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 14900 files added (on-disk size: 84226.4 KB)
+0947.960 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15000 files added (on-disk size: 84226.4 KB)
+0948.029 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15100 files added (on-disk size: 84226.4 KB)
+0948.109 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15200 files added (on-disk size: 84226.4 KB)
+0948.342 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15300 files added (on-disk size: 84226.4 KB)
+0948.430 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (10.4 MB, 18238 files batched, 1001 (15337) added so far); re-opening (prior size: 84226.4 KB)
+0969.411 (0) The time we have been running (969.2) is approaching the resumption interval (977) - increasing resumption interval to 1000
+0969.794 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15400 files added (on-disk size: 87334 KB)
+0970.187 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15500 files added (on-disk size: 87334 KB)
+0970.621 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15600 files added (on-disk size: 87334 KB)
+0970.969 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15700 files added (on-disk size: 87334 KB)
+0972.049 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (1.5 MB, 364 (15701) files added so far); re-opening (prior size: 87334 KB)
+0989.335 (0) The time we have been running (989.2) is approaching the resumption interval (1000) - increasing resumption interval to 1020
+0989.620 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15800 files added (on-disk size: 87783.7 KB)
+0989.835 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 15900 files added (on-disk size: 87783.7 KB)
+0990.055 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16000 files added (on-disk size: 87783.7 KB)
+0990.369 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16100 files added (on-disk size: 87783.7 KB)
+0990.540 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16200 files added (on-disk size: 87783.7 KB)
+0990.756 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16300 files added (on-disk size: 87783.7 KB)
+0990.970 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16400 files added (on-disk size: 87783.7 KB)
+0991.179 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16500 files added (on-disk size: 87783.7 KB)
+0991.451 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16600 files added (on-disk size: 87783.7 KB)
+0991.559 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16700 files added (on-disk size: 87783.7 KB)
+0991.604 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (8.8 MB, 18238 files batched, 1001 (16702) added so far); re-opening (prior size: 87783.7 KB)
+1034.475 (0) The time we have been running (1034.3) is approaching the resumption interval (1020) - increasing resumption interval to 1065
+1034.786 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16800 files added (on-disk size: 91768.1 KB)
+1035.021 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 16900 files added (on-disk size: 91768.1 KB)
+1035.121 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17000 files added (on-disk size: 91768.1 KB)
+1035.200 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17100 files added (on-disk size: 91768.1 KB)
+1035.347 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17200 files added (on-disk size: 91768.1 KB)
+1035.717 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17300 files added (on-disk size: 91768.1 KB)
+1035.812 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17400 files added (on-disk size: 91768.1 KB)
+1035.897 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17500 files added (on-disk size: 91768.1 KB)
+1035.982 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17600 files added (on-disk size: 91768.1 KB)
+1036.107 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17700 files added (on-disk size: 91768.1 KB)
+1036.143 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.5 MB, 18238 files batched, 1001 (17703) added so far); re-opening (prior size: 91768.1 KB)
+1063.573 (0) The time we have been running (1063.5) is approaching the resumption interval (1065) - increasing resumption interval to 1094
+1063.859 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17800 files added (on-disk size: 98952 KB)
+1064.242 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 17900 files added (on-disk size: 98952 KB)
+1064.368 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 18000 files added (on-disk size: 98952 KB)
+1064.478 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 18100 files added (on-disk size: 98952 KB)
+1064.580 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.tmp: 18200 files added (on-disk size: 98952 KB)
+1077.431 (0) The time we have been running (1077.3) is approaching the resumption interval (1094) - increasing resumption interval to 1108
+1077.888 (0) Creating zip file manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.list-temp.tmp)
+1078.019 (0) Successfully created zip file manifest (size: 1661511)
+1079.081 (0) Created plugins zip (0) - 99783.2 KB in 1077.1 s (92.6 KB/s) (sha1: fdd474afe82e25c165f081fbd357babae3489444, sha256: 8a04865a768fca92af0c94a5f4dc04574b5ffba2dbb4367ea0382682cbc1151d)
+1079.290 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+1079.320 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+1083.240 (0) Google Drive: quota usage: used=8917 MB, total=15360 MB, available=6443 MB
+1083.280 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+1085.947 (0) The time we have been running (1085.9) is approaching the resumption interval (1108) - increasing resumption interval to 1116
+1086.081 (0) Googledrive chunked upload: 1 % uploaded (1048576)
+1087.473 (0) The time we have been running (1087.3) is approaching the resumption interval (1116) - increasing resumption interval to 1118
+1087.540 (0) Googledrive chunked upload: 2.1 % uploaded (2097152 - increasing chunk size to 2048 KB - memory usage: 124.2 / 130)
+1089.348 (0) The time we have been running (1089.2) is approaching the resumption interval (1118) - increasing resumption interval to 1120
+1089.430 (0) Googledrive chunked upload: 4.1 % uploaded (4194304 - increasing chunk size to 4096 KB - memory usage: 124.2 / 130)
+1091.688 (0) The time we have been running (1091.6) is approaching the resumption interval (1120) - increasing resumption interval to 1122
+1091.738 (0) Googledrive chunked upload: 8.2 % uploaded (8388608 - increasing chunk size to 8192 KB - memory usage: 124.2 / 130)
+1094.738 (0) The time we have been running (1094.6) is approaching the resumption interval (1122) - increasing resumption interval to 1125
+1094.864 (0) Googledrive chunked upload: 16.4 % uploaded (16777216)
+1097.864 (0) The time we have been running (1097.8) is approaching the resumption interval (1125) - increasing resumption interval to 1128
+1097.931 (0) Googledrive chunked upload: 24.6 % uploaded (25165824)
+1100.788 (0) The time we have been running (1100.7) is approaching the resumption interval (1128) - increasing resumption interval to 1131
+1100.829 (0) Googledrive chunked upload: 32.8 % uploaded (33554432)
+1104.404 (0) The time we have been running (1104.3) is approaching the resumption interval (1131) - increasing resumption interval to 1135
+1104.480 (0) Googledrive chunked upload: 41 % uploaded (41943040)
+1107.297 (0) The time we have been running (1107.2) is approaching the resumption interval (1135) - increasing resumption interval to 1138
+1107.355 (0) Googledrive chunked upload: 49.3 % uploaded (50331648)
+1110.170 (0) The time we have been running (1110.1) is approaching the resumption interval (1138) - increasing resumption interval to 1141
+1110.221 (0) Googledrive chunked upload: 57.5 % uploaded (58720256)
+1113.064 (0) The time we have been running (1113) is approaching the resumption interval (1141) - increasing resumption interval to 1143
+1113.114 (0) Googledrive chunked upload: 65.7 % uploaded (67108864)
+1115.978 (0) The time we have been running (1115.9) is approaching the resumption interval (1143) - increasing resumption interval to 1146
+1116.037 (0) Googledrive chunked upload: 73.9 % uploaded (75497472)
+1119.230 (0) The time we have been running (1119.1) is approaching the resumption interval (1146) - increasing resumption interval to 1150
+1119.395 (0) Googledrive chunked upload: 82.1 % uploaded (83886080)
+1122.397 (0) The time we have been running (1122.2) is approaching the resumption interval (1150) - increasing resumption interval to 1153
+1122.480 (0) Googledrive chunked upload: 90.3 % uploaded (92274688)
+1125.370 (0) The time we have been running (1125.3) is approaching the resumption interval (1153) - increasing resumption interval to 1156
+1125.428 (0) Googledrive chunked upload: 98.5 % uploaded (100663296)
+1128.403 (0) The time we have been running (1128.3) is approaching the resumption interval (1156) - increasing resumption interval to 1159
+1128.490 (0) Googledrive chunked upload: 100 % uploaded (100663296)
+1128.579 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip uploaded in 45.27 seconds
+1128.658 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip
+1128.771 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip: OK
+1129.070 (0) Beginning creation of dump of themes (split every: 400 MB)
+1129.786 (0) Total entities for the zip file: 101 directories, 474 files (0 skipped as non-modified), 23.3 MB
+1129.859 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+1129.918 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+1129.978 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+1130.026 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+1156.443 (0) The time we have been running (1155.7) is approaching the resumption interval (1159) - increasing resumption interval to 1186
+1156.657 (0) Creating zip file manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip.list-temp.tmp)
+1156.810 (0) Successfully created zip file manifest (size: 32199)
+1157.492 (0) Created themes zip (0) - 13356.3 KB in 28.2 s (474.2 KB/s) (sha1: c2d4ad14398af108a0ba5db2f8cca6b2fa80cb4e, sha256: 29606708b22be0a22044aae12858b124e26c6eb708e7c94bbc8aca03fa007ccf)
+1157.727 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+1157.810 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+1158.743 (0) Google Drive: quota usage: used=9014.4 MB, total=15360 MB, available=6345.6 MB
+1158.916 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+1162.992 (0) The time we have been running (1162.6) is approaching the resumption interval (1186) - increasing resumption interval to 1193
+1163.394 (0) Googledrive chunked upload: 7.7 % uploaded (1048576)
+1165.984 (0) The time we have been running (1165.4) is approaching the resumption interval (1193) - increasing resumption interval to 1196
+1166.589 (0) Googledrive chunked upload: 15.3 % uploaded (2097152 - increasing chunk size to 2048 KB - memory usage: 121.1 / 128)
+1171.405 (0) The time we have been running (1168.7) is approaching the resumption interval (1196) - increasing resumption interval to 1199
+1172.118 (0) Googledrive chunked upload: 30.7 % uploaded (4194304 - increasing chunk size to 4096 KB - memory usage: 121.1 / 128)
+1176.305 (0) The time we have been running (1175.5) is approaching the resumption interval (1199) - increasing resumption interval to 1206
+1176.759 (0) Googledrive chunked upload: 61.3 % uploaded (8388608)
+1180.412 (0) The time we have been running (1180) is approaching the resumption interval (1206) - increasing resumption interval to 1210
+1180.641 (0) Googledrive chunked upload: 92 % uploaded (12582912 - increasing chunk size to 8192 KB - memory usage: 121.1 / 128)
+1184.009 (0) The time we have been running (1183.6) is approaching the resumption interval (1210) - increasing resumption interval to 1214
+1184.184 (0) Googledrive chunked upload: 100 % uploaded (12582912)
+1184.446 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip uploaded in 25.34 seconds
+1184.550 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip
+1184.739 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip: OK
+1184.938 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots
+1184.968 (0) Looking for candidates to backup in: D:\xammp_v8.2.12\htdocs\Zealver-Life-WP\Zealver_website/wp-content/uploads
+1185.030 (0) finding files: .htaccess: adding to list (1)
+1185.087 (0) finding files: 2018: adding to list (2)
+1185.159 (0) finding files: 2019: adding to list (3)
+1185.330 (0) finding files: 2021: adding to list (4)
+1185.379 (0) finding files: 2022: adding to list (5)
+1185.408 (0) finding files: 2023: adding to list (6)
+1185.451 (0) finding files: 2024: adding to list (7)
+1185.513 (0) finding files: 2025: adding to list (8)
+1185.591 (0) finding files: 2026: adding to list (9)
+1185.659 (0) finding files: cfdb7_uploads: adding to list (10)
+1185.713 (0) finding files: custom-backups: skipping: excluded by options (glob)
+1185.771 (0) finding files: custom-css-js: adding to list (11)
+1185.822 (0) finding files: elementor: adding to list (12)
+1185.900 (0) finding files: essential-addons-elementor: adding to list (13)
+1185.929 (0) finding files: forminator: adding to list (14)
+1185.984 (0) finding files: index.php: adding to list (15)
+1186.054 (0) finding files: premium-addons-elementor: adding to list (16)
+1186.131 (0) finding files: sb-instagram-feed-images: adding to list (17)
+1186.183 (0) finding files: smush-2d352a51f1a27e1a845e.log: adding to list (18)
+1186.255 (0) finding files: tlp-team: adding to list (19)
+1186.363 (0) finding files: visual-portfolio: adding to list (20)
+1186.413 (0) finding files: woocommerce-placeholder-100x100.png: adding to list (21)
+1186.458 (0) finding files: woocommerce-placeholder-1024x1024.png: adding to list (22)
+1186.517 (0) finding files: woocommerce-placeholder-150x150.png: adding to list (23)
+1186.575 (0) finding files: woocommerce-placeholder-300x300.png: adding to list (24)
+1186.675 (0) finding files: woocommerce-placeholder-360x340.png: adding to list (25)
+1186.725 (0) finding files: woocommerce-placeholder-370x270.png: adding to list (26)
+1186.829 (0) finding files: woocommerce-placeholder-450x450.png: adding to list (27)
+1186.937 (0) finding files: woocommerce-placeholder-550x380.png: adding to list (28)
+1187.004 (0) finding files: woocommerce-placeholder-600x600.png: adding to list (29)
+1187.071 (0) finding files: woocommerce-placeholder-750x350.png: adding to list (30)
+1187.121 (0) finding files: woocommerce-placeholder-750x750.png: adding to list (31)
+1187.166 (0) finding files: woocommerce-placeholder-768x768.png: adding to list (32)
+1187.217 (0) finding files: woocommerce-placeholder.png: adding to list (33)
+1187.266 (0) finding files: wp-file-manager-pro: adding to list (34)
+1187.325 (0) finding files: wp-migrate-db: adding to list (35)
+1187.409 (0) finding files: wpallexport: adding to list (36)
+1187.467 (0) finding files: wpallimport: adding to list (37)
+1187.541 (0) finding files: wpcf7_uploads: adding to list (38)
+1187.601 (0) finding files: wpcode: adding to list (39)
+1187.650 (0) finding files: wpforms: adding to list (40)
+1187.708 (0) finding files: wpo-plugins-tables-list.json: adding to list (41)
+1187.754 (0) Beginning creation of dump of uploads (split every: 400 MB)
+1200.162 (0) Total entities for the zip file: 108 directories, 7991 files (0 skipped as non-modified), 892.9 MB
+1200.264 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+1200.566 (0) The time we have been running (1200.3) is approaching the resumption interval (1214) - increasing resumption interval to 1231
+1200.785 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 100 files added (on-disk size: 13.2 KB)
+1200.899 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 200 files added (on-disk size: 13.2 KB)
+1200.975 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 300 files added (on-disk size: 13.2 KB)
+1201.041 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 400 files added (on-disk size: 13.2 KB)
+1201.166 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.1 MB, 7991 files batched, 414 (415) added so far); re-opening (prior size: 13.2 KB)
+1222.597 (0) The time we have been running (1222.3) is approaching the resumption interval (1231) - increasing resumption interval to 1253
+1222.756 (0) A useful amount of data was added after this amount of zip processing: 23 s (normalised: 22.9 s, rate: 1115.6 KB/s)
+1223.028 (0) Performance is good - will increase the amount of data we attempt to batch (time=23.009912967682, normalised_time=22.946272040987, max_time=1222.9566719532, data points known=1, old_max_bytes=26214400, new_max_bytes=209715200)
+1223.403 (0) The time we have been running (1223.1) is approaching the resumption interval (1253) - increasing resumption interval to 1254
+1223.642 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 500 files added (on-disk size: 25744.8 KB)
+1223.732 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 600 files added (on-disk size: 25744.8 KB)
+1223.805 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 700 files added (on-disk size: 25744.8 KB)
+1223.880 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 800 files added (on-disk size: 25744.8 KB)
+1223.945 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 900 files added (on-disk size: 25744.8 KB)
+1224.088 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1000 files added (on-disk size: 25744.8 KB)
+1224.206 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1100 files added (on-disk size: 25744.8 KB)
+1224.307 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1200 files added (on-disk size: 25744.8 KB)
+1224.513 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1300 files added (on-disk size: 25744.8 KB)
+1224.766 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1400 files added (on-disk size: 25744.8 KB)
+1224.842 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (51.2 MB, 7991 files batched, 1001 (1416) added so far); re-opening (prior size: 25744.8 KB)
+1301.723 (0) The time we have been running (1301.4) is approaching the resumption interval (1254) - increasing resumption interval to 1332
+1302.085 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1500 files added (on-disk size: 78270 KB)
+1302.316 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1600 files added (on-disk size: 78270 KB)
+1302.462 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1700 files added (on-disk size: 78270 KB)
+1302.557 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1800 files added (on-disk size: 78270 KB)
+1302.664 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 1900 files added (on-disk size: 78270 KB)
+1302.747 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2000 files added (on-disk size: 78270 KB)
+1302.830 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2100 files added (on-disk size: 78270 KB)
+1302.923 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2200 files added (on-disk size: 78270 KB)
+1302.999 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2300 files added (on-disk size: 78270 KB)
+1303.076 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2400 files added (on-disk size: 78270 KB)
+1303.492 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (63.5 MB, 7991 files batched, 1001 (2417) added so far); re-opening (prior size: 78270 KB)
+1366.424 (0) The time we have been running (1366.1) is approaching the resumption interval (1332) - increasing resumption interval to 1397
+1366.762 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2500 files added (on-disk size: 143400.9 KB)
+1367.062 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2600 files added (on-disk size: 143400.9 KB)
+1367.173 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2700 files added (on-disk size: 143400.9 KB)
+1367.264 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2800 files added (on-disk size: 143400.9 KB)
+1367.427 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 2900 files added (on-disk size: 143400.9 KB)
+1367.594 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3000 files added (on-disk size: 143400.9 KB)
+1367.729 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3100 files added (on-disk size: 143400.9 KB)
+1367.961 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3200 files added (on-disk size: 143400.9 KB)
+1368.068 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3300 files added (on-disk size: 143400.9 KB)
+1368.163 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3400 files added (on-disk size: 143400.9 KB)
+1368.204 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (74 MB, 7991 files batched, 1001 (3418) added so far); re-opening (prior size: 143400.9 KB)
+1408.460 (0) The time we have been running (1407.4) is approaching the resumption interval (1397) - increasing resumption interval to 1438
+1408.852 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3500 files added (on-disk size: 218331.3 KB)
+1409.047 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3600 files added (on-disk size: 218331.3 KB)
+1409.186 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3700 files added (on-disk size: 218331.3 KB)
+1409.629 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3800 files added (on-disk size: 218331.3 KB)
+1409.947 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 3900 files added (on-disk size: 218331.3 KB)
+1410.009 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4000 files added (on-disk size: 218331.3 KB)
+1410.194 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4100 files added (on-disk size: 218331.3 KB)
+1410.414 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4200 files added (on-disk size: 218331.3 KB)
+1410.629 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4300 files added (on-disk size: 218331.3 KB)
+1410.851 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4400 files added (on-disk size: 218331.3 KB)
+1410.938 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (81.6 MB, 7991 files batched, 1001 (4419) added so far); re-opening (prior size: 218331.3 KB)
+1451.336 (0) The time we have been running (1451) is approaching the resumption interval (1438) - increasing resumption interval to 1482
+1451.619 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4500 files added (on-disk size: 298666.1 KB)
+1451.753 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4600 files added (on-disk size: 298666.1 KB)
+1451.888 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4700 files added (on-disk size: 298666.1 KB)
+1452.024 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4800 files added (on-disk size: 298666.1 KB)
+1452.344 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.tmp: 4900 files added (on-disk size: 298666.1 KB)
+1452.460 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): possibly approaching split limit (130.4 MB, 504 (4923) files added so far); last ratio: 0.9616; re-opening (prior size: 298666.1 KB)
+1474.481 (0) The time we have been running (1474.2) is approaching the resumption interval (1482) - increasing resumption interval to 1505
+1474.917 (0) Zip size is at/near split limit (422 MB / 400 MB) - bumping index (from: 0)
+1480.361 (0) Creating zip file manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.list-temp.tmp)
+1480.486 (0) Successfully created zip file manifest (size: 282892)
+1480.962 (0) The time we have been running (1480.6) is approaching the resumption interval (1505) - increasing resumption interval to 1511
+1481.244 (0) Created uploads zip (0) - 432170.4 KB in 287.2 s (1504.7 KB/s) (checksums: sha1: cc415f192068f51843b7f7b4566fb29194c0cc3a, sha256: a51b78f62f2a004e2848ddec420378b970645599bf38092c9409f5f7e00244bd)
+1482.011 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+1482.141 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+1483.260 (0) Google Drive: quota usage: used=9027.5 MB, total=15360 MB, available=6332.5 MB
+1483.370 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+1486.452 (0) The time we have been running (1486.2) is approaching the resumption interval (1511) - increasing resumption interval to 1517
+1486.627 (0) Googledrive chunked upload: 0.2 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 123.8 / 130)
+1488.592 (0) The time we have been running (1488.3) is approaching the resumption interval (1517) - increasing resumption interval to 1519
+1488.693 (0) Googledrive chunked upload: 0.7 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 123.8 / 130)
+1491.543 (0) The time we have been running (1491.3) is approaching the resumption interval (1519) - increasing resumption interval to 1522
+1491.649 (0) Googledrive chunked upload: 1.7 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 123.8 / 130)
+1495.558 (2) Opened log file at time: Mon, 17 Aug 2026 11:39:47 +0000 on http://192.168.1.104/Zealver_website
+1495.642 (2) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.5 WP: 7.0.2 PHP: 8.2.12 (apache2handler, Windows NT DESKTOP-2BFO9BO 10.0 build 19045 (Windows 10) AMD64) MySQL: 10.4.32-MariaDB (max packet size=1048576) WPLANG: en_US Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 safe_mode: 0 max_execution_time: 900 memory_limit: 4048M (used: 112M | 118M) multisite: N openssl: OpenSSL 3.0.11 19 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+1495.701 (2) Free space on disk containing Updraft's temporary directory: 185602.8 MB
+1495.805 (2) Requesting backup semaphore lock (udp_backupjob_5978acdcb9c4)
+1495.967 (2) [Info] Lock (updraft_lock_udp_backupjob_5978acdcb9c4, 6z67J4d_options) acquired
+1496.475 (0) The time we have been running (1495.9) is approaching the resumption interval (1522) - increasing resumption interval to 1526
+1496.476 (2) Terminate: check-in exists with activity within the last 30 seconds (time_mod=1786966784.7, time_now=1786966787.7, diff=3, size=n/a). This likely means that another UpdraftPlus run is at work; so we will exit.
+1496.615 (2) A new resumption will be scheduled to prevent the job ending
+1496.707 (0) Googledrive chunked upload: 3.6 % uploaded (15728640)
+1496.784 (2) Rescheduling resumption 3: moving to 900 seconds from now (1786967689)
+1497.025 (2) To decrease the likelihood of overlaps, increasing resumption interval to: 1522 + 120 = 1642
+1501.242 (0) The time we have been running (1501.1) is approaching the resumption interval (1526) - increasing resumption interval to 1532
+1501.350 (0) Googledrive chunked upload: 5.4 % uploaded (24117248)
+1505.500 (0) The time we have been running (1505.4) is approaching the resumption interval (1532) - increasing resumption interval to 1536
+1505.600 (0) Googledrive chunked upload: 7.3 % uploaded (32505856)
+1510.066 (0) The time we have been running (1509.6) is approaching the resumption interval (1536) - increasing resumption interval to 1540
+1510.166 (0) Googledrive chunked upload: 9.2 % uploaded (40894464)
+1514.399 (0) The time we have been running (1514.3) is approaching the resumption interval (1540) - increasing resumption interval to 1545
+1514.458 (0) Googledrive chunked upload: 11.1 % uploaded (49283072)
+1518.716 (0) The time we have been running (1518.5) is approaching the resumption interval (1545) - increasing resumption interval to 1549
+1518.799 (0) Googledrive chunked upload: 13 % uploaded (57671680)
+1523.015 (0) The time we have been running (1522.9) is approaching the resumption interval (1549) - increasing resumption interval to 1553
+1523.107 (0) Googledrive chunked upload: 14.9 % uploaded (66060288)
+1527.375 (0) The time we have been running (1527.1) is approaching the resumption interval (1553) - increasing resumption interval to 1558
+1527.541 (0) Googledrive chunked upload: 16.8 % uploaded (74448896)
+1531.749 (0) The time we have been running (1531.6) is approaching the resumption interval (1558) - increasing resumption interval to 1562
+1531.807 (0) Googledrive chunked upload: 18.7 % uploaded (82837504)
+1536.050 (0) The time we have been running (1535.9) is approaching the resumption interval (1562) - increasing resumption interval to 1566
+1536.116 (0) Googledrive chunked upload: 20.6 % uploaded (91226112)
+1540.583 (0) The time we have been running (1540.5) is approaching the resumption interval (1566) - increasing resumption interval to 1571
+1540.684 (0) Googledrive chunked upload: 22.5 % uploaded (99614720)
+1544.958 (0) The time we have been running (1544.9) is approaching the resumption interval (1571) - increasing resumption interval to 1575
+1545.048 (0) Googledrive chunked upload: 24.4 % uploaded (108003328)
+1549.247 (0) The time we have been running (1549.2) is approaching the resumption interval (1575) - increasing resumption interval to 1580
+1549.339 (0) Googledrive chunked upload: 26.3 % uploaded (116391936)
+1553.556 (0) The time we have been running (1553.4) is approaching the resumption interval (1580) - increasing resumption interval to 1584
+1553.623 (0) Googledrive chunked upload: 28.2 % uploaded (124780544)
+1557.889 (0) The time we have been running (1557.8) is approaching the resumption interval (1584) - increasing resumption interval to 1588
+1557.947 (0) Googledrive chunked upload: 30.1 % uploaded (133169152)
+1562.180 (0) The time we have been running (1562) is approaching the resumption interval (1588) - increasing resumption interval to 1593
+1562.255 (0) Googledrive chunked upload: 32 % uploaded (141557760)
+1566.913 (0) The time we have been running (1566.6) is approaching the resumption interval (1593) - increasing resumption interval to 1597
+1566.980 (0) Googledrive chunked upload: 33.9 % uploaded (149946368)
+1571.413 (0) The time we have been running (1571.3) is approaching the resumption interval (1597) - increasing resumption interval to 1602
+1571.530 (0) Googledrive chunked upload: 35.8 % uploaded (158334976)
+1575.646 (0) The time we have been running (1575.5) is approaching the resumption interval (1602) - increasing resumption interval to 1606
+1575.724 (0) Googledrive chunked upload: 37.7 % uploaded (166723584)
+1579.888 (0) The time we have been running (1579.8) is approaching the resumption interval (1606) - increasing resumption interval to 1610
+1580.049 (0) Googledrive chunked upload: 39.6 % uploaded (175112192)
+1584.271 (0) The time we have been running (1584.2) is approaching the resumption interval (1610) - increasing resumption interval to 1615
+1584.332 (0) Googledrive chunked upload: 41.5 % uploaded (183500800)
+1588.607 (0) The time we have been running (1588.4) is approaching the resumption interval (1615) - increasing resumption interval to 1619
+1588.729 (0) Googledrive chunked upload: 43.4 % uploaded (191889408)
+1592.920 (0) The time we have been running (1592.8) is approaching the resumption interval (1619) - increasing resumption interval to 1623
+1592.999 (0) Googledrive chunked upload: 45.3 % uploaded (200278016)
+1597.667 (0) The time we have been running (1597.3) is approaching the resumption interval (1623) - increasing resumption interval to 1628
+1597.841 (0) Googledrive chunked upload: 47.2 % uploaded (208666624)
+1600.340 (0) The time we have been running (1600.2) is approaching the resumption interval (1628) - increasing resumption interval to 1631
+1600.416 (0) Googledrive chunked upload: 49 % uploaded (217055232 - increasing chunk size to 16384 KB - memory usage: 123.8 / 130)
+1603.649 (0) The time we have been running (1603.6) is approaching the resumption interval (1631) - increasing resumption interval to 1634
+1603.707 (0) Googledrive chunked upload: 52.8 % uploaded (233832448)
+1607.486 (0) The time we have been running (1607.4) is approaching the resumption interval (1634) - increasing resumption interval to 1638
+1607.544 (0) Googledrive chunked upload: 56.6 % uploaded (250609664)
+1611.257 (0) The time we have been running (1611.2) is approaching the resumption interval (1638) - increasing resumption interval to 1642
+1611.394 (0) Googledrive chunked upload: 60.4 % uploaded (267386880)
+1615.132 (0) The time we have been running (1615) is approaching the resumption interval (1642) - increasing resumption interval to 1646
+1615.219 (0) Googledrive chunked upload: 64.2 % uploaded (284164096)
+1620.160 (0) The time we have been running (1620) is approaching the resumption interval (1646) - increasing resumption interval to 1651
+1620.244 (0) Googledrive chunked upload: 68 % uploaded (300941312)
+1624.327 (0) The time we have been running (1624.2) is approaching the resumption interval (1651) - increasing resumption interval to 1655
+1624.385 (0) Googledrive chunked upload: 71.8 % uploaded (317718528)
+1628.260 (0) The time we have been running (1628) is approaching the resumption interval (1655) - increasing resumption interval to 1658
+1628.368 (0) Googledrive chunked upload: 75.6 % uploaded (334495744)
+1632.199 (0) The time we have been running (1632) is approaching the resumption interval (1658) - increasing resumption interval to 1663
+1632.268 (0) Googledrive chunked upload: 79.4 % uploaded (351272960)
+1635.976 (0) The time we have been running (1635.8) is approaching the resumption interval (1663) - increasing resumption interval to 1666
+1636.032 (0) Googledrive chunked upload: 83.2 % uploaded (368050176)
+1660.625 (0) The time we have been running (1660.5) is approaching the resumption interval (1666) - increasing resumption interval to 1691
+1660.750 (0) Googledrive chunked upload: 87 % uploaded (384827392)
+1664.800 (0) The time we have been running (1664.7) is approaching the resumption interval (1691) - increasing resumption interval to 1695
+1664.994 (0) Googledrive chunked upload: 90.7 % uploaded (401604608)
+1668.800 (0) The time we have been running (1668.6) is approaching the resumption interval (1695) - increasing resumption interval to 1699
+1668.850 (0) Googledrive chunked upload: 94.5 % uploaded (418381824)
+1672.741 (0) The time we have been running (1672.6) is approaching the resumption interval (1699) - increasing resumption interval to 1703
+1672.866 (0) Googledrive chunked upload: 98.3 % uploaded (435159040)
+1677.624 (0) The time we have been running (1677.5) is approaching the resumption interval (1703) - increasing resumption interval to 1708
+1677.785 (0) Googledrive chunked upload: 100 % uploaded (435159040)
+1677.931 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip uploaded in 194.39 seconds
+1677.958 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip
+1678.107 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip: OK
+1678.193 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (4924) files added so far); re-opening (prior size: 0 KB)
+1678.662 (0) The time we have been running (1678.3) is approaching the resumption interval (1708) - increasing resumption interval to 1709
+1678.863 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5000 files added (on-disk size: 50.6 KB)
+1678.973 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5100 files added (on-disk size: 50.6 KB)
+1679.066 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5200 files added (on-disk size: 50.6 KB)
+1679.208 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5300 files added (on-disk size: 50.6 KB)
+1679.303 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5400 files added (on-disk size: 50.6 KB)
+1679.365 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5500 files added (on-disk size: 50.6 KB)
+1679.588 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5600 files added (on-disk size: 50.6 KB)
+1679.841 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5700 files added (on-disk size: 50.6 KB)
+1679.975 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5800 files added (on-disk size: 50.6 KB)
+1680.059 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 5900 files added (on-disk size: 50.6 KB)
+1680.140 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (119.8 MB, 7991 files batched, 1001 (5925) added so far); re-opening (prior size: 50.6 KB)
+1712.339 (0) The time we have been running (1712.2) is approaching the resumption interval (1709) - increasing resumption interval to 1743
+1712.441 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6000 files added (on-disk size: 122876.3 KB)
+1712.560 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6100 files added (on-disk size: 122876.3 KB)
+1712.683 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6200 files added (on-disk size: 122876.3 KB)
+1712.771 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6300 files added (on-disk size: 122876.3 KB)
+1712.831 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6400 files added (on-disk size: 122876.3 KB)
+1712.903 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6500 files added (on-disk size: 122876.3 KB)
+1712.970 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6600 files added (on-disk size: 122876.3 KB)
+1713.027 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6700 files added (on-disk size: 122876.3 KB)
+1713.113 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6800 files added (on-disk size: 122876.3 KB)
+1713.196 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.tmp: 6900 files added (on-disk size: 122876.3 KB)
+1713.302 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (110.6 MB, 7991 files batched, 1001 (6926) added so far); re-opening (prior size: 122876.3 KB)
+1749.645 (0) The time we have been running (1749.5) is approaching the resumption interval (1743) - increasing resumption interval to 1780
+1749.737 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): possibly approaching split limit (166 MB, 39 (6965) files added so far); last ratio: 1; re-opening (prior size: 236227.9 KB)
+1759.919 (0) The time we have been running (1759.3) is approaching the resumption interval (1780) - increasing resumption interval to 1790
+1759.969 (0) Zip size is at/near split limit (396.7 MB / 400 MB) - bumping index (from: 1)
+1765.898 (0) Creating zip file manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.list-temp.tmp)
+1766.030 (0) Successfully created zip file manifest (size: 118697)
+1766.235 (0) The time we have been running (1766.1) is approaching the resumption interval (1790) - increasing resumption interval to 1797
+1766.352 (0) Created uploads zip (1) - 406182.6 KB in 278.6 s (1457.8 KB/s) (checksums: sha1: e664a0e1b91d6add8d35d4872872da6309b89d8b, sha256: e37a1408538627a75d200b2831b7609857df015f93a89946c9d0642e5dc2dc3a)
+1766.636 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+1766.685 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+1767.822 (0) Google Drive: quota usage: used=9449.5 MB, total=15360 MB, available=5910.5 MB
+1767.870 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+1770.710 (0) The time we have been running (1770.6) is approaching the resumption interval (1797) - increasing resumption interval to 1801
+1770.761 (0) Googledrive chunked upload: 0.3 % uploaded (1048576)
+1772.136 (0) The time we have been running (1772.1) is approaching the resumption interval (1801) - increasing resumption interval to 1803
+1772.186 (0) Googledrive chunked upload: 0.5 % uploaded (2097152 - increasing chunk size to 2048 KB - memory usage: 123.4 / 130)
+1774.102 (0) The time we have been running (1774) is approaching the resumption interval (1803) - increasing resumption interval to 1804
+1774.170 (0) Googledrive chunked upload: 1 % uploaded (4194304 - increasing chunk size to 4096 KB - memory usage: 123.4 / 130)
+1776.944 (0) The time we have been running (1776.8) is approaching the resumption interval (1804) - increasing resumption interval to 1807
+1777.073 (0) Googledrive chunked upload: 2 % uploaded (8388608 - increasing chunk size to 8192 KB - memory usage: 123.4 / 130)
+1779.511 (0) The time we have been running (1779.4) is approaching the resumption interval (1807) - increasing resumption interval to 1810
+1779.636 (0) Googledrive chunked upload: 4 % uploaded (16777216 - increasing chunk size to 16384 KB - memory usage: 123.4 / 130)
+1783.744 (0) The time we have been running (1783.6) is approaching the resumption interval (1810) - increasing resumption interval to 1814
+1783.911 (0) Googledrive chunked upload: 8.1 % uploaded (33554432)
+1788.019 (0) The time we have been running (1787.9) is approaching the resumption interval (1814) - increasing resumption interval to 1818
+1788.069 (0) Googledrive chunked upload: 12.1 % uploaded (50331648)
+1792.278 (0) The time we have been running (1791.7) is approaching the resumption interval (1818) - increasing resumption interval to 1822
+1792.502 (0) Googledrive chunked upload: 16.1 % uploaded (67108864)
+1797.285 (0) The time we have been running (1797.2) is approaching the resumption interval (1822) - increasing resumption interval to 1828
+1797.361 (0) Googledrive chunked upload: 20.2 % uploaded (83886080)
+1801.706 (0) The time we have been running (1801.5) is approaching the resumption interval (1828) - increasing resumption interval to 1832
+1801.801 (0) Googledrive chunked upload: 24.2 % uploaded (100663296)
+1815.153 (0) The time we have been running (1815) is approaching the resumption interval (1832) - increasing resumption interval to 1845
+1815.295 (0) Googledrive chunked upload: 28.2 % uploaded (117440512)
+1819.486 (0) The time we have been running (1819.3) is approaching the resumption interval (1845) - increasing resumption interval to 1850
+1819.575 (0) Googledrive chunked upload: 32.3 % uploaded (134217728)
+1823.483 (0) The time we have been running (1823.3) is approaching the resumption interval (1850) - increasing resumption interval to 1854
+1823.567 (0) Googledrive chunked upload: 36.3 % uploaded (150994944)
+1827.725 (0) The time we have been running (1827.6) is approaching the resumption interval (1854) - increasing resumption interval to 1858
+1827.817 (0) Googledrive chunked upload: 40.3 % uploaded (167772160)
+1831.674 (0) The time we have been running (1831.6) is approaching the resumption interval (1858) - increasing resumption interval to 1862
+1831.752 (0) Googledrive chunked upload: 44.4 % uploaded (184549376)
+1835.253 (0) The time we have been running (1835.2) is approaching the resumption interval (1862) - increasing resumption interval to 1866
+1835.336 (0) Googledrive chunked upload: 48.4 % uploaded (201326592)
+1839.232 (0) The time we have been running (1839.1) is approaching the resumption interval (1866) - increasing resumption interval to 1870
+1839.291 (0) Googledrive chunked upload: 52.4 % uploaded (218103808)
+1843.169 (0) The time we have been running (1843.1) is approaching the resumption interval (1870) - increasing resumption interval to 1874
+1843.257 (0) Googledrive chunked upload: 56.5 % uploaded (234881024)
+1847.329 (0) The time we have been running (1847) is approaching the resumption interval (1874) - increasing resumption interval to 1878
+1847.436 (0) Googledrive chunked upload: 60.5 % uploaded (251658240)
+1851.394 (0) The time we have been running (1851.3) is approaching the resumption interval (1878) - increasing resumption interval to 1882
+1851.561 (0) Googledrive chunked upload: 64.5 % uploaded (268435456)
+1855.640 (0) The time we have been running (1855.5) is approaching the resumption interval (1882) - increasing resumption interval to 1886
+1855.861 (0) Googledrive chunked upload: 68.6 % uploaded (285212672)
+1859.998 (0) The time we have been running (1859.8) is approaching the resumption interval (1886) - increasing resumption interval to 1890
+1860.094 (0) Googledrive chunked upload: 72.6 % uploaded (301989888)
+1864.061 (0) The time we have been running (1863.9) is approaching the resumption interval (1890) - increasing resumption interval to 1894
+1864.120 (0) Googledrive chunked upload: 76.6 % uploaded (318767104)
+1868.289 (0) The time we have been running (1868) is approaching the resumption interval (1894) - increasing resumption interval to 1898
+1868.390 (0) Googledrive chunked upload: 80.7 % uploaded (335544320)
+1872.395 (0) The time we have been running (1872.2) is approaching the resumption interval (1898) - increasing resumption interval to 1903
+1872.614 (0) Googledrive chunked upload: 84.7 % uploaded (352321536)
+1879.019 (0) The time we have been running (1878.6) is approaching the resumption interval (1903) - increasing resumption interval to 1909
+1879.364 (0) Googledrive chunked upload: 88.7 % uploaded (369098752)
+1883.755 (0) The time we have been running (1883.7) is approaching the resumption interval (1909) - increasing resumption interval to 1914
+1883.820 (0) Googledrive chunked upload: 92.8 % uploaded (385875968)
+1887.630 (0) The time we have been running (1887.5) is approaching the resumption interval (1914) - increasing resumption interval to 1918
+1887.683 (0) Googledrive chunked upload: 96.8 % uploaded (402653184)
+1892.838 (0) The time we have been running (1892.7) is approaching the resumption interval (1918) - increasing resumption interval to 1923
+1892.975 (0) Googledrive chunked upload: 100 % uploaded (402653184)
+1893.238 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip uploaded in 125.31 seconds
+1893.289 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip
+1893.418 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip: OK
+1893.524 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (6966) files added so far); re-opening (prior size: 0 KB)
+1893.735 (0) The time we have been running (1893.6) is approaching the resumption interval (1923) - increasing resumption interval to 1924
+1893.808 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7000 files added (on-disk size: 3.7 KB)
+1893.873 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7100 files added (on-disk size: 3.7 KB)
+1893.948 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7200 files added (on-disk size: 3.7 KB)
+1894.035 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7300 files added (on-disk size: 3.7 KB)
+1894.391 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7400 files added (on-disk size: 3.7 KB)
+1894.511 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7500 files added (on-disk size: 3.7 KB)
+1894.633 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7600 files added (on-disk size: 3.7 KB)
+1894.693 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7700 files added (on-disk size: 3.7 KB)
+1894.814 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7800 files added (on-disk size: 3.7 KB)
+1894.996 (0) Zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.tmp: 7900 files added (on-disk size: 3.7 KB)
+1895.065 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (69.6 MB, 7991 files batched, 1001 (7967) added so far); re-opening (prior size: 3.7 KB)
+1922.059 (0) The time we have been running (1921.8) is approaching the resumption interval (1924) - increasing resumption interval to 1952
+1924.070 (0) The time we have been running (1923.8) is approaching the resumption interval (1952) - increasing resumption interval to 1954
+1924.266 (0) Creating zip file manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.list-temp.tmp)
+1924.470 (0) Successfully created zip file manifest (size: 90124)
+1925.603 (0) Created uploads zip (2) - 68731.2 KB in 159.1 s (432.1 KB/s) (sha1: eb0044e6c78e44caf80b9a529293af94db1ec11e, sha256: 841ed4f2f6839ed29ab4125e8c5766c81c727bdb7fb1cd811bc0a888b85f2b32)
+1926.157 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+1926.229 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+1927.176 (0) Google Drive: quota usage: used=9846.2 MB, total=15360 MB, available=5513.8 MB
+1927.220 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+1929.897 (0) The time we have been running (1929.7) is approaching the resumption interval (1954) - increasing resumption interval to 1960
+1929.996 (0) Googledrive chunked upload: 1.5 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 121.2 / 130)
+1932.044 (0) The time we have been running (1931.7) is approaching the resumption interval (1960) - increasing resumption interval to 1962
+1932.196 (0) Googledrive chunked upload: 4.5 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 121.2 / 130)
+1934.654 (0) The time we have been running (1934.4) is approaching the resumption interval (1962) - increasing resumption interval to 1965
+1934.804 (0) Googledrive chunked upload: 10.4 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 121.2 / 130)
+1938.277 (0) The time we have been running (1937.9) is approaching the resumption interval (1965) - increasing resumption interval to 1968
+1938.467 (0) Googledrive chunked upload: 22.3 % uploaded (15728640)
+1941.460 (0) The time we have been running (1941.2) is approaching the resumption interval (1968) - increasing resumption interval to 1972
+1941.766 (0) Googledrive chunked upload: 34.3 % uploaded (24117248 - increasing chunk size to 16384 KB - memory usage: 121.2 / 130)
+1946.021 (0) The time we have been running (1945.8) is approaching the resumption interval (1972) - increasing resumption interval to 1976
+1946.295 (0) Googledrive chunked upload: 58.1 % uploaded (40894464)
+1950.121 (0) The time we have been running (1950) is approaching the resumption interval (1976) - increasing resumption interval to 1980
+1950.304 (0) Googledrive chunked upload: 81.9 % uploaded (57671680)
+1955.020 (0) The time we have been running (1954.7) is approaching the resumption interval (1980) - increasing resumption interval to 1985
+1955.244 (0) Googledrive chunked upload: 100 % uploaded (57671680)
+1955.478 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip uploaded in 28.23 seconds
+1955.512 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip
+1955.667 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip: OK
+1955.905 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+1956.220 (0) Total entities for the zip file: 1 directories, 0 files (0 skipped as non-modified), 0 MB
+1956.818 (0) The time we have been running (1956.5) is approaching the resumption interval (1985) - increasing resumption interval to 1987
+1956.943 (0) Did not find any files in the zip: backup_2026-08-17-1644_Zealver_5978acdcb9c4-mu-plugins.zip.tmp
+1957.227 (0) Created mu-plugins zip (0) - 0.1 KB in 1.2 s (0.1 KB/s) (sha1: 4433648abe10498fba146e3b7da84788a81aed41, sha256: a3201b908d2721ff340d5a04b05289262cbbcc4680fa61a8de92d8062838a00b)
+1957.561 (0) Beginning backup of other directories found in the content directory (index: 0)
+1957.777 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+1957.869 (0) Looking for candidates to backup in: D:\xammp_v8.2.12\htdocs\Zealver-Life-WP\Zealver_website/wp-content
+1957.969 (0) finding files: ai1wm-backups: skipping: excluded by options (glob)
+1958.035 (0) finding files: cache: skipping: excluded by options
+1958.077 (0) finding files: index.php: adding to list (1)
+1958.161 (0) finding files: litespeed: adding to list (2)
+1958.196 (0) finding files: maintenance: adding to list (3)
+1958.244 (0) finding files: maintenance.php: adding to list (4)
+1958.288 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+1958.369 (0) finding files: plugins: skipping: this is the plugins directory
+1958.471 (0) finding files: plugins-backup.zip: adding to list (5)
+1958.521 (0) finding files: status_log.txt: adding to list (6)
+1958.576 (0) finding files: themes: skipping: this is the themes directory
+1958.643 (0) finding files: updraft: skipping: this is the updraft directory
+1958.754 (0) finding files: upgrade: skipping: excluded by options
+1958.868 (0) finding files: upgrade-temp-backup: adding to list (7)
+1959.046 (0) finding files: uploads: skipping: this is the uploads directory
+1959.204 (0) finding files: web-hook.php: adding to list (8)
+1959.276 (0) finding files: webhook.php: adding to list (9)
+1959.305 (0) finding files: wflogs: adding to list (10)
+1959.377 (0) Total entities for the zip file: 8 directories, 36 files (0 skipped as non-modified), 94.2 MB
+1968.678 (0) The time we have been running (1968.4) is approaching the resumption interval (1987) - increasing resumption interval to 1999
+1969.779 (0) Creating zip file manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip.list-temp.tmp)
+1969.869 (0) Successfully created zip file manifest (size: 1344)
+1971.179 (0) Created others zip (0) - 86431.3 KB in 11.8 s (7345.6 KB/s) (sha1: c69e0697fe49b29f952dc7fe4181387781f9a13c, sha256: 5839127ea2e725d5679fcf3cabaa11f48c02d2ab407ab1230ac5d1815d1a44cc)
+1971.501 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+1971.610 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+1972.567 (0) Google Drive: quota usage: used=9913.3 MB, total=15360 MB, available=5446.7 MB
+1972.689 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+1975.995 (0) The time we have been running (1975.7) is approaching the resumption interval (1999) - increasing resumption interval to 2006
+1976.238 (0) Googledrive chunked upload: 1.2 % uploaded (1048576)
+1978.357 (0) The time we have been running (1978.1) is approaching the resumption interval (2006) - increasing resumption interval to 2009
+1978.747 (0) Googledrive chunked upload: 2.4 % uploaded (2097152 - increasing chunk size to 2048 KB - memory usage: 121 / 130)
+1981.254 (0) The time we have been running (1980.7) is approaching the resumption interval (2009) - increasing resumption interval to 2011
+1981.514 (0) Googledrive chunked upload: 4.7 % uploaded (4194304 - increasing chunk size to 4096 KB - memory usage: 121 / 130)
+1984.233 (0) The time we have been running (1984) is approaching the resumption interval (2011) - increasing resumption interval to 2015
+1984.475 (0) Googledrive chunked upload: 9.5 % uploaded (8388608 - increasing chunk size to 8192 KB - memory usage: 121 / 130)
+1987.777 (0) The time we have been running (1987.6) is approaching the resumption interval (2015) - increasing resumption interval to 2018
+1987.925 (0) Googledrive chunked upload: 19 % uploaded (16777216)
+1991.810 (0) The time we have been running (1991.4) is approaching the resumption interval (2018) - increasing resumption interval to 2022
+1992.074 (0) Googledrive chunked upload: 28.4 % uploaded (25165824)
+1995.908 (0) The time we have been running (1995.4) is approaching the resumption interval (2022) - increasing resumption interval to 2026
+1996.236 (0) Googledrive chunked upload: 37.9 % uploaded (33554432)
+1999.411 (0) The time we have been running (1999.2) is approaching the resumption interval (2026) - increasing resumption interval to 2030
+1999.533 (0) Googledrive chunked upload: 47.4 % uploaded (41943040)
+2002.965 (0) The time we have been running (2002.7) is approaching the resumption interval (2030) - increasing resumption interval to 2033
+2003.048 (0) Googledrive chunked upload: 56.9 % uploaded (50331648)
+2006.500 (0) The time we have been running (2006.2) is approaching the resumption interval (2033) - increasing resumption interval to 2037
+2006.616 (0) Googledrive chunked upload: 66.3 % uploaded (58720256)
+2010.082 (0) The time we have been running (2009.9) is approaching the resumption interval (2037) - increasing resumption interval to 2040
+2010.249 (0) Googledrive chunked upload: 75.8 % uploaded (67108864)
+2013.898 (0) The time we have been running (2013.5) is approaching the resumption interval (2040) - increasing resumption interval to 2044
+2014.007 (0) Googledrive chunked upload: 85.3 % uploaded (75497472)
+2017.548 (0) The time we have been running (2017.3) is approaching the resumption interval (2044) - increasing resumption interval to 2048
+2017.648 (0) Googledrive chunked upload: 94.8 % uploaded (83886080)
+2021.427 (0) The time we have been running (2021.1) is approaching the resumption interval (2048) - increasing resumption interval to 2052
+2021.923 (0) Googledrive chunked upload: 100 % uploaded (83886080)
+2022.460 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip uploaded in 49.71 seconds
+2022.557 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip
+2025.264 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip: OK
+2026.152 (0) Saving backup status to database (elements: 12)
+2028.498 (0) Beginning creation of database dump (WordPress DB)
+2028.688 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,NO_ENGINE_SUBSTITUTION
+2030.900 (0) Table 6z67j4d_actionscheduler_actions: Total expected rows (via COUNT): 96
+2031.113 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2031.660 (0) Table 6z67j4d_actionscheduler_actions: Rows added in this batch (next record: 113784): 96 (uncompressed bytes in this segment=47726) in 1.51 seconds
+2032.464 (0) The time we have been running (2032) is approaching the resumption interval (2052) - increasing resumption interval to 2063
+2032.792 (0) Table 6z67j4d_actionscheduler_actions: finishing file(s) (2, 4.4 KB)
+2033.309 (0) Table 6z67j4d_actionscheduler_claims: Total expected rows (via COUNT): 0
+2033.710 (0) Table 6z67j4d_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=658) in 0.51 seconds
+2034.307 (0) The time we have been running (2033.9) is approaching the resumption interval (2063) - increasing resumption interval to 2064
+2034.758 (0) The time we have been running (2034.5) is approaching the resumption interval (2064) - increasing resumption interval to 2065
+2035.010 (0) Table 6z67j4d_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+2035.401 (0) Table 6z67j4d_actionscheduler_groups: Total expected rows (via COUNT): 5
+2035.509 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2035.707 (0) Table 6z67j4d_actionscheduler_groups: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=777) in 0.32 seconds
+2036.034 (0) The time we have been running (2035.7) is approaching the resumption interval (2065) - increasing resumption interval to 2066
+2036.409 (0) The time we have been running (2036.2) is approaching the resumption interval (2066) - increasing resumption interval to 2067
+2036.658 (0) Table 6z67j4d_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+2036.910 (0) Table 6z67j4d_actionscheduler_logs: Total expected rows (via COUNT): 275
+2036.976 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2037.693 (0) Table 6z67j4d_actionscheduler_logs: Rows added in this batch (next record: 341329): 275 (uncompressed bytes in this segment=30489) in 0.92 seconds
+2038.019 (0) The time we have been running (2037.8) is approaching the resumption interval (2067) - increasing resumption interval to 2068
+2038.352 (0) The time we have been running (2038.2) is approaching the resumption interval (2068) - increasing resumption interval to 2069
+2039.031 (0) Table 6z67j4d_actionscheduler_logs: finishing file(s) (2, 3.6 KB)
+2039.331 (0) Table 6z67j4d_bwt_failed_submissions: Total expected rows (via COUNT): 0
+2039.567 (0) Table 6z67j4d_bwt_failed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=684) in 0.29 seconds
+2040.575 (0) The time we have been running (2039.7) is approaching the resumption interval (2069) - increasing resumption interval to 2070
+2041.080 (0) The time we have been running (2040.9) is approaching the resumption interval (2070) - increasing resumption interval to 2071
+2041.325 (0) Table 6z67j4d_bwt_failed_submissions: finishing file(s) (2, 0.4 KB)
+2041.735 (0) Table 6z67j4d_bwt_passed_submissions: Total expected rows (via COUNT): 0
+2041.934 (0) Table 6z67j4d_bwt_passed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=684) in 0.33 seconds
+2042.272 (0) The time we have been running (2042) is approaching the resumption interval (2071) - increasing resumption interval to 2072
+2042.605 (0) The time we have been running (2042.4) is approaching the resumption interval (2072) - increasing resumption interval to 2073
+2042.883 (0) Table 6z67j4d_bwt_passed_submissions: finishing file(s) (2, 0.4 KB)
+2043.284 (0) Table 6z67j4d_commentmeta: Total expected rows (via COUNT): 0
+2043.517 (0) Table 6z67j4d_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=664) in 0.38 seconds
+2044.112 (0) The time we have been running (2043.7) is approaching the resumption interval (2073) - increasing resumption interval to 2074
+2044.499 (0) The time we have been running (2044.3) is approaching the resumption interval (2074) - increasing resumption interval to 2075
+2044.735 (0) Table 6z67j4d_commentmeta: finishing file(s) (2, 0.4 KB)
+2045.172 (0) Table 6z67j4d_comments: Total expected rows (via COUNT): 0
+2045.735 (0) Table 6z67j4d_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1479) in 0.75 seconds
+2046.116 (0) The time we have been running (2045.8) is approaching the resumption interval (2075) - increasing resumption interval to 2076
+2046.731 (0) The time we have been running (2046.5) is approaching the resumption interval (2076) - increasing resumption interval to 2077
+2047.060 (0) Table 6z67j4d_comments: finishing file(s) (2, 0.5 KB)
+2047.450 (0) Table 6z67j4d_db7_forms: Total expected rows (via COUNT): 18
+2047.566 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2048.053 (0) Table 6z67j4d_db7_forms: Rows added in this batch (next record: 18): 18 (uncompressed bytes in this segment=10308) in 0.72 seconds
+2048.655 (0) The time we have been running (2048.3) is approaching the resumption interval (2077) - increasing resumption interval to 2079
+2049.571 (0) The time we have been running (2049) is approaching the resumption interval (2079) - increasing resumption interval to 2080
+2049.762 (0) Table 6z67j4d_db7_forms: finishing file(s) (2, 3.3 KB)
+2050.198 (0) Table 6z67j4d_e_events: Total expected rows (via COUNT): 0
+2050.629 (0) Table 6z67j4d_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=541) in 0.59 seconds
+2051.210 (0) The time we have been running (2050.8) is approaching the resumption interval (2080) - increasing resumption interval to 2081
+2051.572 (0) The time we have been running (2051.4) is approaching the resumption interval (2081) - increasing resumption interval to 2082
+2051.961 (0) Table 6z67j4d_e_events: finishing file(s) (2, 0.4 KB)
+2052.847 (0) Table 6z67j4d_e_notes: Total expected rows (via COUNT): 0
+2053.646 (0) Table 6z67j4d_e_notes: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1915) in 1.58 seconds
+2054.421 (0) The time we have been running (2053.8) is approaching the resumption interval (2082) - increasing resumption interval to 2084
+2054.819 (0) The time we have been running (2054.6) is approaching the resumption interval (2084) - increasing resumption interval to 2085
+2055.080 (0) Table 6z67j4d_e_notes: finishing file(s) (2, 0.8 KB)
+2055.512 (0) Table 6z67j4d_e_notes_users_relations: Total expected rows (via COUNT): 0
+2055.709 (0) Table 6z67j4d_e_notes_users_relations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=882) in 0.33 seconds
+2056.109 (0) The time we have been running (2055.8) is approaching the resumption interval (2085) - increasing resumption interval to 2086
+2056.804 (0) The time we have been running (2056.5) is approaching the resumption interval (2086) - increasing resumption interval to 2087
+2056.997 (0) Table 6z67j4d_e_notes_users_relations: finishing file(s) (2, 0.5 KB)
+2057.258 (0) Table 6z67j4d_e_submissions: Total expected rows (via COUNT): 260
+2057.438 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2058.445 (0) Table 6z67j4d_e_submissions: Rows added in this batch (next record: 260): 260 (uncompressed bytes in this segment=148424) in 1.26 seconds
+2059.295 (0) The time we have been running (2058.5) is approaching the resumption interval (2087) - increasing resumption interval to 2089
+2059.921 (0) The time we have been running (2059.6) is approaching the resumption interval (2089) - increasing resumption interval to 2090
+2060.063 (0) Table 6z67j4d_e_submissions: finishing file(s) (2, 26.7 KB)
+2060.370 (0) Table 6z67j4d_e_submissions_actions_log: Total expected rows (via COUNT): 441
+2060.458 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2060.718 (0) Table 6z67j4d_e_submissions_actions_log: Rows added in this batch (next record: 441): 441 (uncompressed bytes in this segment=64831) in 0.48 seconds
+2061.162 (0) The time we have been running (2060.8) is approaching the resumption interval (2090) - increasing resumption interval to 2091
+2061.429 (0) The time we have been running (2061.3) is approaching the resumption interval (2091) - increasing resumption interval to 2092
+2061.530 (0) Table 6z67j4d_e_submissions_actions_log: finishing file(s) (2, 7.6 KB)
+2061.880 (0) Table 6z67j4d_e_submissions_values: Total expected rows (approximate): 1607
+2062.233 (0) Table 6z67j4d_e_submissions_values: Rows added in this batch (next record: 1607): 1607 (uncompressed bytes in this segment=95442) in 0.47 seconds
+2062.804 (0) The time we have been running (2062.5) is approaching the resumption interval (2092) - increasing resumption interval to 2093
+2063.023 (0) Table 6z67j4d_e_submissions_values: finishing file(s) (2, 27.9 KB)
+2063.220 (0) Table 6z67j4d_frmt_form_entry: Total expected rows (via COUNT): 0
+2063.421 (0) Table 6z67j4d_frmt_form_entry: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=980) in 0.26 seconds
+2063.904 (0) The time we have been running (2063.6) is approaching the resumption interval (2093) - increasing resumption interval to 2094
+2064.221 (0) The time we have been running (2064.1) is approaching the resumption interval (2094) - increasing resumption interval to 2095
+2064.367 (0) Table 6z67j4d_frmt_form_entry: finishing file(s) (2, 0.5 KB)
+2064.830 (0) Table 6z67j4d_frmt_form_entry_meta: Total expected rows (via COUNT): 0
+2065.289 (0) Table 6z67j4d_frmt_form_entry_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=883) in 0.77 seconds
+2065.763 (0) The time we have been running (2065.6) is approaching the resumption interval (2095) - increasing resumption interval to 2096
+2066.090 (0) Table 6z67j4d_frmt_form_entry_meta: finishing file(s) (2, 0.4 KB)
+2066.556 (0) Table 6z67j4d_frmt_form_reports: Total expected rows (via COUNT): 1
+2066.604 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2066.842 (0) Table 6z67j4d_frmt_form_reports: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1396) in 0.43 seconds
+2067.393 (0) The time we have been running (2067.1) is approaching the resumption interval (2096) - increasing resumption interval to 2098
+2067.659 (0) Table 6z67j4d_frmt_form_reports: finishing file(s) (2, 0.8 KB)
+2068.277 (0) Table 6z67j4d_frmt_form_views: Total expected rows (via COUNT): 0
+2068.897 (0) Table 6z67j4d_frmt_form_views: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=948) in 0.94 seconds
+2069.637 (0) The time we have been running (2069.1) is approaching the resumption interval (2098) - increasing resumption interval to 2100
+2070.646 (0) The time we have been running (2070) is approaching the resumption interval (2100) - increasing resumption interval to 2101
+2070.948 (0) Table 6z67j4d_frmt_form_views: finishing file(s) (2, 0.4 KB)
+2071.352 (0) Table 6z67j4d_indexnow_failed_submissions: Total expected rows (via COUNT): 0
+2071.473 (0) Table 6z67j4d_indexnow_failed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=714) in 0.21 seconds
+2072.095 (0) The time we have been running (2071.6) is approaching the resumption interval (2101) - increasing resumption interval to 2102
+2073.256 (0) The time we have been running (2072.6) is approaching the resumption interval (2102) - increasing resumption interval to 2103
+2073.448 (0) Table 6z67j4d_indexnow_failed_submissions: finishing file(s) (2, 0.4 KB)
+2074.419 (0) Table 6z67j4d_indexnow_passed_submissions: Total expected rows (via COUNT): 0
+2074.529 (0) Table 6z67j4d_indexnow_passed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=714) in 0.34 seconds
+2075.737 (0) The time we have been running (2074.8) is approaching the resumption interval (2103) - increasing resumption interval to 2105
+2076.680 (0) The time we have been running (2076.2) is approaching the resumption interval (2105) - increasing resumption interval to 2107
+2077.490 (0) Table 6z67j4d_indexnow_passed_submissions: finishing file(s) (2, 0.4 KB)
+2078.324 (0) Table 6z67j4d_links: Total expected rows (via COUNT): 0
+2079.083 (0) Table 6z67j4d_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1057) in 1.13 seconds
+2080.494 (0) The time we have been running (2079.6) is approaching the resumption interval (2107) - increasing resumption interval to 2110
+2082.016 (0) The time we have been running (2081.1) is approaching the resumption interval (2110) - increasing resumption interval to 2112
+2082.449 (0) Table 6z67j4d_links: finishing file(s) (2, 0.5 KB)
+2085.331 (0) Table 6z67j4d_options: Total expected rows (via COUNT): 821
+2085.617 (0) Table 6z67j4d_options: Rows added in this batch (next record: 656590): 817 (uncompressed bytes in this segment=1015314) in 2.58 seconds
+2087.119 (0) The time we have been running (2086.4) is approaching the resumption interval (2112) - increasing resumption interval to 2117
+2087.748 (0) The time we have been running (2087.4) is approaching the resumption interval (2117) - increasing resumption interval to 2118
+2088.054 (0) Table 6z67j4d_options: finishing file(s) (2, 168.3 KB)
+2088.480 (0) Table 6z67j4d_pmxe_google_cats: Total expected rows (approximate): 5512
+2089.438 (0) Table 6z67j4d_pmxe_google_cats: Rows added in this batch (next record: 505832): 5371 (uncompressed bytes in this segment=327575) in 1.04 seconds
+2089.831 (0) The time we have been running (2089.5) is approaching the resumption interval (2118) - increasing resumption interval to 2120
+2090.606 (0) The time we have been running (2090.1) is approaching the resumption interval (2120) - increasing resumption interval to 2121
+2090.845 (0) Table 6z67j4d_pmxe_google_cats: finishing file(s) (2, 75.4 KB)
+2091.179 (0) Table 6z67j4d_pmxe_posts: Total expected rows (via COUNT): 5
+2091.378 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2091.991 (0) Table 6z67j4d_pmxe_posts: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=722) in 0.94 seconds
+2092.632 (0) The time we have been running (2092.3) is approaching the resumption interval (2121) - increasing resumption interval to 2123
+2092.940 (0) Table 6z67j4d_pmxe_posts: finishing file(s) (2, 0.4 KB)
+2093.550 (0) Table 6z67j4d_pmxe_templates: Total expected rows (via COUNT): 1
+2093.636 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2093.772 (0) Table 6z67j4d_pmxe_templates: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=58263) in 0.44 seconds
+2094.191 (0) The time we have been running (2094) is approaching the resumption interval (2123) - increasing resumption interval to 2124
+2094.624 (0) The time we have been running (2094.5) is approaching the resumption interval (2124) - increasing resumption interval to 2125
+2094.786 (0) Table 6z67j4d_pmxe_templates: finishing file(s) (2, 17.8 KB)
+2095.384 (0) Table 6z67j4d_pmxi_files: Total expected rows (via COUNT): 1
+2095.603 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2095.840 (0) Table 6z67j4d_pmxi_files: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=797) in 0.80 seconds
+2096.602 (0) The time we have been running (2096) is approaching the resumption interval (2125) - increasing resumption interval to 2127
+2097.108 (0) Table 6z67j4d_pmxi_files: finishing file(s) (2, 0.5 KB)
+2097.508 (0) Table 6z67j4d_pmxi_hash: Total expected rows (approximate): 0
+2098.106 (0) Table 6z67j4d_pmxi_hash: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=552) in 0.63 seconds
+2098.810 (0) The time we have been running (2098.3) is approaching the resumption interval (2127) - increasing resumption interval to 2129
+2099.457 (0) The time we have been running (2099.2) is approaching the resumption interval (2129) - increasing resumption interval to 2130
+2099.728 (0) Table 6z67j4d_pmxi_hash: finishing file(s) (2, 0.4 KB)
+2100.240 (0) Table 6z67j4d_pmxi_history: Total expected rows (via COUNT): 1
+2100.360 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2100.570 (0) Table 6z67j4d_pmxi_history: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=853) in 0.44 seconds
+2101.094 (0) The time we have been running (2100.8) is approaching the resumption interval (2130) - increasing resumption interval to 2131
+2101.861 (0) The time we have been running (2101.5) is approaching the resumption interval (2131) - increasing resumption interval to 2132
+2102.161 (0) Table 6z67j4d_pmxi_history: finishing file(s) (2, 0.5 KB)
+2102.565 (0) Table 6z67j4d_pmxi_images: Total expected rows (via COUNT): 0
+2102.820 (0) Table 6z67j4d_pmxi_images: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=561) in 0.30 seconds
+2103.761 (0) The time we have been running (2103.1) is approaching the resumption interval (2132) - increasing resumption interval to 2134
+2104.769 (0) The time we have been running (2104.1) is approaching the resumption interval (2134) - increasing resumption interval to 2135
+2105.136 (0) Table 6z67j4d_pmxi_images: finishing file(s) (2, 0.3 KB)
+2106.973 (0) Table 6z67j4d_pmxi_imports: Total expected rows (via COUNT): 1
+2107.243 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2108.067 (0) Table 6z67j4d_pmxi_imports: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=11501) in 2.52 seconds
+2109.277 (0) The time we have been running (2108.7) is approaching the resumption interval (2135) - increasing resumption interval to 2139
+2109.785 (0) The time we have been running (2109.5) is approaching the resumption interval (2139) - increasing resumption interval to 2140
+2110.078 (0) Table 6z67j4d_pmxi_imports: finishing file(s) (2, 3.1 KB)
+2111.057 (0) Table 6z67j4d_pmxi_posts: Total expected rows (via COUNT): 0
+2111.860 (0) Table 6z67j4d_pmxi_posts: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=689) in 1.28 seconds
+2112.645 (0) The time we have been running (2112) is approaching the resumption interval (2140) - increasing resumption interval to 2142
+2113.918 (0) The time we have been running (2113.3) is approaching the resumption interval (2142) - increasing resumption interval to 2144
+2114.689 (0) Table 6z67j4d_pmxi_posts: finishing file(s) (2, 0.4 KB)
+2116.622 (0) Table 6z67j4d_pmxi_templates: Total expected rows (via COUNT): 0
+2117.077 (0) Table 6z67j4d_pmxi_templates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=842) in 1.53 seconds
+2118.610 (0) The time we have been running (2117.6) is approaching the resumption interval (2144) - increasing resumption interval to 2148
+2120.296 (0) The time we have been running (2119.5) is approaching the resumption interval (2148) - increasing resumption interval to 2150
+2120.508 (0) Table 6z67j4d_pmxi_templates: finishing file(s) (2, 0.4 KB)
+2143.505 (0) Table 6z67j4d_postmeta: Total expected rows (approximate): 27199
+2158.698 (0) Table 6z67j4d_postmeta: Rows added in this batch (next record: 57245): 24000 (uncompressed bytes in this segment=123300496) in 37.92 seconds
+2159.821 (0) The time we have been running (2159) is approaching the resumption interval (2150) - increasing resumption interval to 2190
+2160.589 (0) Table 6z67j4d_postmeta: Total expected rows (via COUNT): 24870
+2162.177 (0) Table 6z67j4d_postmeta: Rows added in this batch (next record: 61198): 870 (uncompressed bytes in this segment=7425626) in 1.98 seconds
+2162.622 (0) The time we have been running (2162.4) is approaching the resumption interval (2190) - increasing resumption interval to 2193
+2162.813 (0) Table 6z67j4d_postmeta: finishing file(s) (3, 9528.5 KB)
+2164.533 (0) Table 6z67j4d_posts: Total expected rows (approximate): 4027
+2170.550 (0) Table 6z67j4d_posts: Rows added in this batch (next record: 9390): 3638 (uncompressed bytes in this segment=39134485) in 7.65 seconds
+2171.140 (0) The time we have been running (2170.9) is approaching the resumption interval (2193) - increasing resumption interval to 2201
+2172.079 (0) The time we have been running (2171.3) is approaching the resumption interval (2201) - increasing resumption interval to 2202
+2172.224 (0) Table 6z67j4d_posts: finishing file(s) (2, 7485.7 KB)
+2172.785 (0) Table 6z67j4d_redirection_404: Total expected rows (via COUNT): 2
+2173.059 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2173.194 (0) Table 6z67j4d_redirection_404: Rows added in this batch (next record: 661216): 2 (uncompressed bytes in this segment=1481) in 0.65 seconds
+2173.518 (0) The time we have been running (2173.2) is approaching the resumption interval (2202) - increasing resumption interval to 2204
+2173.770 (0) Table 6z67j4d_redirection_404: finishing file(s) (2, 0.7 KB)
+2174.282 (0) Table 6z67j4d_redirection_groups: Total expected rows (via COUNT): 2
+2174.402 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2174.605 (0) Table 6z67j4d_redirection_groups: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=939) in 0.36 seconds
+2174.976 (0) The time we have been running (2174.7) is approaching the resumption interval (2204) - increasing resumption interval to 2205
+2175.401 (0) The time we have been running (2175.2) is approaching the resumption interval (2205) - increasing resumption interval to 2206
+2175.686 (0) Table 6z67j4d_redirection_groups: finishing file(s) (2, 0.5 KB)
+2175.912 (0) Table 6z67j4d_redirection_items: Total expected rows (via COUNT): 29
+2175.985 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2176.414 (0) Table 6z67j4d_redirection_items: Rows added in this batch (next record: 31): 29 (uncompressed bytes in this segment=7141) in 0.56 seconds
+2176.768 (0) The time we have been running (2176.5) is approaching the resumption interval (2206) - increasing resumption interval to 2207
+2176.926 (0) Table 6z67j4d_redirection_items: finishing file(s) (2, 1.9 KB)
+2177.223 (0) Table 6z67j4d_redirection_logs: Total expected rows (via COUNT): 0
+2177.654 (0) Table 6z67j4d_redirection_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1059) in 0.57 seconds
+2177.926 (0) The time we have been running (2177.8) is approaching the resumption interval (2207) - increasing resumption interval to 2208
+2178.134 (0) The time we have been running (2178) is approaching the resumption interval (2208) - increasing resumption interval to 2209
+2178.252 (0) Table 6z67j4d_redirection_logs: finishing file(s) (2, 0.5 KB)
+2178.523 (0) Table 6z67j4d_snippets: Total expected rows (via COUNT): 7
+2178.690 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2178.846 (0) Table 6z67j4d_snippets: Rows added in this batch (next record: 8): 7 (uncompressed bytes in this segment=14427) in 0.42 seconds
+2179.202 (0) The time we have been running (2179) is approaching the resumption interval (2209) - increasing resumption interval to 2210
+2179.469 (0) Table 6z67j4d_snippets: finishing file(s) (2, 4.3 KB)
+2179.613 (0) Table 6z67j4d_term_relationships: Total expected rows (approximate): 184
+2179.997 (0) Table 6z67j4d_term_relationships: Rows added in this batch (next record: 1000): 184 (uncompressed bytes in this segment=3647) in 0.40 seconds
+2180.387 (0) The time we have been running (2180.1) is approaching the resumption interval (2210) - increasing resumption interval to 2211
+2180.705 (0) Table 6z67j4d_term_relationships: finishing file(s) (2, 1 KB)
+2181.278 (0) Table 6z67j4d_term_taxonomy: Total expected rows (via COUNT): 55
+2181.392 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2181.828 (0) Table 6z67j4d_term_taxonomy: Rows added in this batch (next record: 73): 55 (uncompressed bytes in this segment=2956) in 0.73 seconds
+2182.475 (0) The time we have been running (2182.1) is approaching the resumption interval (2211) - increasing resumption interval to 2213
+2182.595 (0) Table 6z67j4d_term_taxonomy: finishing file(s) (2, 0.8 KB)
+2183.212 (0) Table 6z67j4d_termmeta: Total expected rows (via COUNT): 17
+2183.386 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2183.527 (0) Table 6z67j4d_termmeta: Rows added in this batch (next record: 18): 17 (uncompressed bytes in this segment=1179) in 0.68 seconds
+2183.942 (0) The time we have been running (2183.7) is approaching the resumption interval (2213) - increasing resumption interval to 2214
+2184.520 (0) The time we have been running (2184.2) is approaching the resumption interval (2214) - increasing resumption interval to 2215
+2184.748 (0) Table 6z67j4d_termmeta: finishing file(s) (2, 0.5 KB)
+2184.995 (0) Table 6z67j4d_terms: Total expected rows (via COUNT): 55
+2185.101 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2185.504 (0) Table 6z67j4d_terms: Rows added in this batch (next record: 73): 55 (uncompressed bytes in this segment=3251) in 0.63 seconds
+2185.936 (0) The time we have been running (2185.6) is approaching the resumption interval (2215) - increasing resumption interval to 2216
+2186.186 (0) The time we have been running (2186.1) is approaching the resumption interval (2216) - increasing resumption interval to 2217
+2186.471 (0) Table 6z67j4d_terms: finishing file(s) (2, 1.3 KB)
+2187.031 (0) Table 6z67j4d_tm_taskmeta: Total expected rows (via COUNT): 0
+2187.193 (0) Table 6z67j4d_tm_taskmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=655) in 0.37 seconds
+2187.798 (0) The time we have been running (2187.3) is approaching the resumption interval (2217) - increasing resumption interval to 2218
+2188.398 (0) The time we have been running (2188.1) is approaching the resumption interval (2218) - increasing resumption interval to 2219
+2188.571 (0) Table 6z67j4d_tm_taskmeta: finishing file(s) (2, 0.4 KB)
+2188.960 (0) Table 6z67j4d_tm_tasks: Total expected rows (via COUNT): 0
+2189.315 (0) Table 6z67j4d_tm_tasks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=798) in 0.49 seconds
+2190.086 (0) The time we have been running (2189.6) is approaching the resumption interval (2219) - increasing resumption interval to 2220
+2190.570 (0) The time we have been running (2190.5) is approaching the resumption interval (2220) - increasing resumption interval to 2221
+2190.680 (0) Table 6z67j4d_tm_tasks: finishing file(s) (2, 0.4 KB)
+2191.064 (0) Table 6z67j4d_usermeta: Total expected rows (via COUNT): 316
+2191.098 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2191.313 (0) Table 6z67j4d_usermeta: Rows added in this batch (next record: 466): 316 (uncompressed bytes in this segment=120574) in 0.40 seconds
+2191.948 (0) The time we have been running (2191.7) is approaching the resumption interval (2221) - increasing resumption interval to 2222
+2192.356 (0) The time we have been running (2192.1) is approaching the resumption interval (2222) - increasing resumption interval to 2223
+2192.532 (0) Table 6z67j4d_usermeta: finishing file(s) (2, 15.5 KB)
+2192.814 (0) Table 6z67j4d_users: Total expected rows (via COUNT): 9
+2193.023 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2193.309 (0) Table 6z67j4d_users: Rows added in this batch (next record: 10): 9 (uncompressed bytes in this segment=2698) in 0.63 seconds
+2193.798 (0) The time we have been running (2193.5) is approaching the resumption interval (2223) - increasing resumption interval to 2224
+2194.031 (0) Table 6z67j4d_users: finishing file(s) (2, 1.3 KB)
+2194.266 (0) Table 6z67j4d_wfauditevents: Total expected rows (via COUNT): 0
+2194.473 (0) Table 6z67j4d_wfauditevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=763) in 0.24 seconds
+2194.951 (0) The time we have been running (2194.6) is approaching the resumption interval (2224) - increasing resumption interval to 2225
+2195.207 (0) The time we have been running (2195) is approaching the resumption interval (2225) - increasing resumption interval to 2226
+2195.415 (0) Table 6z67j4d_wfauditevents: finishing file(s) (2, 0.4 KB)
+2195.601 (0) Table 6z67j4d_wfblockediplog: Total expected rows (approximate): 0
+2195.826 (0) Table 6z67j4d_wfblockediplog: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=681) in 0.30 seconds
+2196.004 (0) Table 6z67j4d_wfblockediplog: finishing file(s) (2, 0.4 KB)
+2196.167 (0) Table 6z67j4d_wfblocks7: Total expected rows (via COUNT): 0
+2196.287 (0) Table 6z67j4d_wfblocks7: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=891) in 0.15 seconds
+2196.493 (0) The time we have been running (2196.3) is approaching the resumption interval (2226) - increasing resumption interval to 2227
+2196.741 (0) Table 6z67j4d_wfblocks7: finishing file(s) (2, 0.5 KB)
+2197.001 (0) Table 6z67j4d_wfconfig: Total expected rows (approximate): 287
+2197.807 (0) Table 6z67j4d_wfconfig: Rows added in this batch (next record: 1000): 291 (uncompressed bytes in this segment=1393978) in 0.82 seconds
+2198.399 (0) The time we have been running (2198.1) is approaching the resumption interval (2227) - increasing resumption interval to 2229
+2198.598 (0) Table 6z67j4d_wfconfig: finishing file(s) (2, 696 KB)
+2199.395 (0) Table 6z67j4d_wfcrawlers: Total expected rows (approximate): 0
+2199.608 (0) Table 6z67j4d_wfcrawlers: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=606) in 0.24 seconds
+2200.198 (0) The time we have been running (2199.7) is approaching the resumption interval (2229) - increasing resumption interval to 2230
+2200.499 (0) The time we have been running (2200.4) is approaching the resumption interval (2230) - increasing resumption interval to 2231
+2200.644 (0) Table 6z67j4d_wfcrawlers: finishing file(s) (2, 0.4 KB)
+2200.878 (0) Table 6z67j4d_wffilechanges: Total expected rows (approximate): 0
+2201.026 (0) Table 6z67j4d_wffilechanges: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=506) in 0.25 seconds
+2201.375 (0) The time we have been running (2201.1) is approaching the resumption interval (2231) - increasing resumption interval to 2232
+2201.772 (0) Table 6z67j4d_wffilechanges: finishing file(s) (2, 0.3 KB)
+2202.154 (0) Table 6z67j4d_wffilemods: Total expected rows (approximate): 17000
+2203.599 (0) Table 6z67j4d_wffilemods: Rows added in this batch (next record: 20000): 17209 (uncompressed bytes in this segment=6626795) in 1.55 seconds
+2204.017 (0) The time we have been running (2203.8) is approaching the resumption interval (2232) - increasing resumption interval to 2234
+2204.314 (0) The time we have been running (2204.2) is approaching the resumption interval (2234) - increasing resumption interval to 2235
+2204.556 (0) Table 6z67j4d_wffilemods: finishing file(s) (2, 1855 KB)
+2204.912 (0) Table 6z67j4d_wfhits: Total expected rows (via COUNT): 0
+2205.139 (0) Table 6z67j4d_wfhits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1038) in 0.34 seconds
+2205.425 (0) The time we have been running (2205.2) is approaching the resumption interval (2235) - increasing resumption interval to 2236
+2206.069 (0) Table 6z67j4d_wfhits: finishing file(s) (2, 0.5 KB)
+2206.233 (0) Table 6z67j4d_wfhoover: Total expected rows (via COUNT): 0
+2206.353 (0) Table 6z67j4d_wfhoover: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=569) in 0.17 seconds
+2206.647 (0) The time we have been running (2206.4) is approaching the resumption interval (2236) - increasing resumption interval to 2237
+2207.064 (0) Table 6z67j4d_wfhoover: finishing file(s) (2, 0.4 KB)
+2207.404 (0) Table 6z67j4d_wfissues: Total expected rows (via COUNT): 20
+2207.484 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2207.956 (0) Table 6z67j4d_wfissues: Rows added in this batch (next record: 8343): 20 (uncompressed bytes in this segment=32249) in 0.63 seconds
+2208.705 (0) The time we have been running (2208.1) is approaching the resumption interval (2237) - increasing resumption interval to 2239
+2209.020 (0) Table 6z67j4d_wfissues: finishing file(s) (2, 4.6 KB)
+2209.229 (0) Table 6z67j4d_wfknownfilelist: Total expected rows (approximate): 16198
+2210.219 (0) Table 6z67j4d_wfknownfilelist: Rows added in this batch (next record: 17210): 17210 (uncompressed bytes in this segment=3448817) in 1.01 seconds
+2210.771 (0) The time we have been running (2210.3) is approaching the resumption interval (2239) - increasing resumption interval to 2241
+2211.401 (0) The time we have been running (2211.2) is approaching the resumption interval (2241) - increasing resumption interval to 2242
+2211.577 (0) Table 6z67j4d_wfknownfilelist: finishing file(s) (2, 243.4 KB)
+2211.797 (0) Table 6z67j4d_wflivetraffichuman: Total expected rows (approximate): 0
+2212.009 (0) Table 6z67j4d_wflivetraffichuman: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=702) in 0.26 seconds
+2212.705 (0) The time we have been running (2212.2) is approaching the resumption interval (2242) - increasing resumption interval to 2243
+2212.914 (0) Table 6z67j4d_wflivetraffichuman: finishing file(s) (2, 0.4 KB)
+2213.315 (0) Table 6z67j4d_wflocs: Total expected rows (approximate): 0
+2213.607 (0) Table 6z67j4d_wflocs: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=732) in 0.31 seconds
+2213.953 (0) The time we have been running (2213.7) is approaching the resumption interval (2243) - increasing resumption interval to 2244
+2214.498 (0) The time we have been running (2214.2) is approaching the resumption interval (2244) - increasing resumption interval to 2245
+2214.789 (0) Table 6z67j4d_wflocs: finishing file(s) (2, 0.4 KB)
+2214.974 (0) Table 6z67j4d_wflogins: Total expected rows (approximate): 1987
+2215.284 (0) Table 6z67j4d_wflogins: Rows added in this batch (next record: 44126): 2000 (uncompressed bytes in this segment=445518) in 0.34 seconds
+2216.277 (0) The time we have been running (2215.5) is approaching the resumption interval (2245) - increasing resumption interval to 2246
+2216.861 (0) The time we have been running (2216.5) is approaching the resumption interval (2246) - increasing resumption interval to 2247
+2217.389 (0) Table 6z67j4d_wflogins: finishing file(s) (2, 41.5 KB)
+2217.784 (0) Table 6z67j4d_wfls_2fa_secrets: Total expected rows (via COUNT): 0
+2217.920 (0) Table 6z67j4d_wfls_2fa_secrets: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=735) in 0.31 seconds
+2218.296 (0) The time we have been running (2218.1) is approaching the resumption interval (2247) - increasing resumption interval to 2249
+2218.673 (0) Table 6z67j4d_wfls_2fa_secrets: finishing file(s) (2, 0.4 KB)
+2219.010 (0) Table 6z67j4d_wfls_passkeys: Total expected rows (via COUNT): 0
+2219.141 (0) Table 6z67j4d_wfls_passkeys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1000) in 0.22 seconds
+2220.313 (0) The time we have been running (2219.2) is approaching the resumption interval (2249) - increasing resumption interval to 2250
+2220.885 (0) The time we have been running (2220.5) is approaching the resumption interval (2250) - increasing resumption interval to 2251
+2221.328 (0) Table 6z67j4d_wfls_passkeys: finishing file(s) (2, 0.5 KB)
+2221.767 (0) Table 6z67j4d_wfls_role_counts: Total expected rows (approximate): 0
+2222.196 (0) Table 6z67j4d_wfls_role_counts: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=667) in 0.45 seconds
+2224.091 (0) The time we have been running (2222.8) is approaching the resumption interval (2251) - increasing resumption interval to 2253
+2225.329 (0) The time we have been running (2224.6) is approaching the resumption interval (2253) - increasing resumption interval to 2255
+2225.563 (0) Table 6z67j4d_wfls_role_counts: finishing file(s) (2, 0.4 KB)
+2226.173 (0) Table 6z67j4d_wfls_settings: Total expected rows (approximate): 40
+2226.934 (0) Table 6z67j4d_wfls_settings: Rows added in this batch (next record: 1000): 40 (uncompressed bytes in this segment=422308) in 0.83 seconds
+2227.745 (0) The time we have been running (2227.2) is approaching the resumption interval (2255) - increasing resumption interval to 2258
+2228.136 (0) Table 6z67j4d_wfls_settings: finishing file(s) (2, 57.7 KB)
+2228.385 (0) Table 6z67j4d_wfnotifications: Total expected rows (approximate): 33
+2228.895 (0) Table 6z67j4d_wfnotifications: Rows added in this batch (next record: 1000): 33 (uncompressed bytes in this segment=7163) in 0.53 seconds
+2229.421 (0) The time we have been running (2228.9) is approaching the resumption interval (2258) - increasing resumption interval to 2259
+2229.795 (0) The time we have been running (2229.5) is approaching the resumption interval (2259) - increasing resumption interval to 2260
+2230.546 (0) Table 6z67j4d_wfnotifications: finishing file(s) (2, 1.4 KB)
+2230.931 (0) Table 6z67j4d_wfpendingissues: Total expected rows (via COUNT): 0
+2231.040 (0) Table 6z67j4d_wfpendingissues: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=926) in 0.24 seconds
+2231.920 (0) The time we have been running (2231.2) is approaching the resumption interval (2260) - increasing resumption interval to 2262
+2232.163 (0) The time we have been running (2232) is approaching the resumption interval (2262) - increasing resumption interval to 2263
+2232.373 (0) Table 6z67j4d_wfpendingissues: finishing file(s) (2, 0.4 KB)
+2232.978 (0) Table 6z67j4d_wfreversecache: Total expected rows (approximate): 0
+2233.763 (0) Table 6z67j4d_wfreversecache: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=551) in 0.85 seconds
+2234.496 (0) The time we have been running (2234) is approaching the resumption interval (2263) - increasing resumption interval to 2265
+2234.716 (0) Table 6z67j4d_wfreversecache: finishing file(s) (2, 0.3 KB)
+2235.105 (0) Table 6z67j4d_wfsecurityevents: Total expected rows (via COUNT): 0
+2235.304 (0) Table 6z67j4d_wfsecurityevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=736) in 0.24 seconds
+2235.820 (0) The time we have been running (2235.4) is approaching the resumption interval (2265) - increasing resumption interval to 2266
+2236.630 (0) The time we have been running (2236.2) is approaching the resumption interval (2266) - increasing resumption interval to 2267
+2236.755 (0) Table 6z67j4d_wfsecurityevents: finishing file(s) (2, 0.4 KB)
+2236.925 (0) Table 6z67j4d_wfsnipcache: Total expected rows (via COUNT): 0
+2237.015 (0) Table 6z67j4d_wfsnipcache: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=774) in 0.13 seconds
+2237.459 (0) The time we have been running (2237.1) is approaching the resumption interval (2267) - increasing resumption interval to 2268
+2237.746 (0) Table 6z67j4d_wfsnipcache: finishing file(s) (2, 0.4 KB)
+2238.061 (0) Table 6z67j4d_wfstatus: Total expected rows (via COUNT): 933
+2238.702 (0) Table 6z67j4d_wfstatus: Rows added in this batch (next record: 102177): 933 (uncompressed bytes in this segment=99016) in 0.81 seconds
+2239.457 (0) The time we have been running (2238.9) is approaching the resumption interval (2268) - increasing resumption interval to 2269
+2239.763 (0) The time we have been running (2239.6) is approaching the resumption interval (2269) - increasing resumption interval to 2270
+2240.316 (0) Table 6z67j4d_wfstatus: finishing file(s) (2, 16.3 KB)
+2240.522 (0) Table 6z67j4d_wftrafficrates: Total expected rows (approximate): 0
+2240.733 (0) Table 6z67j4d_wftrafficrates: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=620) in 0.23 seconds
+2241.188 (0) The time we have been running (2240.9) is approaching the resumption interval (2270) - increasing resumption interval to 2271
+2241.570 (0) The time we have been running (2241.4) is approaching the resumption interval (2271) - increasing resumption interval to 2272
+2241.706 (0) Table 6z67j4d_wftrafficrates: finishing file(s) (2, 0.4 KB)
+2242.041 (0) Table 6z67j4d_wfwaffailures: Total expected rows (via COUNT): 0
+2242.234 (0) Table 6z67j4d_wfwaffailures: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=583) in 0.32 seconds
+2242.640 (0) The time we have been running (2242.4) is approaching the resumption interval (2272) - increasing resumption interval to 2273
+2242.913 (0) Table 6z67j4d_wfwaffailures: finishing file(s) (2, 0.4 KB)
+2243.200 (0) Table 6z67j4d_wpfm_backup: Total expected rows (via COUNT): 0
+2243.273 (0) Table 6z67j4d_wpfm_backup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=508) in 0.15 seconds
+2243.714 (0) The time we have been running (2243.5) is approaching the resumption interval (2273) - increasing resumption interval to 2274
+2243.954 (0) Table 6z67j4d_wpfm_backup: finishing file(s) (2, 0.3 KB)
+2244.931 (0) Table 6z67j4d_wpforms_logs: Total expected rows (via COUNT): 0
+2245.097 (0) Table 6z67j4d_wpforms_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=689) in 1.02 seconds
+2246.394 (0) The time we have been running (2245.6) is approaching the resumption interval (2274) - increasing resumption interval to 2276
+2247.144 (0) The time we have been running (2246.8) is approaching the resumption interval (2276) - increasing resumption interval to 2277
+2247.534 (0) Table 6z67j4d_wpforms_logs: finishing file(s) (2, 0.4 KB)
+2248.354 (0) Table 6z67j4d_wpforms_payment_meta: Total expected rows (via COUNT): 0
+2248.737 (0) Table 6z67j4d_wpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=720) in 0.72 seconds
+2249.548 (0) The time we have been running (2249.2) is approaching the resumption interval (2277) - increasing resumption interval to 2280
+2249.762 (0) Table 6z67j4d_wpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+2250.423 (0) Table 6z67j4d_wpforms_payments: Total expected rows (via COUNT): 0
+2250.789 (0) Table 6z67j4d_wpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1680) in 0.62 seconds
+2251.472 (0) The time we have been running (2250.9) is approaching the resumption interval (2280) - increasing resumption interval to 2281
+2252.044 (0) The time we have been running (2251.8) is approaching the resumption interval (2281) - increasing resumption interval to 2282
+2252.204 (0) Table 6z67j4d_wpforms_payments: finishing file(s) (2, 0.6 KB)
+2252.583 (0) Table 6z67j4d_wpforms_tasks_meta: Total expected rows (via COUNT): 3
+2252.844 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2252.991 (0) Table 6z67j4d_wpforms_tasks_meta: Rows added in this batch (next record: 6): 3 (uncompressed bytes in this segment=854) in 0.60 seconds
+2253.445 (0) The time we have been running (2253.1) is approaching the resumption interval (2282) - increasing resumption interval to 2284
+2254.012 (0) Table 6z67j4d_wpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+2254.390 (0) Table 6z67j4d_wpmailsmtp_debug_events: Total expected rows (via COUNT): 78
+2254.619 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2254.849 (0) Table 6z67j4d_wpmailsmtp_debug_events: Rows added in this batch (next record: 78): 78 (uncompressed bytes in this segment=38150) in 0.62 seconds
+2255.486 (0) The time we have been running (2255.2) is approaching the resumption interval (2284) - increasing resumption interval to 2286
+2255.786 (0) Table 6z67j4d_wpmailsmtp_debug_events: finishing file(s) (2, 2.8 KB)
+2256.295 (0) Table 6z67j4d_wpmailsmtp_tasks_meta: Total expected rows (via COUNT): 3
+2256.383 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2256.803 (0) Table 6z67j4d_wpmailsmtp_tasks_meta: Rows added in this batch (next record: 6): 3 (uncompressed bytes in this segment=893) in 0.83 seconds
+2257.594 (0) The time we have been running (2257.2) is approaching the resumption interval (2286) - increasing resumption interval to 2288
+2257.920 (0) Table 6z67j4d_wpmailsmtp_tasks_meta: finishing file(s) (2, 0.5 KB)
+2258.180 (0) Table 6z67j4d_yoast_expiring_store: Total expected rows (approximate): 0
+2258.627 (0) Table 6z67j4d_yoast_expiring_store: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=563) in 0.47 seconds
+2259.036 (0) The time we have been running (2258.7) is approaching the resumption interval (2288) - increasing resumption interval to 2289
+2259.394 (0) The time we have been running (2259.2) is approaching the resumption interval (2289) - increasing resumption interval to 2290
+2259.675 (0) Table 6z67j4d_yoast_expiring_store: finishing file(s) (2, 0.3 KB)
+2260.032 (0) Table 6z67j4d_yoast_indexable: Total expected rows (via COUNT): 150
+2260.224 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2260.848 (0) Table 6z67j4d_yoast_indexable: Rows added in this batch (next record: 460): 150 (uncompressed bytes in this segment=76064) in 1.04 seconds
+2261.458 (0) The time we have been running (2261.1) is approaching the resumption interval (2290) - increasing resumption interval to 2292
+2261.827 (0) Table 6z67j4d_yoast_indexable: finishing file(s) (2, 9.7 KB)
+2262.165 (0) Table 6z67j4d_yoast_indexable_hierarchy: Total expected rows (approximate): 147
+2262.487 (0) Table 6z67j4d_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 147 (uncompressed bytes in this segment=3305) in 0.35 seconds
+2262.769 (0) The time we have been running (2262.6) is approaching the resumption interval (2292) - increasing resumption interval to 2293
+2263.153 (0) Table 6z67j4d_yoast_indexable_hierarchy: finishing file(s) (2, 0.8 KB)
+2263.561 (0) Table 6z67j4d_yoast_migrations: Total expected rows (via COUNT): 26
+2263.652 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2263.804 (0) Table 6z67j4d_yoast_migrations: Rows added in this batch (next record: 26): 26 (uncompressed bytes in this segment=1283) in 0.45 seconds
+2264.127 (0) The time we have been running (2263.9) is approaching the resumption interval (2293) - increasing resumption interval to 2294
+2264.827 (0) The time we have been running (2264.5) is approaching the resumption interval (2294) - increasing resumption interval to 2295
+2265.094 (0) Table 6z67j4d_yoast_migrations: finishing file(s) (2, 0.6 KB)
+2265.673 (0) Table 6z67j4d_yoast_primary_term: Total expected rows (via COUNT): 13
+2265.859 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+2266.092 (0) Table 6z67j4d_yoast_primary_term: Rows added in this batch (next record: 17): 13 (uncompressed bytes in this segment=2007) in 0.68 seconds
+2266.452 (0) The time we have been running (2266.2) is approaching the resumption interval (2295) - increasing resumption interval to 2297
+2266.614 (0) Table 6z67j4d_yoast_primary_term: finishing file(s) (2, 0.8 KB)
+2266.986 (0) Table 6z67j4d_yoast_seo_links: Total expected rows (via COUNT): 756
+2267.629 (0) Table 6z67j4d_yoast_seo_links: Rows added in this batch (next record: 1774): 756 (uncompressed bytes in this segment=106019) in 0.88 seconds
+2267.919 (0) The time we have been running (2267.7) is approaching the resumption interval (2297) - increasing resumption interval to 2298
+2268.352 (0) The time we have been running (2268) is approaching the resumption interval (2298) - increasing resumption interval to 2299
+2268.579 (0) Table 6z67j4d_yoast_seo_links: finishing file(s) (2, 11.6 KB)
+2269.371 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_actions.table.tmpr113785.gz (1/87/fopen): adding to final database dump
+2269.696 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_actions.table.gz (2/87/fopen): adding to final database dump
+2269.772 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_claims.table.tmpr0.gz (3/87/fopen): adding to final database dump
+2269.911 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_claims.table.gz (4/87/fopen): adding to final database dump
+2269.968 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_groups.table.tmpr6.gz (5/87/fopen): adding to final database dump
+2270.027 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_groups.table.gz (6/87/fopen): adding to final database dump
+2270.152 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_logs.table.tmpr341330.gz (7/87/fopen): adding to final database dump
+2270.219 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_actionscheduler_logs.table.gz (8/87/fopen): adding to final database dump
+2270.552 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_bwt_failed_submissions.table.tmpr0.gz (9/87/fopen): adding to final database dump
+2270.619 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_bwt_failed_submissions.table.gz (10/87/fopen): adding to final database dump
+2270.735 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_bwt_passed_submissions.table.tmpr0.gz (11/87/fopen): adding to final database dump
+2270.894 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_bwt_passed_submissions.table.gz (12/87/fopen): adding to final database dump
+2270.994 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_commentmeta.table.tmpr0.gz (13/87/fopen): adding to final database dump
+2271.060 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_commentmeta.table.gz (14/87/fopen): adding to final database dump
+2271.144 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_comments.table.tmpr0.gz (15/87/fopen): adding to final database dump
+2271.210 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_comments.table.gz (16/87/fopen): adding to final database dump
+2271.277 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_db7_forms.table.tmpr19.gz (17/87/fopen): adding to final database dump
+2271.369 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_db7_forms.table.gz (18/87/fopen): adding to final database dump
+2271.468 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_events.table.tmpr0.gz (19/87/fopen): adding to final database dump
+2271.777 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_events.table.gz (20/87/fopen): adding to final database dump
+2271.882 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_notes.table.tmpr0.gz (21/87/fopen): adding to final database dump
+2271.953 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_notes.table.gz (22/87/fopen): adding to final database dump
+2272.019 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_notes_users_relations.table.tmpr0.gz (23/87/fopen): adding to final database dump
+2272.077 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_notes_users_relations.table.gz (24/87/fopen): adding to final database dump
+2272.180 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_submissions.table.tmpr261.gz (25/87/fopen): adding to final database dump
+2272.227 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_submissions.table.gz (26/87/fopen): adding to final database dump
+2272.327 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_submissions_actions_log.table.tmpr442.gz (27/87/fopen): adding to final database dump
+2272.386 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_submissions_actions_log.table.gz (28/87/fopen): adding to final database dump
+2272.418 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_submissions_values.table.tmpr1608.gz (29/87/fopen): adding to final database dump
+2272.706 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_e_submissions_values.table.gz (30/87/fopen): adding to final database dump
+2272.831 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_entry.table.tmpr0.gz (31/87/fopen): adding to final database dump
+2272.994 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_entry.table.gz (32/87/fopen): adding to final database dump
+2273.090 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_entry_meta.table.tmpr0.gz (33/87/fopen): adding to final database dump
+2273.160 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_entry_meta.table.gz (34/87/fopen): adding to final database dump
+2273.284 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_reports.table.tmpr2.gz (35/87/fopen): adding to final database dump
+2273.335 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_reports.table.gz (36/87/fopen): adding to final database dump
+2273.419 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_views.table.tmpr0.gz (37/87/fopen): adding to final database dump
+2273.494 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_frmt_form_views.table.gz (38/87/fopen): adding to final database dump
+2273.627 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_indexnow_failed_submissions.table.tmpr0.gz (39/87/fopen): adding to final database dump
+2273.698 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_indexnow_failed_submissions.table.gz (40/87/fopen): adding to final database dump
+2273.813 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_indexnow_passed_submissions.table.tmpr0.gz (41/87/fopen): adding to final database dump
+2273.932 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_indexnow_passed_submissions.table.gz (42/87/fopen): adding to final database dump
+2274.193 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_links.table.tmpr0.gz (43/87/fopen): adding to final database dump
+2274.302 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_links.table.gz (44/87/fopen): adding to final database dump
+2274.435 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_options.table.tmpr656591.gz (45/87/fopen): adding to final database dump
+2274.515 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_options.table.gz (46/87/fopen): adding to final database dump
+2274.585 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxe_google_cats.table.tmpr505833.gz (47/87/fopen): adding to final database dump
+2274.663 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxe_google_cats.table.gz (48/87/fopen): adding to final database dump
+2274.743 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxe_posts.table.tmpr6.gz (49/87/fopen): adding to final database dump
+2274.807 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxe_posts.table.gz (50/87/fopen): adding to final database dump
+2274.930 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxe_templates.table.tmpr2.gz (51/87/fopen): adding to final database dump
+2275.085 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxe_templates.table.gz (52/87/fopen): adding to final database dump
+2275.486 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_files.table.tmpr3.gz (53/87/fopen): adding to final database dump
+2275.560 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_files.table.gz (54/87/fopen): adding to final database dump
+2275.677 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_hash.table.tmpr1.gz (55/87/fopen): adding to final database dump
+2275.744 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_hash.table.gz (56/87/fopen): adding to final database dump
+2275.898 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_history.table.tmpr2.gz (57/87/fopen): adding to final database dump
+2276.040 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_history.table.gz (58/87/fopen): adding to final database dump
+2276.235 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_images.table.tmpr0.gz (59/87/fopen): adding to final database dump
+2276.452 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_images.table.gz (60/87/fopen): adding to final database dump
+2276.622 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_imports.table.tmpr2.gz (61/87/fopen): adding to final database dump
+2276.735 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_imports.table.gz (62/87/fopen): adding to final database dump
+2276.853 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_posts.table.tmpr0.gz (63/87/fopen): adding to final database dump
+2276.927 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_posts.table.gz (64/87/fopen): adding to final database dump
+2276.985 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_templates.table.tmpr0.gz (65/87/fopen): adding to final database dump
+2277.069 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_pmxi_templates.table.gz (66/87/fopen): adding to final database dump
+2277.218 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_postmeta.table.tmpr57245.gz (67/87/fopen): adding to final database dump
+2277.645 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_postmeta.table.tmpr61199.gz (68/87/fopen): adding to final database dump
+2277.736 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_postmeta.table.gz (69/87/fopen): adding to final database dump
+2277.801 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_posts.table.tmpr9391.gz (70/87/fopen): adding to final database dump
+2278.106 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_posts.table.gz (71/87/fopen): adding to final database dump
+2278.354 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_404.table.tmpr661217.gz (72/87/fopen): adding to final database dump
+2278.452 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_404.table.gz (73/87/fopen): adding to final database dump
+2278.563 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_groups.table.tmpr3.gz (74/87/fopen): adding to final database dump
+2278.627 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_groups.table.gz (75/87/fopen): adding to final database dump
+2279.097 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_items.table.tmpr32.gz (76/87/fopen): adding to final database dump
+2279.218 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_items.table.gz (77/87/fopen): adding to final database dump
+2279.309 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_logs.table.tmpr0.gz (78/87/fopen): adding to final database dump
+2279.420 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_redirection_logs.table.gz (79/87/fopen): adding to final database dump
+2279.510 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_snippets.table.tmpr9.gz (80/87/fopen): adding to final database dump
+2279.701 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_snippets.table.gz (81/87/fopen): adding to final database dump
+2279.726 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_term_relationships.table.tmpr1001.gz (82/87/fopen): adding to final database dump
+2279.776 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_term_relationships.table.gz (83/87/fopen): adding to final database dump
+2279.809 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_term_taxonomy.table.tmpr74.gz (84/87/fopen): adding to final database dump
+2279.923 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_term_taxonomy.table.gz (85/87/fopen): adding to final database dump
+2280.051 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_termmeta.table.tmpr19.gz (86/87/fopen): adding to final database dump
+2280.126 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_termmeta.table.gz (87/87/fopen): adding to final database dump
+2280.223 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_terms.table.tmpr74.gz (88/87/fopen): adding to final database dump
+2280.260 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_terms.table.gz (89/87/fopen): adding to final database dump
+2280.335 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_tm_taskmeta.table.tmpr0.gz (90/87/fopen): adding to final database dump
+2280.376 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_tm_taskmeta.table.gz (91/87/fopen): adding to final database dump
+2280.552 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_tm_tasks.table.tmpr0.gz (92/87/fopen): adding to final database dump
+2280.626 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_tm_tasks.table.gz (93/87/fopen): adding to final database dump
+2280.677 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_usermeta.table.tmpr467.gz (94/87/fopen): adding to final database dump
+2280.827 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_usermeta.table.gz (95/87/fopen): adding to final database dump
+2280.876 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_users.table.tmpr11.gz (96/87/fopen): adding to final database dump
+2280.960 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_users.table.gz (97/87/fopen): adding to final database dump
+2281.090 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfauditevents.table.tmpr0.gz (98/87/fopen): adding to final database dump
+2281.193 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfauditevents.table.gz (99/87/fopen): adding to final database dump
+2281.451 (0) The time we have been running (2281.3) is approaching the resumption interval (2299) - increasing resumption interval to 2312
+2281.676 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfblockediplog.table.tmpr1.gz (100/87/fopen): adding to final database dump
+2281.797 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfblockediplog.table.gz (101/87/fopen): adding to final database dump
+2281.876 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfblocks7.table.tmpr0.gz (102/87/fopen): adding to final database dump
+2281.960 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfblocks7.table.gz (103/87/fopen): adding to final database dump
+2282.009 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfconfig.table.tmpr1001.gz (104/87/fopen): adding to final database dump
+2282.066 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfconfig.table.gz (105/87/fopen): adding to final database dump
+2282.135 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfcrawlers.table.tmpr1.gz (106/87/fopen): adding to final database dump
+2282.377 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfcrawlers.table.gz (107/87/fopen): adding to final database dump
+2282.429 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wffilechanges.table.tmpr1.gz (108/87/fopen): adding to final database dump
+2282.459 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wffilechanges.table.gz (109/87/fopen): adding to final database dump
+2282.485 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wffilemods.table.tmpr20001.gz (110/87/fopen): adding to final database dump
+2282.644 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wffilemods.table.gz (111/87/fopen): adding to final database dump
+2282.771 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfhits.table.tmpr0.gz (112/87/fopen): adding to final database dump
+2282.818 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfhits.table.gz (113/87/fopen): adding to final database dump
+2282.940 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfhoover.table.tmpr0.gz (114/87/fopen): adding to final database dump
+2283.095 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfhoover.table.gz (115/87/fopen): adding to final database dump
+2283.141 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfissues.table.tmpr8344.gz (116/87/fopen): adding to final database dump
+2283.190 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfissues.table.gz (117/87/fopen): adding to final database dump
+2283.264 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfknownfilelist.table.tmpr17211.gz (118/87/fopen): adding to final database dump
+2283.470 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfknownfilelist.table.gz (119/87/fopen): adding to final database dump
+2283.586 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wflivetraffichuman.table.tmpr1.gz (120/87/fopen): adding to final database dump
+2283.777 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wflivetraffichuman.table.gz (121/87/fopen): adding to final database dump
+2284.032 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wflocs.table.tmpr1.gz (122/87/fopen): adding to final database dump
+2284.608 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wflocs.table.gz (123/87/fopen): adding to final database dump
+2284.851 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wflogins.table.tmpr44127.gz (124/87/fopen): adding to final database dump
+2284.997 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wflogins.table.gz (125/87/fopen): adding to final database dump
+2285.168 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_2fa_secrets.table.tmpr0.gz (126/87/fopen): adding to final database dump
+2285.395 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_2fa_secrets.table.gz (127/87/fopen): adding to final database dump
+2285.493 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_passkeys.table.tmpr0.gz (128/87/fopen): adding to final database dump
+2285.584 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_passkeys.table.gz (129/87/fopen): adding to final database dump
+2285.658 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_role_counts.table.tmpr1.gz (130/87/fopen): adding to final database dump
+2285.801 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_role_counts.table.gz (131/87/fopen): adding to final database dump
+2286.013 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_settings.table.tmpr1001.gz (132/87/fopen): adding to final database dump
+2286.279 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfls_settings.table.gz (133/87/fopen): adding to final database dump
+2287.064 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfnotifications.table.tmpr1001.gz (134/87/fopen): adding to final database dump
+2287.305 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfnotifications.table.gz (135/87/fopen): adding to final database dump
+2287.495 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfpendingissues.table.tmpr0.gz (136/87/fopen): adding to final database dump
+2287.611 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfpendingissues.table.gz (137/87/fopen): adding to final database dump
+2287.794 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfreversecache.table.tmpr1.gz (138/87/fopen): adding to final database dump
+2288.234 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfreversecache.table.gz (139/87/fopen): adding to final database dump
+2288.419 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfsecurityevents.table.tmpr0.gz (140/87/fopen): adding to final database dump
+2288.650 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfsecurityevents.table.gz (141/87/fopen): adding to final database dump
+2288.856 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfsnipcache.table.tmpr0.gz (142/87/fopen): adding to final database dump
+2288.996 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfsnipcache.table.gz (143/87/fopen): adding to final database dump
+2289.459 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfstatus.table.tmpr102178.gz (144/87/fopen): adding to final database dump
+2289.797 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfstatus.table.gz (145/87/fopen): adding to final database dump
+2290.013 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wftrafficrates.table.tmpr1.gz (146/87/fopen): adding to final database dump
+2290.119 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wftrafficrates.table.gz (147/87/fopen): adding to final database dump
+2291.556 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfwaffailures.table.tmpr0.gz (148/87/fopen): adding to final database dump
+2292.575 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wfwaffailures.table.gz (149/87/fopen): adding to final database dump
+2293.236 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpfm_backup.table.tmpr0.gz (150/87/fopen): adding to final database dump
+2293.627 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpfm_backup.table.gz (151/87/fopen): adding to final database dump
+2293.927 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_logs.table.tmpr0.gz (152/87/fopen): adding to final database dump
+2294.144 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_logs.table.gz (153/87/fopen): adding to final database dump
+2294.368 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_payment_meta.table.tmpr0.gz (154/87/fopen): adding to final database dump
+2294.468 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_payment_meta.table.gz (155/87/fopen): adding to final database dump
+2294.668 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_payments.table.tmpr0.gz (156/87/fopen): adding to final database dump
+2294.776 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_payments.table.gz (157/87/fopen): adding to final database dump
+2294.960 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_tasks_meta.table.tmpr7.gz (158/87/fopen): adding to final database dump
+2295.251 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpforms_tasks_meta.table.gz (159/87/fopen): adding to final database dump
+2295.528 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpmailsmtp_debug_events.table.tmpr79.gz (160/87/fopen): adding to final database dump
+2295.955 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpmailsmtp_debug_events.table.gz (161/87/fopen): adding to final database dump
+2296.151 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpmailsmtp_tasks_meta.table.tmpr7.gz (162/87/fopen): adding to final database dump
+2296.642 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_wpmailsmtp_tasks_meta.table.gz (163/87/fopen): adding to final database dump
+2297.246 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_expiring_store.table.tmpr1.gz (164/87/fopen): adding to final database dump
+2297.703 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_expiring_store.table.gz (165/87/fopen): adding to final database dump
+2298.652 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_indexable.table.tmpr461.gz (166/87/fopen): adding to final database dump
+2299.003 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_indexable.table.gz (167/87/fopen): adding to final database dump
+2299.251 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_indexable_hierarchy.table.tmpr1001.gz (168/87/fopen): adding to final database dump
+2299.494 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_indexable_hierarchy.table.gz (169/87/fopen): adding to final database dump
+2299.586 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_migrations.table.tmpr27.gz (170/87/fopen): adding to final database dump
+2299.652 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_migrations.table.gz (171/87/fopen): adding to final database dump
+2299.753 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_primary_term.table.tmpr18.gz (172/87/fopen): adding to final database dump
+2299.861 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_primary_term.table.gz (173/87/fopen): adding to final database dump
+2299.926 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_seo_links.table.tmpr1775.gz (174/87/fopen): adding to final database dump
+2299.994 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db-table-6z67j4d_yoast_seo_links.table.gz (175/87/fopen): adding to final database dump
+2300.822 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz: finished writing out complete database file (20343.1 KB)
+2301.785 (0) Total database tables backed up: 87 (backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz, size: 20831446, sha1: 5f2221b682dc799517687de60da56ed3a7a8f016, sha256: 0cd4b16de91aa1a487f8c988d1d43e9ed88751c45c2a56260ade4a8c96f0eaf9)
+2304.175 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip: plugins: This file has already been successfully uploaded
+2304.263 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip: themes: This file has already been successfully uploaded
+2304.373 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip: uploads: This file has already been successfully uploaded
+2304.450 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip: uploads: This file has already been successfully uploaded
+2304.533 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip: uploads: This file has already been successfully uploaded
+2304.723 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-mu-plugins.zip: mu-plugins: This file has not yet been successfully uploaded: will queue
+2304.947 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip: others: This file has already been successfully uploaded
+2305.254 (0) backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz: db: This file has not yet been successfully uploaded: will queue
+2305.754 (0) Saving backup history. Total backup size: 1.1 GB
+2306.177 (0) Requesting upload of the files that have not yet been successfully uploaded (2)
+2307.593 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+2307.819 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+2309.760 (0) Google Drive: quota usage: used=9997.7 MB, total=15360 MB, available=5362.3 MB
+2310.150 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-mu-plugins.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+2315.560 (0) The time we have been running (2315.3) is approaching the resumption interval (2312) - increasing resumption interval to 2346
+2315.683 (0) Googledrive chunked upload: 100 % uploaded
+2315.917 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-mu-plugins.zip uploaded in 4.29 seconds
+2316.014 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-mu-plugins.zip
+2316.500 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-mu-plugins.zip: OK
+2317.438 (0) Google Drive: quota usage: used=9997.7 MB, total=15360 MB, available=5362.3 MB
+2317.527 (0) Google Drive: backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+2320.293 (0) The time we have been running (2320.1) is approaching the resumption interval (2346) - increasing resumption interval to 2351
+2320.383 (0) Googledrive chunked upload: 5 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 121.2 / 172)
+2322.312 (0) The time we have been running (2322.1) is approaching the resumption interval (2351) - increasing resumption interval to 2353
+2322.410 (0) Googledrive chunked upload: 15.1 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 121.2 / 172)
+2324.985 (0) The time we have been running (2324.8) is approaching the resumption interval (2353) - increasing resumption interval to 2355
+2325.316 (0) Googledrive chunked upload: 35.2 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 121.2 / 172)
+2328.502 (0) The time we have been running (2328.3) is approaching the resumption interval (2355) - increasing resumption interval to 2359
+2328.560 (0) Googledrive chunked upload: 75.5 % uploaded (15728640)
+2332.740 (0) The time we have been running (2332.6) is approaching the resumption interval (2359) - increasing resumption interval to 2363
+2332.820 (0) Googledrive chunked upload: 100 % uploaded (15728640)
+2332.937 (0) Google Drive: OK: Archive backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz uploaded in 15.35 seconds
+2332.966 (0) Recording as successfully uploaded: backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz
+2333.063 (0) Deleting local file: backup_2026-08-17-1644_Zealver_5978acdcb9c4-db.gz: OK
+2333.144 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=5, retain_db=5
+2333.186 (0) Number of backup sets in history: 7; groups (db): 1
+2333.241 (0) Examining (for databases) backup set with group_id=0, nonce=5978acdcb9c4, datestamp=1786965292 (Aug 17 2026 11:14:52)
+2333.283 (0) This backup set is the backup set just made, so will not be deleted.
+2333.283 (0) Examining (for databases) backup set with group_id=0, nonce=7fffc16fe289, datestamp=1759306584 (Oct 01 2025 08:16:24)
+2333.283 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2333.324 (0) Examining (for databases) backup set with group_id=0, nonce=dcb05ed5f5de, datestamp=1758701766 (Sep 24 2025 08:16:06)
+2333.324 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2333.324 (0) Examining (for databases) backup set with group_id=0, nonce=c99786c2320c, datestamp=1756887358 (Sep 03 2025 08:15:58)
+2333.324 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2333.325 (0) Examining (for databases) backup set with group_id=0, nonce=e61853d699f7, datestamp=1756282581 (Aug 27 2025 08:16:21)
+2333.325 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2333.325 (0) Examining (for databases) backup set with group_id=0, nonce=a51ab633800d, datestamp=1756104924 (Aug 25 2025 06:55:24)
+2333.325 (0) 1756104924: db: this set includes a database (backup_2025-08-25-1225_Zealver_a51ab633800d-db.gz); db count is now 5
+2333.325 (0) 1756104924: db: over retain limit (5); will delete this database
+2336.473 (0) Google Drive: backup_2025-08-25-1225_Zealver_a51ab633800d-db.gz: Deletion failed: file was not found
+2336.832 (0) The time we have been running (2336.6) is approaching the resumption interval (2363) - increasing resumption interval to 2367
+2336.982 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+2337.020 (0) Examining (for databases) backup set with group_id=0, nonce=463a21bf7c85, datestamp=1680619611 (Apr 04 2023 14:46:51)
+2337.049 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+2337.049 (0) Number of backup sets in history: 7; groups (files): 1
+2337.078 (0) Examining (for files) backup set with nonce=5978acdcb9c4, datestamp=1786965292 (Aug 17 2026 11:14:52)
+2337.078 (0) This backup set is the backup set just made, so will not be deleted.
+2337.107 (0) This backup set is the backup set just made, so will not be deleted.
+2337.108 (0) This backup set is the backup set just made, so will not be deleted.
+2337.108 (0) This backup set is the backup set just made, so will not be deleted.
+2337.108 (0) This backup set is the backup set just made, so will not be deleted.
+2337.108 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2337.136 (0) Examining (for files) backup set with nonce=7fffc16fe289, datestamp=1759306584 (Oct 01 2025 08:16:24)
+2337.136 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2337.136 (0) Examining (for files) backup set with nonce=dcb05ed5f5de, datestamp=1758701766 (Sep 24 2025 08:16:06)
+2337.137 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2337.137 (0) Examining (for files) backup set with nonce=c99786c2320c, datestamp=1756887358 (Sep 03 2025 08:15:58)
+2337.137 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2337.137 (0) Examining (for files) backup set with nonce=e61853d699f7, datestamp=1756282581 (Aug 27 2025 08:16:21)
+2337.137 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2337.137 (0) Examining (for files) backup set with nonce=a51ab633800d, datestamp=1756104924 (Aug 25 2025 06:55:24)
+2337.137 (0) plugins: over retain limit (5); will delete this file entity
+2337.137 (0) themes: over retain limit (5); will delete this file entity
+2337.137 (0) uploads: over retain limit (5); will delete this file entity
+2337.137 (0) mu-plugins: over retain limit (5); will delete this file entity
+2337.137 (0) others: over retain limit (5); will delete this file entity
+2338.659 (0) Google Drive: backup_2025-08-25-1225_Zealver_a51ab633800d-plugins.zip: Deletion failed: file was not found
+2338.686 (0) Google Drive: backup_2025-08-25-1225_Zealver_a51ab633800d-themes.zip: Deletion failed: file was not found
+2338.716 (0) Google Drive: backup_2025-08-25-1225_Zealver_a51ab633800d-uploads.zip: Deletion failed: file was not found
+2338.853 (0) Google Drive: backup_2025-08-25-1225_Zealver_a51ab633800d-mu-plugins.zip: Deletion failed: file was not found
+2338.882 (0) Google Drive: backup_2025-08-25-1225_Zealver_a51ab633800d-others.zip: Deletion failed: file was not found
+2339.061 (0) The time we have been running (2339) is approaching the resumption interval (2367) - increasing resumption interval to 2369
+2339.349 (0) This backup set is now empty; will remove from history
+2339.440 (0) Corresponding log file (log.a51ab633800d.txt) not found - must have already been deleted
+2339.515 (0) Examining (for files) backup set with nonce=463a21bf7c85, datestamp=1680619611 (Apr 04 2023 14:46:51)
+2339.515 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+2339.515 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+2339.515 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+2339.515 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+2339.516 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+2339.561 (0) Retain: saving new backup history (sets now: 6) and finishing retain operation
+2339.736 (0) Resume backup (5978acdcb9c4, 0): finish run
+2339.998 (0) Decremented the semaphore (fd) by 1
+2340.082 (0) Semaphore (fd) unlocked
+2340.145 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+2340.773 (0) Deleting zip manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-plugins.zip.list.tmp)
+2340.833 (0) Deleting zip manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-themes.zip.list.tmp)
+2340.907 (0) Deleting zip manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads.zip.list.tmp)
+2340.977 (0) Deleting zip manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads2.zip.list.tmp)
+2341.029 (0) Deleting zip manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-uploads3.zip.list.tmp)
+2341.124 (0) Deleting zip manifest (backup_2026-08-17-1644_Zealver_5978acdcb9c4-others.zip.list.tmp)
+2341.165 (0) No email will/can be sent - the user has not configured an email address.
+2341.209 (0) The backup succeeded and is now complete

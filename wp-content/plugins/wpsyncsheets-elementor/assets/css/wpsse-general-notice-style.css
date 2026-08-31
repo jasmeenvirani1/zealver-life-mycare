@@ -1,0 +1,11 @@
+.wppse-notice{
+	padding: 10px 0px 23px 0px;
+}
+.wppse-notice img {
+	float:left;
+	margin-right: 10px;
+}
+.wppse-notice p {
+	padding-left: 64px !important;
+	padding-top: 11px !important;
+}

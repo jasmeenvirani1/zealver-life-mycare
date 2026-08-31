@@ -1,0 +1,281 @@
+# Copyright (C) 2026 Creative Werk Designs
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WPSyncSheets Lite For Elementor 1.6.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpsyncsheets-elementor\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-27T10:58:46+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wpsyncsheets-elementor\n"
+
+#. Plugin Name of the plugin
+#: wpsyncsheets-lite-elementor.php
+msgid "WPSyncSheets Lite For Elementor"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wpsyncsheets-lite-elementor.php
+msgid "https://www.wpsyncsheets.com/wpsyncsheets-for-elementor/"
+msgstr ""
+
+#. Description of the plugin
+#: wpsyncsheets-lite-elementor.php
+msgid "Save all Elementor Pro Form entries to Google Spreadsheet"
+msgstr ""
+
+#. Author of the plugin
+#: wpsyncsheets-lite-elementor.php
+msgid "Creative Werk Designs"
+msgstr ""
+
+#. Author URI of the plugin
+#: wpsyncsheets-lite-elementor.php
+msgid "http://www.creativewerkdesigns.com/"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:79
+msgid "Header Logo"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:80
+msgid "Quick Feedback"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:95
+msgid "If you have a moment, please share why you are deactivating this plugin."
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:126
+msgid "I consent to WPSyncSheets plugins collecting all the information I submit through this form and using it to respond to my inquiry."
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:128
+msgid "We value your feedback and do not collect personal data."
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:128
+msgid "Privacy Policy"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:133
+msgid "Submit and Deactivate"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:134
+msgid "Skip and Deactivate"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:185
+msgid "The plugin didn't work as expected"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:186
+msgid "What did you expect?"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:189
+msgid "I found a better plugin"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:190
+msgid "Please share which plugin"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:193
+msgid "The plugin is not working"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:194
+msgid "Please share your issue. So we can fix that for other users."
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:197
+msgid "It's a temporary deactivation"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:201
+msgid "Other"
+msgstr ""
+
+#: feedback/class-wpssle-usersfeedback.php:202
+msgid "Please share the reason"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:42
+#: includes/class-wpssle-form-sheets-action.php:281
+#: includes/class-wpssle-form-sheets-action.php:316
+#: includes/class-wpssle-form-sheets-action.php:381
+msgid "WPSyncSheets"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:274
+msgid "Please genearate authentication code from Google Sheet Setting"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:275
+#: includes/class-wpssle-form-sheets-action.php:304
+msgid "Click Here"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:303
+msgid "Error: Invalid Token - Revoke Token with Google Sheet Setting and try again."
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:391
+msgid "Select Spreadsheet"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:402
+msgid "Spreadsheet Name"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:414
+msgid "Sheet Name"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:422
+msgid "Select Sheet Name"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:434
+msgid "View Spreadsheet"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:452
+msgid "Sheet Headers Mapping Form Fields"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:479
+msgid "Submission Date"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:480
+#: includes/class-wpssle-form-sheets-action.php:496
+msgid "Pro"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:495
+msgid "Page Referer URL"
+msgstr ""
+
+#: includes/class-wpssle-form-sheets-action.php:504
+msgid "Freeze Headers"
+msgstr ""
+
+#: includes/class-wpssle-google-api-functions.php:280
+msgid "Create New Spreadsheet"
+msgstr ""
+
+#: includes/class-wpssle-notification.php:145
+msgid "Leave A Review?"
+msgstr ""
+
+#: includes/class-wpssle-notification.php:146
+msgid "We hope you've enjoyed using Inline WPSyncSheets Lite For Elementor! Would you consider leaving us a review on WordPress.org?"
+msgstr ""
+
+#: includes/class-wpssle-notification.php:148
+msgid "Sure! I'd love to!"
+msgstr ""
+
+#: includes/class-wpssle-notification.php:149
+msgid "I've already left a review"
+msgstr ""
+
+#: includes/class-wpssle-notification.php:150
+msgid "Maybe Later"
+msgstr ""
+
+#: includes/class-wpssle-notification.php:151
+msgid "Never show again"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:160
+msgid "WPSyncSheets Lite"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:752
+msgid "View Documentation"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1357
+msgid "Google API Settings"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1360
+msgid "Google APIs allow you to embed Google Services in your online site. To connect Google Drive and Google Sheets with your WordPress website, you need to generate dedicated API keys. To begin the process, kindly log in to your Gmail Account and follow the link to initiate the setup "
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1362
+msgid "click here"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1377
+msgid "Client ID"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1392
+msgid "Client Secret Key"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1411
+msgid "Client Token"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1421
+msgid "Click here to generate an Authentication Token"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1481
+msgid "Authorized Domain : "
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1500
+msgid "Authorised redirect URIs : "
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1831
+msgid "Select Google Spreeadsheet"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1929
+msgid "- Please select spreadsheet : WPSyncSheets"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1934
+msgid "- Please enter spreadsheet name : WPSyncSheets"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1939
+msgid "- Please enter sheet name : WPSyncSheets"
+msgstr ""
+
+#: includes/class-wpssle-plugin-settings.php:1943
+msgid "- Please select sheet headers : WPSyncSheets"
+msgstr ""
+
+#: wpsyncsheets-lite-elementor.php:86
+msgid "WPSyncSheets For Elementor"
+msgstr ""
+
+#: wpsyncsheets-lite-elementor.php:136
+msgid "Settings"
+msgstr ""
+
+#: wpsyncsheets-lite-elementor.php:177
+msgid "WPSyncSheets Lite For Elementor plugin requires "
+msgstr ""
+
+#: wpsyncsheets-lite-elementor.php:177
+msgid "Elementor Pro"
+msgstr ""
+
+#: wpsyncsheets-lite-elementor.php:177
+msgid " plugin to be active!"
+msgstr ""

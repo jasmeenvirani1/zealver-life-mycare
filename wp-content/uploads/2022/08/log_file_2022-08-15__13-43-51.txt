@@ -1,0 +1,83 @@
+
+---Downloaded files---
+The import files for: Import Pairgiver Home 1 were successfully downloaded!
+Initial max execution time = 600
+Files info:
+Site URL = https://zealver.life
+Data file = /home/zealver/public_html/wp-content/themes/pairgiver/sample-data/contents-demo.xml
+Widget file = /home/zealver/public_html/wp-content/themes/pairgiver/sample-data/widget-settings.json
+Customizer file = /home/zealver/public_html/wp-content/themes/pairgiver/sample-data/customizer-data.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+

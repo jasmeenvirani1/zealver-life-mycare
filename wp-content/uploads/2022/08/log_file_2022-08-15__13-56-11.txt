@@ -1,0 +1,171 @@
+
+---Downloaded files---
+The import files for: Import Pairgiver Home 2 were successfully downloaded!
+Initial max execution time = 600
+Files info:
+Site URL = https://zealver.life
+Data file = /home/zealver/public_html/wp-content/themes/pairgiver/sample-data/contents-demo.xml
+Widget file = /home/zealver/public_html/wp-content/themes/pairgiver/sample-data/widget-settings.json
+Customizer file = /home/zealver/public_html/wp-content/themes/pairgiver/sample-data/customizer-data.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Primary Sidebar : 
+
+pairgiver Search - No Title - Imported
+Categories - Category - Imported
+pairgiver Recent Posts - Recent News - Imported
+Custom HTML - No Title - Imported
+Custom HTML - No Title - Imported
+Tag Cloud - No Title - Imported
+
+Sidebar Stories : 
+
+Custom HTML - No Title - Imported
+Custom HTML - No Title - Imported
+
+Sidebar Services : 
+
+Custom HTML - No Title - Imported
+Custom HTML - No Title - Imported
+Text - No Title - Imported
+
+Sidebar Donation : 
+
+Categories - Category - Imported
+pairgiver Recent Posts - Recent News - Imported
+Custom HTML - No Title - Imported
+Text - No Title - Imported
+
+Header Text : 
+
+Custom HTML - No Title - Imported
+
+Footer One Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer Two Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer Three Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer Four Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer One Widget Home 1 : 
+
+Custom HTML - No Title - Imported
+
+Footer Two Widget Home 1 : 
+
+Custom HTML - No Title - Imported
+
+Footer Three Widget Home 1 : 
+
+Custom HTML - No Title - Imported
+
+Footer One Widget Home 2 : 
+
+Custom HTML - No Title - Imported
+
+Footer Two Widget Home 2 : 
+
+Custom HTML - No Title - Imported
+
+Footer Three Widget Home 2 : 
+
+Custom HTML - No Title - Imported
+
+Footer Four Widget Home 2 : 
+
+Custom HTML - No Title - Imported
+
+Footer Five Widget Home 2 : 
+
+Custom HTML - No Title - Imported
+
+
+
+---Importing customizer settings---
+Error: The customizer import file is not in a correct format. Please make sure to use the correct customizer import file.
+
+---ocdi/after_import---
+

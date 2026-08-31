@@ -1,0 +1,38 @@
+# WordPress sensitive files
+wp-config.php
+.htaccess
+.htaccess-org
+.htaccess.bk
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+.tmp
+.tmb/
+.user.ini
+
+# WordPress temporary/config folders
+.wp-cli/
+
+# Database backups
+*.sql
+*.mariadb.sql
+*.mariadb.binarysafe.sql
+
+# Local/helper scripts
+db-export.php
+db-import.php
+update_query.sql
+
+# OS/system
+.DS_Store
+
+# Large backups / archives (must never be committed)
+wp-content/ai1wm-backups/
+*.wpress
+wp-content/plugins-backup.zip
+wp-content/uploads/wp-migrate-db/
+*.zip
+*.gz

@@ -1,0 +1,1129 @@
+0000.000 (0) Opened log file at time: Wed, 15 Jul 2026 08:16:25 +0000 on https://www.zealver.life
+0000.008 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.3 WP: 6.9.4 PHP: 8.1.29 (apache2handler, Linux ip-172-31-42-144 6.8.0-1057-aws #60~22.04.1-Ubuntu SMP Wed May 27 08:16:59 UTC 2026 x86_64) MySQL: 8.0.44 (max packet size=67108864) WPLANG: en_US Server: Apache safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 15.6M | 18M) multisite: N openssl: OpenSSL 3.0.2 15 Mar 2022 mcrypt: N LANG: C WP Proxy: disabled ZipArchive::addFile: Y
+0000.013 (0) Free space on disk containing Updraft's temporary directory: 15496.4 MB
+0000.026 (0) Tasks: Backup files: 1 (schedule: weekly) Backup DB:  (schedule: weekly)
+0000.032 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.047 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1783498779, seconds_ago=604606)
+0000.067 (0) Set semaphore last lock (fd) time to 2026-07-15 08:16:25
+0000.072 (0) Semaphore lock (fd) complete
+0000.090 (0) Backup run: resumption=0, nonce=1a7f3a011304, file_nonce=1a7f3a011304 begun at=1784103385 (0s ago), job type=backup
+0000.100 (0) Scheduling a resumption (1) after 300 seconds (1784103685) in case this run gets aborted
+0000.119 (0) Checking if we have a zip executable available
+0000.124 (0) Testing: /usr/bin/zip
+0000.131 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.136 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.141 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.146 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.151 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.163 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.169 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.180 (0) Working binary zip found: /usr/bin/zip
+0000.191 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.196 (0) Creation of backups of directories: beginning
+0000.216 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0000.426 (0) Total entities for the zip file: 3336 directories, 17689 files (0 skipped as non-modified), 293.7 MB
+0000.434 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0000.441 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0000.449 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0000.455 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0000.462 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0000.470 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0000.476 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0000.483 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0000.489 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0000.495 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0000.501 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (22.6 MB, 17689 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0002.266 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: size is now: 9.80 MB
+0002.282 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1100 files added (on-disk size: 10030.1 KB)
+0002.290 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1200 files added (on-disk size: 10030.1 KB)
+0002.296 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1300 files added (on-disk size: 10030.1 KB)
+0002.303 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1400 files added (on-disk size: 10030.1 KB)
+0002.309 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1500 files added (on-disk size: 10030.1 KB)
+0002.316 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1600 files added (on-disk size: 10030.1 KB)
+0002.322 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1700 files added (on-disk size: 10030.1 KB)
+0002.328 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1800 files added (on-disk size: 10030.1 KB)
+0002.335 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 1900 files added (on-disk size: 10030.1 KB)
+0002.341 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2000 files added (on-disk size: 10030.1 KB)
+0002.347 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (16 MB, 17689 files batched, 1001 (2002) added so far); re-opening (prior size: 10030.1 KB)
+0003.041 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: size is now: 13.90 MB
+0003.055 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2100 files added (on-disk size: 14280.1 KB)
+0003.062 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2200 files added (on-disk size: 14280.1 KB)
+0003.069 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2300 files added (on-disk size: 14280.1 KB)
+0003.076 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2400 files added (on-disk size: 14280.1 KB)
+0003.082 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2500 files added (on-disk size: 14280.1 KB)
+0003.090 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2600 files added (on-disk size: 14280.1 KB)
+0003.099 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2700 files added (on-disk size: 14280.1 KB)
+0003.106 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2800 files added (on-disk size: 14280.1 KB)
+0003.114 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 2900 files added (on-disk size: 14280.1 KB)
+0003.124 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3000 files added (on-disk size: 14280.1 KB)
+0003.131 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (13.2 MB, 17689 files batched, 1001 (3003) added so far); re-opening (prior size: 14280.1 KB)
+0003.725 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: size is now: 18.80 MB
+0003.739 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3100 files added (on-disk size: 19301 KB)
+0003.745 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3200 files added (on-disk size: 19301 KB)
+0003.752 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3300 files added (on-disk size: 19301 KB)
+0003.759 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3400 files added (on-disk size: 19301 KB)
+0003.768 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3500 files added (on-disk size: 19301 KB)
+0003.775 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3600 files added (on-disk size: 19301 KB)
+0003.781 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3700 files added (on-disk size: 19301 KB)
+0003.787 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3800 files added (on-disk size: 19301 KB)
+0003.794 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 3900 files added (on-disk size: 19301 KB)
+0003.801 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4000 files added (on-disk size: 19301 KB)
+0003.807 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (20.7 MB, 17689 files batched, 1001 (4004) added so far); re-opening (prior size: 19301 KB)
+0004.988 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: size is now: 24.40 MB
+0005.001 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4100 files added (on-disk size: 24988.6 KB)
+0005.008 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4200 files added (on-disk size: 24988.6 KB)
+0005.014 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4300 files added (on-disk size: 24988.6 KB)
+0005.020 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4400 files added (on-disk size: 24988.6 KB)
+0005.027 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4500 files added (on-disk size: 24988.6 KB)
+0005.033 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4600 files added (on-disk size: 24988.6 KB)
+0005.040 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4700 files added (on-disk size: 24988.6 KB)
+0005.046 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4800 files added (on-disk size: 24988.6 KB)
+0005.052 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 4900 files added (on-disk size: 24988.6 KB)
+0005.059 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5000 files added (on-disk size: 24988.6 KB)
+0005.064 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (23.4 MB, 17689 files batched, 1001 (5005) added so far); re-opening (prior size: 24988.6 KB)
+0006.513 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: size is now: 31.40 MB
+0006.528 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5100 files added (on-disk size: 32150.5 KB)
+0006.536 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5200 files added (on-disk size: 32150.5 KB)
+0006.543 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5300 files added (on-disk size: 32150.5 KB)
+0006.550 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5400 files added (on-disk size: 32150.5 KB)
+0006.557 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5500 files added (on-disk size: 32150.5 KB)
+0006.563 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5600 files added (on-disk size: 32150.5 KB)
+0006.572 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5700 files added (on-disk size: 32150.5 KB)
+0006.578 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5800 files added (on-disk size: 32150.5 KB)
+0006.585 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 5900 files added (on-disk size: 32150.5 KB)
+0006.592 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6000 files added (on-disk size: 32150.5 KB)
+0006.598 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.8 MB, 17689 files batched, 1001 (6006) added so far); re-opening (prior size: 32150.5 KB)
+0007.331 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6100 files added (on-disk size: 35507.3 KB)
+0007.339 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6200 files added (on-disk size: 35507.3 KB)
+0007.345 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6300 files added (on-disk size: 35507.3 KB)
+0007.352 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6400 files added (on-disk size: 35507.3 KB)
+0007.358 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6500 files added (on-disk size: 35507.3 KB)
+0007.365 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6600 files added (on-disk size: 35507.3 KB)
+0007.371 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6700 files added (on-disk size: 35507.3 KB)
+0007.382 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6800 files added (on-disk size: 35507.3 KB)
+0007.392 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 6900 files added (on-disk size: 35507.3 KB)
+0007.400 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7000 files added (on-disk size: 35507.3 KB)
+0007.409 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (4.2 MB, 17689 files batched, 1001 (7007) added so far); re-opening (prior size: 35507.3 KB)
+0007.726 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7100 files added (on-disk size: 37054.1 KB)
+0007.733 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7200 files added (on-disk size: 37054.1 KB)
+0007.739 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7300 files added (on-disk size: 37054.1 KB)
+0007.746 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7400 files added (on-disk size: 37054.1 KB)
+0007.752 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7500 files added (on-disk size: 37054.1 KB)
+0007.758 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7600 files added (on-disk size: 37054.1 KB)
+0007.764 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7700 files added (on-disk size: 37054.1 KB)
+0007.771 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7800 files added (on-disk size: 37054.1 KB)
+0007.777 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 7900 files added (on-disk size: 37054.1 KB)
+0007.783 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8000 files added (on-disk size: 37054.1 KB)
+0007.789 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (12.9 MB, 17689 files batched, 1001 (8008) added so far); re-opening (prior size: 37054.1 KB)
+0008.382 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: size is now: 43.70 MB
+0008.397 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8100 files added (on-disk size: 44794.8 KB)
+0008.404 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8200 files added (on-disk size: 44794.8 KB)
+0008.410 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8300 files added (on-disk size: 44794.8 KB)
+0008.418 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8400 files added (on-disk size: 44794.8 KB)
+0008.424 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8500 files added (on-disk size: 44794.8 KB)
+0008.431 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8600 files added (on-disk size: 44794.8 KB)
+0008.437 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8700 files added (on-disk size: 44794.8 KB)
+0008.444 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8800 files added (on-disk size: 44794.8 KB)
+0008.450 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 8900 files added (on-disk size: 44794.8 KB)
+0008.457 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9000 files added (on-disk size: 44794.8 KB)
+0008.462 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (20.7 MB, 17689 files batched, 1001 (9009) added so far); re-opening (prior size: 44794.8 KB)
+0009.651 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9100 files added (on-disk size: 51235.2 KB)
+0009.658 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9200 files added (on-disk size: 51235.2 KB)
+0009.664 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9300 files added (on-disk size: 51235.2 KB)
+0009.670 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9400 files added (on-disk size: 51235.2 KB)
+0009.676 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9500 files added (on-disk size: 51235.2 KB)
+0009.682 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9600 files added (on-disk size: 51235.2 KB)
+0009.689 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9700 files added (on-disk size: 51235.2 KB)
+0009.695 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9800 files added (on-disk size: 51235.2 KB)
+0009.701 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 9900 files added (on-disk size: 51235.2 KB)
+0009.708 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10000 files added (on-disk size: 51235.2 KB)
+0009.713 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.6 MB, 17689 files batched, 1001 (10010) added so far); re-opening (prior size: 51235.2 KB)
+0010.592 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10100 files added (on-disk size: 54615.4 KB)
+0010.600 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10200 files added (on-disk size: 54615.4 KB)
+0010.607 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10300 files added (on-disk size: 54615.4 KB)
+0010.614 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10400 files added (on-disk size: 54615.4 KB)
+0010.620 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10500 files added (on-disk size: 54615.4 KB)
+0010.628 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10600 files added (on-disk size: 54615.4 KB)
+0010.636 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10700 files added (on-disk size: 54615.4 KB)
+0010.642 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10800 files added (on-disk size: 54615.4 KB)
+0010.648 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 17689 files batched, 822 (10832) added so far); re-opening (prior size: 54615.4 KB)
+0012.142 (0) A useful amount of data was added after this amount of zip processing: 1.8 s (normalised: 1.8 s, rate: 14614.8 KB/s)
+0012.165 (0) Performance is good - will increase the amount of data we attempt to batch (time=1.7688729763031, normalised_time=1.7516503478789, max_time=12.151972055435, data points known=1, old_max_bytes=26214400, new_max_bytes=109116522)
+0012.179 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 10900 files added (on-disk size: 62250.9 KB)
+0012.187 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11000 files added (on-disk size: 62250.9 KB)
+0012.194 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11100 files added (on-disk size: 62250.9 KB)
+0012.201 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11200 files added (on-disk size: 62250.9 KB)
+0012.208 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11300 files added (on-disk size: 62250.9 KB)
+0012.215 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11400 files added (on-disk size: 62250.9 KB)
+0012.225 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11500 files added (on-disk size: 62250.9 KB)
+0012.232 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11600 files added (on-disk size: 62250.9 KB)
+0012.239 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11700 files added (on-disk size: 62250.9 KB)
+0012.246 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11800 files added (on-disk size: 62250.9 KB)
+0012.252 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (34.3 MB, 17689 files batched, 1001 (11833) added so far); re-opening (prior size: 62250.9 KB)
+0013.866 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 11900 files added (on-disk size: 70359.7 KB)
+0013.873 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12000 files added (on-disk size: 70359.7 KB)
+0013.879 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12100 files added (on-disk size: 70359.7 KB)
+0013.886 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12200 files added (on-disk size: 70359.7 KB)
+0013.893 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12300 files added (on-disk size: 70359.7 KB)
+0013.903 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12400 files added (on-disk size: 70359.7 KB)
+0013.914 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12500 files added (on-disk size: 70359.7 KB)
+0013.922 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12600 files added (on-disk size: 70359.7 KB)
+0013.933 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12700 files added (on-disk size: 70359.7 KB)
+0013.943 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12800 files added (on-disk size: 70359.7 KB)
+0013.953 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (15.2 MB, 17689 files batched, 1001 (12834) added so far); re-opening (prior size: 70359.7 KB)
+0014.680 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 12900 files added (on-disk size: 74363.4 KB)
+0014.688 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13000 files added (on-disk size: 74363.4 KB)
+0014.694 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13100 files added (on-disk size: 74363.4 KB)
+0014.701 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13200 files added (on-disk size: 74363.4 KB)
+0014.707 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13300 files added (on-disk size: 74363.4 KB)
+0014.714 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13400 files added (on-disk size: 74363.4 KB)
+0014.720 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13500 files added (on-disk size: 74363.4 KB)
+0014.728 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13600 files added (on-disk size: 74363.4 KB)
+0014.734 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13700 files added (on-disk size: 74363.4 KB)
+0014.740 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13800 files added (on-disk size: 74363.4 KB)
+0014.746 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (20.3 MB, 17689 files batched, 1001 (13835) added so far); re-opening (prior size: 74363.4 KB)
+0015.659 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 13900 files added (on-disk size: 80393.3 KB)
+0015.666 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14000 files added (on-disk size: 80393.3 KB)
+0015.672 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14100 files added (on-disk size: 80393.3 KB)
+0015.678 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14200 files added (on-disk size: 80393.3 KB)
+0015.685 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14300 files added (on-disk size: 80393.3 KB)
+0015.691 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14400 files added (on-disk size: 80393.3 KB)
+0015.698 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14500 files added (on-disk size: 80393.3 KB)
+0015.704 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14600 files added (on-disk size: 80393.3 KB)
+0015.711 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14700 files added (on-disk size: 80393.3 KB)
+0015.717 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14800 files added (on-disk size: 80393.3 KB)
+0015.723 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (16.5 MB, 17689 files batched, 1001 (14836) added so far); re-opening (prior size: 80393.3 KB)
+0016.496 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 14900 files added (on-disk size: 84553.6 KB)
+0016.505 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15000 files added (on-disk size: 84553.6 KB)
+0016.514 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15100 files added (on-disk size: 84553.6 KB)
+0016.527 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15200 files added (on-disk size: 84553.6 KB)
+0016.540 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15300 files added (on-disk size: 84553.6 KB)
+0016.551 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15400 files added (on-disk size: 84553.6 KB)
+0016.568 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15500 files added (on-disk size: 84553.6 KB)
+0016.580 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15600 files added (on-disk size: 84553.6 KB)
+0016.594 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15700 files added (on-disk size: 84553.6 KB)
+0016.601 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15800 files added (on-disk size: 84553.6 KB)
+0016.625 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.7 MB, 17689 files batched, 1001 (15837) added so far); re-opening (prior size: 84553.6 KB)
+0017.077 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 15900 files added (on-disk size: 88533.4 KB)
+0017.088 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16000 files added (on-disk size: 88533.4 KB)
+0017.099 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16100 files added (on-disk size: 88533.4 KB)
+0017.108 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16200 files added (on-disk size: 88533.4 KB)
+0017.119 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16300 files added (on-disk size: 88533.4 KB)
+0017.134 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16400 files added (on-disk size: 88533.4 KB)
+0017.147 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16500 files added (on-disk size: 88533.4 KB)
+0017.161 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16600 files added (on-disk size: 88533.4 KB)
+0017.173 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16700 files added (on-disk size: 88533.4 KB)
+0017.185 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16800 files added (on-disk size: 88533.4 KB)
+0017.202 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (3.3 MB, 17689 files batched, 1001 (16838) added so far); re-opening (prior size: 88533.4 KB)
+0017.540 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 16900 files added (on-disk size: 89707.1 KB)
+0017.553 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17000 files added (on-disk size: 89707.1 KB)
+0017.566 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17100 files added (on-disk size: 89707.1 KB)
+0017.578 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17200 files added (on-disk size: 89707.1 KB)
+0017.593 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17300 files added (on-disk size: 89707.1 KB)
+0017.602 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17400 files added (on-disk size: 89707.1 KB)
+0017.613 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17500 files added (on-disk size: 89707.1 KB)
+0017.624 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.tmp: 17600 files added (on-disk size: 89707.1 KB)
+0018.637 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.list-temp.tmp)
+0018.671 (0) Successfully created zip file manifest (size: 1605282)
+0019.574 (0) Created plugins zip (0) - 95919.4 KB in 19.3 s (4958.4 KB/s) (sha1: 7a0f94e9c9ae7c5ad0321b9598c8e2dee793a3fd, sha256: daacef5ef0faec0f2f243e0a815bb865e0b4e98797f7e1d84204c226220710a8)
+0019.615 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0019.626 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0021.553 (0) Google Drive: quota usage: used=7726.2 MB, total=15360 MB, available=7633.8 MB
+0021.558 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0023.180 (0) Googledrive chunked upload: 1.1 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 22.1 / 42)
+0024.015 (0) Googledrive chunked upload: 3.2 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 22.1 / 42)
+0024.717 (0) Googledrive chunked upload: 7.5 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 22.1 / 42)
+0025.461 (0) Googledrive chunked upload: 16 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 22.1 / 42)
+0026.567 (0) Googledrive chunked upload: 33.1 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 22.1 / 42)
+0028.327 (0) Googledrive chunked upload: 67.3 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 22.1 / 42)
+0031.437 (0) Googledrive chunked upload: 100 % uploaded (66060288)
+0031.456 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip uploaded in 9.89 seconds
+0031.461 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip
+0031.491 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip: OK
+0031.515 (0) Beginning creation of dump of themes (split every: 400 MB)
+0031.533 (0) Total entities for the zip file: 101 directories, 474 files (0 skipped as non-modified), 23.3 MB
+0031.539 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0031.545 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0031.553 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0031.559 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0032.334 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.tmp: size is now: 13.10 MB
+0032.350 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.list-temp.tmp)
+0032.357 (0) Successfully created zip file manifest (size: 32199)
+0032.511 (0) Created themes zip (0) - 13410.4 KB in 1 s (13636.7 KB/s) (sha1: 838cf3f6d99b22095a4bf1e6432f143dec8d5487, sha256: 09f6990f331eadb7ef525b813c8770b1ef9eb765886f00f2ee9ef09503decc98)
+0032.536 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0032.542 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0033.025 (0) Google Drive: quota usage: used=7819.9 MB, total=15360 MB, available=7540.1 MB
+0033.031 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0034.811 (0) Googledrive chunked upload: 7.6 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 19 / 42)
+0035.370 (0) Googledrive chunked upload: 22.9 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 19 / 42)
+0036.140 (0) Googledrive chunked upload: 53.5 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 19 / 42)
+0038.605 (0) Googledrive chunked upload: 100 % uploaded (7340032)
+0038.624 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip uploaded in 5.59 seconds
+0038.630 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip
+0038.644 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip: OK
+0038.663 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots
+0038.668 (0) Looking for candidates to backup in: /var/www/Zealver_website/wp-content/uploads
+0038.675 (0) finding files: woocommerce-placeholder-768x768.png: adding to list (1)
+0038.680 (0) finding files: 2019: adding to list (2)
+0038.686 (0) finding files: 2025: adding to list (3)
+0038.691 (0) finding files: forminator: adding to list (4)
+0038.697 (0) finding files: wp-migrate-db: adding to list (5)
+0038.703 (0) finding files: woocommerce-placeholder-750x350.png: adding to list (6)
+0038.708 (0) finding files: wpcode: adding to list (7)
+0038.714 (0) finding files: woocommerce-placeholder-450x450.png: adding to list (8)
+0038.720 (0) finding files: woocommerce-placeholder-150x150.png: adding to list (9)
+0038.726 (0) finding files: woocommerce-placeholder-370x270.png: adding to list (10)
+0038.731 (0) finding files: cfdb7_uploads: adding to list (11)
+0038.736 (0) finding files: woocommerce-placeholder-550x380.png: adding to list (12)
+0038.742 (0) finding files: wpcf7_uploads: adding to list (13)
+0038.748 (0) finding files: woocommerce-placeholder-600x600.png: adding to list (14)
+0038.753 (0) finding files: sb-instagram-feed-images: adding to list (15)
+0038.758 (0) finding files: wpallexport: adding to list (16)
+0038.764 (0) finding files: tlp-team: adding to list (17)
+0038.769 (0) finding files: 2022: adding to list (18)
+0038.774 (0) finding files: wpo-plugins-tables-list.json: adding to list (19)
+0038.780 (0) finding files: visual-portfolio: adding to list (20)
+0038.785 (0) finding files: woocommerce-placeholder-360x340.png: adding to list (21)
+0038.792 (0) finding files: wpforms: adding to list (22)
+0038.798 (0) finding files: custom-backups: skipping: excluded by options (glob)
+0038.805 (0) finding files: custom-css-js: adding to list (23)
+0038.812 (0) finding files: elementor: adding to list (24)
+0038.819 (0) finding files: 2024: adding to list (25)
+0038.826 (0) finding files: essential-addons-elementor: adding to list (26)
+0038.831 (0) finding files: woocommerce-placeholder-1024x1024.png: adding to list (27)
+0038.837 (0) finding files: 2021: adding to list (28)
+0038.843 (0) finding files: .class-wp-cache.php: adding to list (29)
+0038.848 (0) finding files: premium-addons-elementor: adding to list (30)
+0038.854 (0) finding files: woocommerce-placeholder.png: adding to list (31)
+0038.859 (0) finding files: smush-2d352a51f1a27e1a845e.log: adding to list (32)
+0038.864 (0) finding files: woocommerce-placeholder-300x300.png: adding to list (33)
+0038.869 (0) finding files: index.php: adding to list (34)
+0038.874 (0) finding files: wpallimport: adding to list (35)
+0038.880 (0) finding files: 2026: adding to list (36)
+0038.886 (0) finding files: wp-file-manager-pro: adding to list (37)
+0038.892 (0) finding files: woocommerce-placeholder-750x750.png: adding to list (38)
+0038.900 (0) finding files: woocommerce-placeholder-100x100.png: adding to list (39)
+0038.908 (0) finding files: 2023: adding to list (40)
+0038.914 (0) finding files: 2018: adding to list (41)
+0038.921 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0039.001 (0) Total entities for the zip file: 103 directories, 8033 files (0 skipped as non-modified), 893.9 MB
+0039.008 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 104.1 MB added on this batch (109.5 MB, 8033 files batched, 77 (77) added so far); re-opening (prior size: 0 KB)
+0039.869 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: size is now: 109.50 MB
+0039.881 (0) A useful amount of data was added after this amount of zip processing: 1.5 s (normalised: 1.4 s, rate: 74372.6 KB/s)
+0039.894 (0) Performance is good - will increase the amount of data we attempt to batch (time=1.507807970047, normalised_time=1.4327739808367, max_time=39.887177944183, data points known=1, old_max_bytes=109116522, new_max_bytes=209715200)
+0039.906 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 100 files added (on-disk size: 112172.9 KB)
+0039.913 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 200 files added (on-disk size: 112172.9 KB)
+0039.919 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 300 files added (on-disk size: 112172.9 KB)
+0039.926 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 400 files added (on-disk size: 112172.9 KB)
+0039.932 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 500 files added (on-disk size: 112172.9 KB)
+0039.938 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 600 files added (on-disk size: 112172.9 KB)
+0039.945 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 700 files added (on-disk size: 112172.9 KB)
+0039.951 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 800 files added (on-disk size: 112172.9 KB)
+0039.958 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 900 files added (on-disk size: 112172.9 KB)
+0039.964 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1000 files added (on-disk size: 112172.9 KB)
+0039.970 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (66.3 MB, 8033 files batched, 1001 (1078) added so far); re-opening (prior size: 112172.9 KB)
+0042.102 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: size is now: 174.90 MB
+0042.120 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1100 files added (on-disk size: 179104.3 KB)
+0042.131 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1200 files added (on-disk size: 179104.3 KB)
+0042.140 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1300 files added (on-disk size: 179104.3 KB)
+0042.148 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1400 files added (on-disk size: 179104.3 KB)
+0042.158 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1500 files added (on-disk size: 179104.3 KB)
+0042.167 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1600 files added (on-disk size: 179104.3 KB)
+0042.174 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1700 files added (on-disk size: 179104.3 KB)
+0042.182 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1800 files added (on-disk size: 179104.3 KB)
+0042.189 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 1900 files added (on-disk size: 179104.3 KB)
+0042.196 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2000 files added (on-disk size: 179104.3 KB)
+0042.203 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (67.9 MB, 8033 files batched, 1001 (2079) added so far); re-opening (prior size: 179104.3 KB)
+0043.603 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: size is now: 238.70 MB
+0043.617 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2100 files added (on-disk size: 244431.9 KB)
+0043.624 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2200 files added (on-disk size: 244431.9 KB)
+0043.630 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2300 files added (on-disk size: 244431.9 KB)
+0043.637 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2400 files added (on-disk size: 244431.9 KB)
+0043.644 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2500 files added (on-disk size: 244431.9 KB)
+0043.650 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2600 files added (on-disk size: 244431.9 KB)
+0043.658 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2700 files added (on-disk size: 244431.9 KB)
+0043.669 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2800 files added (on-disk size: 244431.9 KB)
+0043.686 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 2900 files added (on-disk size: 244431.9 KB)
+0043.695 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3000 files added (on-disk size: 244431.9 KB)
+0043.707 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (77.8 MB, 8033 files batched, 1001 (3080) added so far); re-opening (prior size: 244431.9 KB)
+0046.072 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: size is now: 316.00 MB
+0046.085 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3100 files added (on-disk size: 323585.6 KB)
+0046.092 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3200 files added (on-disk size: 323585.6 KB)
+0046.099 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3300 files added (on-disk size: 323585.6 KB)
+0046.105 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3400 files added (on-disk size: 323585.6 KB)
+0046.112 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3500 files added (on-disk size: 323585.6 KB)
+0046.119 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3600 files added (on-disk size: 323585.6 KB)
+0046.126 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3700 files added (on-disk size: 323585.6 KB)
+0046.133 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3800 files added (on-disk size: 323585.6 KB)
+0046.143 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 3900 files added (on-disk size: 323585.6 KB)
+0046.155 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4000 files added (on-disk size: 323585.6 KB)
+0046.165 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (52.9 MB, 8033 files batched, 1001 (4081) added so far); re-opening (prior size: 323585.6 KB)
+0049.090 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: size is now: 369.00 MB
+0049.108 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4100 files added (on-disk size: 377900.7 KB)
+0049.119 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4200 files added (on-disk size: 377900.7 KB)
+0049.129 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4300 files added (on-disk size: 377900.7 KB)
+0049.138 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4400 files added (on-disk size: 377900.7 KB)
+0049.150 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4500 files added (on-disk size: 377900.7 KB)
+0049.161 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.tmp: 4600 files added (on-disk size: 377900.7 KB)
+0049.169 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (28.4 MB, 539 (4620) files added so far); last ratio: 1; re-opening (prior size: 377900.7 KB)
+0051.781 (0) Zip size is at/near split limit (396.5 MB / 400 MB) - bumping index (from: 0)
+0055.393 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.list-temp.tmp)
+0055.404 (0) Successfully created zip file manifest (size: 292496)
+0055.417 (0) Created uploads zip (0) - 406040.9 KB in 12.9 s (31571.6 KB/s) (checksums: sha1: 9088e6eb8ec18629e81084634127e3601ea44f45, sha256: 924235f1f33b4e7df80fb773b22e7b4830bd508831544046512ec3e6cf51d903)
+0055.449 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0055.454 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0055.974 (0) Google Drive: quota usage: used=7833 MB, total=15360 MB, available=7527 MB
+0055.980 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0057.595 (0) Googledrive chunked upload: 0.3 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 21.4 / 42)
+0058.471 (0) Googledrive chunked upload: 0.8 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 21.4 / 42)
+0058.945 (0) Googledrive chunked upload: 1.8 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 21.4 / 42)
+0059.870 (0) Googledrive chunked upload: 3.8 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 21.4 / 42)
+0061.115 (0) Googledrive chunked upload: 7.8 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 21.4 / 42)
+0063.209 (0) Googledrive chunked upload: 15.9 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 21.4 / 42)
+0066.030 (0) Googledrive chunked upload: 32 % uploaded (133169152)
+0068.879 (0) Googledrive chunked upload: 48.2 % uploaded (200278016)
+0071.599 (0) Googledrive chunked upload: 64.3 % uploaded (267386880)
+0074.626 (0) Googledrive chunked upload: 80.4 % uploaded (334495744)
+0077.300 (0) Googledrive chunked upload: 96.6 % uploaded (401604608)
+0079.884 (0) Googledrive chunked upload: 100 % uploaded (401604608)
+0079.902 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip uploaded in 23.92 seconds
+0079.908 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip
+0079.984 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip: OK
+0079.997 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0 MB, 1 (4621) files added so far); re-opening (prior size: 0 KB)
+0080.015 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: size is now: 0.00 MB
+0080.028 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 4700 files added (on-disk size: 26.7 KB)
+0080.035 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 4800 files added (on-disk size: 26.7 KB)
+0080.043 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 4900 files added (on-disk size: 26.7 KB)
+0080.051 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5000 files added (on-disk size: 26.7 KB)
+0080.061 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5100 files added (on-disk size: 26.7 KB)
+0080.068 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5200 files added (on-disk size: 26.7 KB)
+0080.075 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5300 files added (on-disk size: 26.7 KB)
+0080.081 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5400 files added (on-disk size: 26.7 KB)
+0080.088 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5500 files added (on-disk size: 26.7 KB)
+0080.095 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5600 files added (on-disk size: 26.7 KB)
+0080.108 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (107.4 MB, 8033 files batched, 1001 (5622) added so far); re-opening (prior size: 26.7 KB)
+0082.078 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: size is now: 106.60 MB
+0082.095 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5700 files added (on-disk size: 109149.9 KB)
+0082.101 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5800 files added (on-disk size: 109149.9 KB)
+0082.110 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 5900 files added (on-disk size: 109149.9 KB)
+0082.117 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6000 files added (on-disk size: 109149.9 KB)
+0082.124 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6100 files added (on-disk size: 109149.9 KB)
+0082.134 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6200 files added (on-disk size: 109149.9 KB)
+0082.144 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6300 files added (on-disk size: 109149.9 KB)
+0082.157 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 200 MB added on this batch (200.1 MB, 8033 files batched, 766 (6388) added so far); re-opening (prior size: 109149.9 KB)
+0084.536 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: size is now: 306.80 MB
+0084.548 (0) A useful amount of data was added after this amount of zip processing: 3.2 s (normalised: 3.2 s, rate: 64551.2 KB/s)
+0084.554 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=3.1745541095734, normalised_time=3.1726767986459, max_time=84.553230047226, data points known=1, max_bytes=209715200)
+0084.565 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6400 files added (on-disk size: 314211.6 KB)
+0084.572 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6500 files added (on-disk size: 314211.6 KB)
+0084.578 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: 6600 files added (on-disk size: 314211.6 KB)
+0084.584 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (84.9 MB, 288 (6676) files added so far); last ratio: 1; re-opening (prior size: 314211.6 KB)
+0087.049 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.tmp: size is now: 391.80 MB
+0087.061 (0) Zip size is at/near split limit (391.8 MB / 400 MB) - bumping index (from: 1)
+0090.793 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.list-temp.tmp)
+0090.803 (0) Successfully created zip file manifest (size: 119130)
+0090.815 (0) Created uploads zip (1) - 401223.4 KB in 31.6 s (12679.2 KB/s) (checksums: sha1: 31b06b94d38ed631bb58c4ebac476b304a95365a, sha256: 5d0e2aeeb0ef38ebbbbab89a586fdc4e4bd829441ddf3e6b9f18b7f87181542c)
+0090.850 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0090.855 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0091.646 (0) Google Drive: quota usage: used=8229.5 MB, total=15360 MB, available=7130.5 MB
+0091.652 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0092.937 (0) Googledrive chunked upload: 0.3 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 21.1 / 42)
+0093.569 (0) Googledrive chunked upload: 0.8 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 21.1 / 42)
+0094.316 (0) Googledrive chunked upload: 1.8 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 21.1 / 42)
+0095.266 (0) Googledrive chunked upload: 3.8 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 21.1 / 42)
+0096.446 (0) Googledrive chunked upload: 7.9 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 21.1 / 42)
+0098.003 (0) Googledrive chunked upload: 16.1 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 21.1 / 42)
+0100.590 (0) Googledrive chunked upload: 32.4 % uploaded (133169152)
+0103.355 (0) Googledrive chunked upload: 48.7 % uploaded (200278016)
+0105.906 (0) Googledrive chunked upload: 65.1 % uploaded (267386880)
+0108.382 (0) Googledrive chunked upload: 81.4 % uploaded (334495744)
+0110.874 (0) Googledrive chunked upload: 97.7 % uploaded (401604608)
+0113.069 (0) Googledrive chunked upload: 100 % uploaded (401604608)
+0113.086 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip uploaded in 21.43 seconds
+0113.094 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip
+0113.164 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip: OK
+0113.177 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0 MB, 1 (6677) files added so far); re-opening (prior size: 0 KB)
+0113.193 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: size is now: 0.00 MB
+0113.205 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 6700 files added (on-disk size: 4.1 KB)
+0113.212 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 6800 files added (on-disk size: 4.1 KB)
+0113.219 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 6900 files added (on-disk size: 4.1 KB)
+0113.226 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7000 files added (on-disk size: 4.1 KB)
+0113.232 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7100 files added (on-disk size: 4.1 KB)
+0113.238 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7200 files added (on-disk size: 4.1 KB)
+0113.245 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7300 files added (on-disk size: 4.1 KB)
+0113.251 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7400 files added (on-disk size: 4.1 KB)
+0113.257 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7500 files added (on-disk size: 4.1 KB)
+0113.264 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7600 files added (on-disk size: 4.1 KB)
+0113.271 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (78.1 MB, 8033 files batched, 1001 (7678) added so far); re-opening (prior size: 4.1 KB)
+0115.335 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: size is now: 75.30 MB
+0115.352 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7700 files added (on-disk size: 77062.1 KB)
+0115.362 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7800 files added (on-disk size: 77062.1 KB)
+0115.373 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 7900 files added (on-disk size: 77062.1 KB)
+0115.383 (0) Zip: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: 8000 files added (on-disk size: 77062.1 KB)
+0115.900 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.tmp: size is now: 96.00 MB
+0115.919 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.list-temp.tmp)
+0115.926 (0) Successfully created zip file manifest (size: 81552)
+0116.810 (0) Created uploads zip (2) - 98292.2 KB in 26 s (3783.1 KB/s) (sha1: 176871de4019702955146f177403f9867e939e8c, sha256: 0e19ae1ae0de6ea13b314e9ca0f153588db48d1eed460e3f986659f89df1877e)
+0116.830 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0116.836 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0117.307 (0) Google Drive: quota usage: used=8621.3 MB, total=15360 MB, available=6738.7 MB
+0117.312 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0118.983 (0) Googledrive chunked upload: 1 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 19.1 / 42)
+0119.676 (0) Googledrive chunked upload: 3.1 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 19.1 / 42)
+0120.568 (0) Googledrive chunked upload: 7.3 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 19.1 / 42)
+0121.525 (0) Googledrive chunked upload: 15.6 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 19.1 / 42)
+0122.654 (0) Googledrive chunked upload: 32.3 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 19.1 / 42)
+0124.257 (0) Googledrive chunked upload: 65.6 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 19.1 / 42)
+0127.155 (0) Googledrive chunked upload: 100 % uploaded (66060288)
+0127.174 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip uploaded in 9.86 seconds
+0127.180 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip
+0127.231 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip: OK
+0127.254 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0127.268 (0) Total entities for the zip file: 1 directories, 1 files (0 skipped as non-modified), 0 MB
+0127.288 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip.tmp: size is now: 0.00 MB
+0127.302 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip.list-temp.tmp)
+0127.308 (0) Successfully created zip file manifest (size: 71)
+0127.331 (0) Created mu-plugins zip (0) - 1.9 KB in 0.1 s (28.5 KB/s) (sha1: fd478171cca2074b8a5ba874900a0d6c4ee50579, sha256: 1db221882ea89a93e32b3cb3a35eae978906e79c880ef98fc5e1b84b38532dbf)
+0127.349 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0127.355 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0128.008 (0) Google Drive: quota usage: used=8621.3 MB, total=15360 MB, available=6738.7 MB
+0128.013 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0131.550 (0) Googledrive chunked upload: 100 % uploaded
+0131.568 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip uploaded in 3.55 seconds
+0131.574 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip
+0131.585 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip: OK
+0131.606 (0) Beginning backup of other directories found in the content directory (index: 0)
+0131.612 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0131.617 (0) Looking for candidates to backup in: /var/www/Zealver_website/wp-content
+0131.623 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0131.629 (0) finding files: litespeed: adding to list (1)
+0131.635 (0) finding files: plugins: skipping: this is the plugins directory
+0131.641 (0) finding files: ai1wm-backups: skipping: excluded by options (glob)
+0131.646 (0) finding files: webhook.php: adding to list (2)
+0131.652 (0) finding files: maintenance: adding to list (3)
+0131.659 (0) finding files: maintenance.php: adding to list (4)
+0131.665 (0) finding files: themes: skipping: this is the themes directory
+0131.672 (0) finding files: web-hook.php: adding to list (5)
+0131.677 (0) finding files: updraft: skipping: this is the updraft directory
+0131.684 (0) finding files: status_log.txt: adding to list (6)
+0131.689 (0) finding files: wflogs: adding to list (7)
+0131.698 (0) finding files: upgrade: skipping: excluded by options
+0131.705 (0) finding files: upgrade-temp-backup: adding to list (8)
+0131.712 (0) finding files: cache: skipping: excluded by options
+0131.718 (0) finding files: plugins-backup.zip: adding to list (9)
+0131.724 (0) finding files: index.php: adding to list (10)
+0131.730 (0) finding files: uploads: skipping: this is the uploads directory
+0131.746 (0) Total entities for the zip file: 8 directories, 36 files (0 skipped as non-modified), 91 MB
+0133.336 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip.tmp: size is now: 84.50 MB
+0133.349 (0) Creating zip file manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip.list-temp.tmp)
+0133.355 (0) Successfully created zip file manifest (size: 1343)
+0134.156 (0) Created others zip (0) - 86528.2 KB in 2.4 s (36007.9 KB/s) (sha1: 74dd131cbe7e8d3f102f5364d475b64a88045e31, sha256: d4b25cf03c57efc7028174cef3e9d5c84f39b9c1933de32339dc9724344a1699)
+0134.194 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0134.203 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0134.680 (0) Google Drive: quota usage: used=8717.3 MB, total=15360 MB, available=6642.7 MB
+0134.690 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0136.054 (0) Googledrive chunked upload: 1.2 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 19 / 42)
+0136.723 (0) Googledrive chunked upload: 3.6 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 19 / 42)
+0137.451 (0) Googledrive chunked upload: 8.3 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 19 / 42)
+0138.450 (0) Googledrive chunked upload: 17.8 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 19 / 42)
+0139.583 (0) Googledrive chunked upload: 36.7 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 19 / 42)
+0141.676 (0) Googledrive chunked upload: 74.6 % uploaded (66060288 - increasing chunk size to 65536 KB - memory usage: 19 / 42)
+0144.229 (0) Googledrive chunked upload: 100 % uploaded (66060288)
+0144.247 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip uploaded in 9.55 seconds
+0144.253 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip
+0144.281 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip: OK
+0144.313 (0) Saving backup status to database (elements: 12)
+0144.329 (0) Beginning creation of database dump (WordPress DB)
+0144.336 (0) SQL compatibility mode is: NO_ENGINE_SUBSTITUTION
+0144.348 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0144.434 (0) Output: /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nSET @MYSQLDUMP_TEMP_LOG_BIN = @@SESSION.SQL_LOG_BIN;\nSET @@SESSION.SQL_LOG_BIN= 0;\nSET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';\nDROP TABLE IF EXIST (truncated - 1834 bytes total)
+0144.441 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0144.481 (0) Table 6z67J4d_options: Total expected rows (approximate): 1123
+0144.567 (0) Table 6z67J4d_options: Rows added in this batch (next record: 971997): 1138 (uncompressed bytes in this segment=2245156) in 0.10 seconds
+0144.597 (0) Table 6z67J4d_options: finishing file(s) (2, 327.3 KB)
+0144.615 (0) Table 6z67J4d_users: Total expected rows (via COUNT): 10
+0144.620 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0144.634 (0) Table 6z67J4d_users: Rows added in this batch (next record: 11): 10 (uncompressed bytes in this segment=3258) in 0.02 seconds
+0144.653 (0) Table 6z67J4d_users: finishing file(s) (2, 1.4 KB)
+0144.679 (0) Table 6z67J4d_usermeta: Total expected rows (via COUNT): 364
+0144.685 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0144.702 (0) Table 6z67J4d_usermeta: Rows added in this batch (next record: 523): 364 (uncompressed bytes in this segment=124541) in 0.03 seconds
+0144.727 (0) Table 6z67J4d_usermeta: finishing file(s) (2, 16.2 KB)
+0144.752 (0) Table 6z67J4d_actionscheduler_actions: Total expected rows (via COUNT): 145
+0144.757 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0144.773 (0) Table 6z67J4d_actionscheduler_actions: Rows added in this batch (next record: 433431): 145 (uncompressed bytes in this segment=72582) in 0.03 seconds
+0144.800 (0) Table 6z67J4d_actionscheduler_actions: finishing file(s) (2, 5.3 KB)
+0144.819 (0) Table 6z67J4d_actionscheduler_claims: Total expected rows (via COUNT): 0
+0144.831 (0) Table 6z67J4d_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=654) in 0.02 seconds
+0144.851 (0) Table 6z67J4d_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0144.869 (0) Table 6z67J4d_actionscheduler_groups: Total expected rows (via COUNT): 5
+0144.875 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0144.889 (0) Table 6z67J4d_actionscheduler_groups: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=826) in 0.02 seconds
+0144.907 (0) Table 6z67J4d_actionscheduler_groups: finishing file(s) (2, 0.5 KB)
+0144.926 (0) Table 6z67J4d_actionscheduler_logs: Total expected rows (via COUNT): 422
+0144.931 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0144.948 (0) Table 6z67J4d_actionscheduler_logs: Rows added in this batch (next record: 1300270): 422 (uncompressed bytes in this segment=44298) in 0.03 seconds
+0144.966 (0) Table 6z67J4d_actionscheduler_logs: finishing file(s) (2, 4.5 KB)
+0144.992 (0) Table 6z67J4d_commentmeta: Total expected rows (via COUNT): 0
+0145.004 (0) Table 6z67J4d_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=751) in 0.02 seconds
+0145.029 (0) Table 6z67J4d_commentmeta: finishing file(s) (2, 0.4 KB)
+0145.049 (0) Table 6z67J4d_comments: Total expected rows (via COUNT): 0
+0145.066 (0) Table 6z67J4d_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1891) in 0.02 seconds
+0145.086 (0) Table 6z67J4d_comments: finishing file(s) (2, 0.5 KB)
+0145.109 (0) Table 6z67J4d_links: Total expected rows (via COUNT): 0
+0145.115 (0) Table 6z67J4d_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1526) in 0.01 seconds
+0145.136 (0) Table 6z67J4d_links: finishing file(s) (2, 0.5 KB)
+0145.154 (0) Table 6z67J4d_postmeta: Total expected rows (approximate): 29149
+0158.742 (0) Table 6z67J4d_postmeta: binary mysqldump finished (writes: 648, bytes 532407671, return code 0) in 13.58 seconds
+0158.771 (0) Table 6z67J4d_postmeta: finishing file(s) (1, 41207.7 KB)
+0158.845 (0) Table 6z67J4d_posts: Total expected rows (approximate): 4467
+0161.241 (0) Table 6z67J4d_posts: Rows added in this batch (next record: 11645): 5686 (uncompressed bytes in this segment=71832399) in 2.45 seconds
+0161.269 (0) Table 6z67J4d_posts: finishing file(s) (2, 12268.4 KB)
+0161.301 (0) Table 6z67J4d_snippets: Total expected rows (via COUNT): 8
+0161.310 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0161.337 (0) Table 6z67J4d_snippets: Rows added in this batch (next record: 10): 8 (uncompressed bytes in this segment=24003) in 0.05 seconds
+0161.365 (0) Table 6z67J4d_snippets: finishing file(s) (2, 4.5 KB)
+0161.390 (0) Table 6z67J4d_term_relationships: Total expected rows (approximate): 245
+0161.408 (0) Table 6z67J4d_term_relationships: Rows added in this batch (next record: 100000): 245 (uncompressed bytes in this segment=4663) in 0.02 seconds
+0161.436 (0) Table 6z67J4d_term_relationships: finishing file(s) (2, 1.2 KB)
+0161.468 (0) Table 6z67J4d_term_taxonomy: Total expected rows (via COUNT): 66
+0161.477 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0161.494 (0) Table 6z67J4d_term_taxonomy: Rows added in this batch (next record: 84): 66 (uncompressed bytes in this segment=3449) in 0.04 seconds
+0161.528 (0) Table 6z67J4d_term_taxonomy: finishing file(s) (2, 0.9 KB)
+0161.555 (0) Table 6z67J4d_termmeta: Total expected rows (via COUNT): 17
+0161.562 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0161.577 (0) Table 6z67J4d_termmeta: Rows added in this batch (next record: 18): 17 (uncompressed bytes in this segment=1266) in 0.03 seconds
+0161.607 (0) Table 6z67J4d_termmeta: finishing file(s) (2, 0.5 KB)
+0161.632 (0) Table 6z67J4d_terms: Total expected rows (via COUNT): 66
+0161.638 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0161.655 (0) Table 6z67J4d_terms: Rows added in this batch (next record: 84): 66 (uncompressed bytes in this segment=3771) in 0.03 seconds
+0161.677 (0) Table 6z67J4d_terms: finishing file(s) (2, 1.4 KB)
+0161.702 (0) Table 6z67J4d_bwt_failed_submissions: Total expected rows (via COUNT): 0
+0161.714 (0) Table 6z67J4d_bwt_failed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=801) in 0.02 seconds
+0161.737 (0) Table 6z67J4d_bwt_failed_submissions: finishing file(s) (2, 0.4 KB)
+0161.760 (0) Table 6z67J4d_bwt_passed_submissions: Total expected rows (via COUNT): 0
+0161.769 (0) Table 6z67J4d_bwt_passed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=801) in 0.01 seconds
+0161.796 (0) Table 6z67J4d_bwt_passed_submissions: finishing file(s) (2, 0.4 KB)
+0161.866 (0) Table 6z67J4d_db7_forms: Total expected rows (via COUNT): 18
+0161.874 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0161.890 (0) Table 6z67J4d_db7_forms: Rows added in this batch (next record: 18): 18 (uncompressed bytes in this segment=10353) in 0.08 seconds
+0161.914 (0) Table 6z67J4d_db7_forms: finishing file(s) (2, 3.3 KB)
+0161.939 (0) Table 6z67J4d_e_events: Total expected rows (via COUNT): 0
+0161.952 (0) Table 6z67J4d_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=577) in 0.02 seconds
+0161.974 (0) Table 6z67J4d_e_events: finishing file(s) (2, 0.4 KB)
+0162.002 (0) Table 6z67J4d_e_notes: Total expected rows (via COUNT): 0
+0162.009 (0) Table 6z67J4d_e_notes: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=2233) in 0.02 seconds
+0162.033 (0) Table 6z67J4d_e_notes: finishing file(s) (2, 0.8 KB)
+0162.055 (0) Table 6z67J4d_e_notes_users_relations: Total expected rows (via COUNT): 0
+0162.061 (0) Table 6z67J4d_e_notes_users_relations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=923) in 0.01 seconds
+0162.079 (0) Table 6z67J4d_e_notes_users_relations: finishing file(s) (2, 0.5 KB)
+0162.099 (0) Table 6z67J4d_e_submissions: Total expected rows (via COUNT): 1046
+0162.140 (0) Table 6z67J4d_e_submissions: Rows added in this batch (next record: 1046): 1046 (uncompressed bytes in this segment=616646) in 0.04 seconds
+0162.165 (0) Table 6z67J4d_e_submissions: finishing file(s) (2, 109.1 KB)
+0162.184 (0) Table 6z67J4d_e_submissions_actions_log: Total expected rows (approximate): 1245
+0162.216 (0) Table 6z67J4d_e_submissions_actions_log: Rows added in this batch (next record: 1991): 1991 (uncompressed bytes in this segment=290524) in 0.04 seconds
+0162.237 (0) Table 6z67J4d_e_submissions_actions_log: finishing file(s) (2, 29.1 KB)
+0162.269 (0) Table 6z67J4d_e_submissions_values: Total expected rows (approximate): 4618
+0162.324 (0) Table 6z67J4d_e_submissions_values: Rows added in this batch (next record: 7555): 7555 (uncompressed bytes in this segment=379170) in 0.07 seconds
+0162.349 (0) Table 6z67J4d_e_submissions_values: finishing file(s) (2, 103.3 KB)
+0162.368 (0) Table 6z67J4d_frmt_form_entry: Total expected rows (via COUNT): 65
+0162.373 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0162.389 (0) Table 6z67J4d_frmt_form_entry: Rows added in this batch (next record: 65): 65 (uncompressed bytes in this segment=5737) in 0.02 seconds
+0162.407 (0) Table 6z67J4d_frmt_form_entry: finishing file(s) (2, 1.2 KB)
+0162.436 (0) Table 6z67J4d_frmt_form_entry_meta: Total expected rows (via COUNT): 719
+0162.442 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0162.462 (0) Table 6z67J4d_frmt_form_entry_meta: Rows added in this batch (next record: 719): 719 (uncompressed bytes in this segment=64509) in 0.04 seconds
+0162.488 (0) Table 6z67J4d_frmt_form_entry_meta: finishing file(s) (2, 8.9 KB)
+0162.532 (0) Table 6z67J4d_frmt_form_reports: Total expected rows (via COUNT): 1
+0162.538 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0162.552 (0) Table 6z67J4d_frmt_form_reports: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1454) in 0.05 seconds
+0162.577 (0) Table 6z67J4d_frmt_form_reports: finishing file(s) (2, 0.8 KB)
+0162.593 (0) Table 6z67J4d_frmt_form_views: Total expected rows (approximate): 9680
+0162.663 (0) Table 6z67J4d_frmt_form_views: binary mysqldump finished (writes: 40, bytes 683637, return code 0) in 0.06 seconds
+0162.675 (0) Table 6z67J4d_frmt_form_views: finishing file(s) (1, 96.9 KB)
+0162.694 (0) Table 6z67J4d_indexnow_failed_submissions: Total expected rows (via COUNT): 0
+0162.707 (0) Table 6z67J4d_indexnow_failed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=831) in 0.02 seconds
+0162.725 (0) Table 6z67J4d_indexnow_failed_submissions: finishing file(s) (2, 0.4 KB)
+0162.747 (0) Table 6z67J4d_indexnow_passed_submissions: Total expected rows (via COUNT): 0
+0162.753 (0) Table 6z67J4d_indexnow_passed_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=831) in 0.01 seconds
+0162.773 (0) Table 6z67J4d_indexnow_passed_submissions: finishing file(s) (2, 0.4 KB)
+0162.793 (0) Table 6z67J4d_litespeed_url: Total expected rows (via COUNT): 0
+0162.799 (0) Table 6z67J4d_litespeed_url: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=665) in 0.01 seconds
+0162.818 (0) Table 6z67J4d_litespeed_url: finishing file(s) (2, 0.4 KB)
+0162.838 (0) Table 6z67J4d_litespeed_url_file: Total expected rows (via COUNT): 0
+0162.845 (0) Table 6z67J4d_litespeed_url_file: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1120) in 0.01 seconds
+0162.864 (0) Table 6z67J4d_litespeed_url_file: finishing file(s) (2, 0.5 KB)
+0162.885 (0) Table 6z67J4d_pmxe_google_cats: Total expected rows (approximate): 5365
+0162.929 (0) Table 6z67J4d_pmxe_google_cats: Rows added in this batch (next record: 505832): 5371 (uncompressed bytes in this segment=327670) in 0.05 seconds
+0162.948 (0) Table 6z67J4d_pmxe_google_cats: finishing file(s) (2, 75.4 KB)
+0162.982 (0) Table 6z67J4d_pmxe_posts: Total expected rows (via COUNT): 5
+0162.987 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.000 (0) Table 6z67J4d_pmxe_posts: Rows added in this batch (next record: 5): 5 (uncompressed bytes in this segment=708) in 0.04 seconds
+0163.020 (0) Table 6z67J4d_pmxe_posts: finishing file(s) (2, 0.4 KB)
+0163.062 (0) Table 6z67J4d_pmxe_templates: Total expected rows (via COUNT): 1
+0163.067 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.076 (0) Table 6z67J4d_pmxe_templates: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=58352) in 0.04 seconds
+0163.101 (0) Table 6z67J4d_pmxe_templates: finishing file(s) (2, 17.8 KB)
+0163.138 (0) Table 6z67J4d_pmxi_files: Total expected rows (via COUNT): 1
+0163.143 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.150 (0) Table 6z67J4d_pmxi_files: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=869) in 0.03 seconds
+0163.170 (0) Table 6z67J4d_pmxi_files: finishing file(s) (2, 0.5 KB)
+0163.189 (0) Table 6z67J4d_pmxi_hash: Total expected rows (approximate): 0
+0163.201 (0) Table 6z67J4d_pmxi_hash: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=598) in 0.02 seconds
+0163.220 (0) Table 6z67J4d_pmxi_hash: finishing file(s) (2, 0.4 KB)
+0163.262 (0) Table 6z67J4d_pmxi_history: Total expected rows (via COUNT): 1
+0163.268 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.280 (0) Table 6z67J4d_pmxi_history: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=978) in 0.04 seconds
+0163.298 (0) Table 6z67J4d_pmxi_history: finishing file(s) (2, 0.5 KB)
+0163.317 (0) Table 6z67J4d_pmxi_images: Total expected rows (via COUNT): 0
+0163.329 (0) Table 6z67J4d_pmxi_images: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=659) in 0.02 seconds
+0163.347 (0) Table 6z67J4d_pmxi_images: finishing file(s) (2, 0.4 KB)
+0163.389 (0) Table 6z67J4d_pmxi_imports: Total expected rows (via COUNT): 1
+0163.394 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.408 (0) Table 6z67J4d_pmxi_imports: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=11857) in 0.05 seconds
+0163.433 (0) Table 6z67J4d_pmxi_imports: finishing file(s) (2, 3.2 KB)
+0163.454 (0) Table 6z67J4d_pmxi_posts: Total expected rows (via COUNT): 0
+0163.466 (0) Table 6z67J4d_pmxi_posts: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=757) in 0.02 seconds
+0163.484 (0) Table 6z67J4d_pmxi_posts: finishing file(s) (2, 0.4 KB)
+0163.513 (0) Table 6z67J4d_pmxi_templates: Total expected rows (via COUNT): 0
+0163.519 (0) Table 6z67J4d_pmxi_templates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1110) in 0.02 seconds
+0163.543 (0) Table 6z67J4d_pmxi_templates: finishing file(s) (2, 0.4 KB)
+0163.561 (0) Table 6z67J4d_redirection_404: Total expected rows (approximate): 4947
+0163.629 (0) Table 6z67J4d_redirection_404: Rows added in this batch (next record: 1074705): 5602 (uncompressed bytes in this segment=1160142) in 0.07 seconds
+0163.653 (0) Table 6z67J4d_redirection_404: finishing file(s) (2, 103.4 KB)
+0163.672 (0) Table 6z67J4d_redirection_groups: Total expected rows (via COUNT): 2
+0163.677 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.691 (0) Table 6z67J4d_redirection_groups: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1035) in 0.02 seconds
+0163.710 (0) Table 6z67J4d_redirection_groups: finishing file(s) (2, 0.5 KB)
+0163.730 (0) Table 6z67J4d_redirection_items: Total expected rows (via COUNT): 40
+0163.735 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.749 (0) Table 6z67J4d_redirection_items: Rows added in this batch (next record: 42): 40 (uncompressed bytes in this segment=10051) in 0.02 seconds
+0163.767 (0) Table 6z67J4d_redirection_items: finishing file(s) (2, 2.2 KB)
+0163.786 (0) Table 6z67J4d_redirection_logs: Total expected rows (via COUNT): 102
+0163.792 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.806 (0) Table 6z67J4d_redirection_logs: Rows added in this batch (next record: 6100): 102 (uncompressed bytes in this segment=33931) in 0.02 seconds
+0163.825 (0) Table 6z67J4d_redirection_logs: finishing file(s) (2, 3.1 KB)
+0163.853 (0) Table 6z67J4d_sbi_feed_caches: Total expected rows (via COUNT): 10
+0163.858 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.881 (0) Table 6z67J4d_sbi_feed_caches: Rows added in this batch (next record: 10): 10 (uncompressed bytes in this segment=126615) in 0.04 seconds
+0163.906 (0) Table 6z67J4d_sbi_feed_caches: finishing file(s) (2, 88.6 KB)
+0163.933 (0) Table 6z67J4d_sbi_feeds: Total expected rows (via COUNT): 1
+0163.939 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0163.947 (0) Table 6z67J4d_sbi_feeds: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=3070) in 0.03 seconds
+0163.971 (0) Table 6z67J4d_sbi_feeds: finishing file(s) (2, 1.3 KB)
+0163.995 (0) Table 6z67J4d_sbi_instagram_feed_locator: Total expected rows (via COUNT): 0
+0164.008 (0) Table 6z67J4d_sbi_instagram_feed_locator: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=825) in 0.02 seconds
+0164.034 (0) Table 6z67J4d_sbi_instagram_feed_locator: finishing file(s) (2, 0.4 KB)
+0164.053 (0) Table 6z67J4d_sbi_instagram_feeds_posts: Total expected rows (via COUNT): 31
+0164.058 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0164.072 (0) Table 6z67J4d_sbi_instagram_feeds_posts: Rows added in this batch (next record: 31): 31 (uncompressed bytes in this segment=2236) in 0.02 seconds
+0164.091 (0) Table 6z67J4d_sbi_instagram_feeds_posts: finishing file(s) (2, 0.9 KB)
+0164.135 (0) Table 6z67J4d_sbi_instagram_posts: Total expected rows (via COUNT): 31
+0164.142 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0164.163 (0) Table 6z67J4d_sbi_instagram_posts: Rows added in this batch (next record: 31): 31 (uncompressed bytes in this segment=139898) in 0.05 seconds
+0164.200 (0) Table 6z67J4d_sbi_instagram_posts: finishing file(s) (2, 95 KB)
+0164.224 (0) Table 6z67J4d_sbi_sources: Total expected rows (via COUNT): 1
+0164.229 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0164.243 (0) Table 6z67J4d_sbi_sources: Rows added in this batch (next record: 294): 1 (uncompressed bytes in this segment=4140) in 0.02 seconds
+0164.262 (0) Table 6z67J4d_sbi_sources: finishing file(s) (2, 2.6 KB)
+0164.289 (0) Table 6z67J4d_tm_taskmeta: Total expected rows (via COUNT): 0
+0164.301 (0) Table 6z67J4d_tm_taskmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=742) in 0.02 seconds
+0164.328 (0) Table 6z67J4d_tm_taskmeta: finishing file(s) (2, 0.4 KB)
+0164.348 (0) Table 6z67J4d_tm_tasks: Total expected rows (via COUNT): 0
+0164.361 (0) Table 6z67J4d_tm_tasks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=996) in 0.02 seconds
+0164.385 (0) Table 6z67J4d_tm_tasks: finishing file(s) (2, 0.5 KB)
+0164.418 (0) Table 6z67J4d_wfauditevents: Total expected rows (via COUNT): 0
+0164.425 (0) Table 6z67J4d_wfauditevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=730) in 0.01 seconds
+0164.455 (0) Table 6z67J4d_wfauditevents: finishing file(s) (2, 0.4 KB)
+0164.485 (0) Table 6z67J4d_wfblockediplog: Total expected rows (approximate): 762
+0164.497 (0) Table 6z67J4d_wfblockediplog: Rows added in this batch (next record: 1000): 570 (uncompressed bytes in this segment=36759) in 0.01 seconds
+0164.517 (0) Table 6z67J4d_wfblockediplog: finishing file(s) (2, 4.7 KB)
+0164.542 (0) Table 6z67J4d_wfblocks7: Total expected rows (via COUNT): 0
+0164.551 (0) Table 6z67J4d_wfblocks7: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=841) in 0.02 seconds
+0164.580 (0) Table 6z67J4d_wfblocks7: finishing file(s) (2, 0.4 KB)
+0164.599 (0) Table 6z67J4d_wfconfig: Total expected rows (approximate): 288
+0164.682 (0) Table 6z67J4d_wfconfig: Rows added in this batch (next record: 1000): 292 (uncompressed bytes in this segment=1137676) in 0.09 seconds
+0164.701 (0) Table 6z67J4d_wfconfig: finishing file(s) (2, 528.6 KB)
+0164.718 (0) Table 6z67J4d_wfcrawlers: Total expected rows (approximate): 22
+0164.724 (0) Table 6z67J4d_wfcrawlers: Rows added in this batch (next record: 1000): 22 (uncompressed bytes in this segment=3134) in 0.01 seconds
+0164.742 (0) Table 6z67J4d_wfcrawlers: finishing file(s) (2, 0.8 KB)
+0164.760 (0) Table 6z67J4d_wffilechanges: Total expected rows (approximate): 0
+0164.766 (0) Table 6z67J4d_wffilechanges: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=485) in 0.01 seconds
+0164.784 (0) Table 6z67J4d_wffilechanges: finishing file(s) (2, 0.3 KB)
+0164.799 (0) Table 6z67J4d_wffilemods: Total expected rows (approximate): 21369
+0165.187 (0) Table 6z67J4d_wffilemods: binary mysqldump finished (writes: 45, bytes 7148682, return code 0) in 0.38 seconds
+0165.199 (0) Table 6z67J4d_wffilemods: finishing file(s) (1, 2116.3 KB)
+0165.216 (0) Table 6z67J4d_wfhits: Total expected rows (approximate): 1859
+0165.265 (0) Table 6z67J4d_wfhits: Rows added in this batch (next record: 362166): 1904 (uncompressed bytes in this segment=791390) in 0.05 seconds
+0165.283 (0) Table 6z67J4d_wfhits: finishing file(s) (2, 56.2 KB)
+0165.303 (0) Table 6z67J4d_wfhoover: Total expected rows (via COUNT): 0
+0165.310 (0) Table 6z67J4d_wfhoover: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=505) in 0.01 seconds
+0165.328 (0) Table 6z67J4d_wfhoover: finishing file(s) (2, 0.3 KB)
+0165.348 (0) Table 6z67J4d_wfissues: Total expected rows (via COUNT): 41
+0165.354 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0165.374 (0) Table 6z67J4d_wfissues: Rows added in this batch (next record: 15420): 41 (uncompressed bytes in this segment=62682) in 0.03 seconds
+0165.409 (0) Table 6z67J4d_wfissues: finishing file(s) (2, 10 KB)
+0165.428 (0) Table 6z67J4d_wfknownfilelist: Total expected rows (approximate): 18676
+0165.648 (0) Table 6z67J4d_wfknownfilelist: binary mysqldump finished (writes: 35, bytes 3984524, return code 0) in 0.22 seconds
+0165.661 (0) Table 6z67J4d_wfknownfilelist: finishing file(s) (1, 291.2 KB)
+0165.679 (0) Table 6z67J4d_wflivetraffichuman: Total expected rows (approximate): 0
+0165.690 (0) Table 6z67J4d_wflivetraffichuman: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=677) in 0.01 seconds
+0165.707 (0) Table 6z67J4d_wflivetraffichuman: finishing file(s) (2, 0.3 KB)
+0165.727 (0) Table 6z67J4d_wflocs: Total expected rows (approximate): 1
+0165.733 (0) Table 6z67J4d_wflocs: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=708) in 0.01 seconds
+0165.757 (0) Table 6z67J4d_wflocs: finishing file(s) (2, 0.4 KB)
+0165.780 (0) Table 6z67J4d_wflogins: Total expected rows (approximate): 1925
+0165.822 (0) Table 6z67J4d_wflogins: Rows added in this batch (next record: 101083): 2006 (uncompressed bytes in this segment=415342) in 0.04 seconds
+0165.840 (0) Table 6z67J4d_wflogins: finishing file(s) (2, 48 KB)
+0165.863 (0) Table 6z67J4d_wfls_2fa_secrets: Total expected rows (via COUNT): 0
+0165.869 (0) Table 6z67J4d_wfls_2fa_secrets: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=698) in 0.01 seconds
+0165.888 (0) Table 6z67J4d_wfls_2fa_secrets: finishing file(s) (2, 0.4 KB)
+0165.909 (0) Table 6z67J4d_wfls_role_counts: Total expected rows (approximate): 0
+0165.916 (0) Table 6z67J4d_wfls_role_counts: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=576) in 0.01 seconds
+0165.935 (0) Table 6z67J4d_wfls_role_counts: finishing file(s) (2, 0.3 KB)
+0165.954 (0) Table 6z67J4d_wfls_settings: Total expected rows (approximate): 31
+0165.962 (0) Table 6z67J4d_wfls_settings: Rows added in this batch (next record: 1000): 34 (uncompressed bytes in this segment=2437) in 0.01 seconds
+0165.980 (0) Table 6z67J4d_wfls_settings: finishing file(s) (2, 1.1 KB)
+0165.998 (0) Table 6z67J4d_wfnotifications: Total expected rows (approximate): 23
+0166.006 (0) Table 6z67J4d_wfnotifications: Rows added in this batch (next record: 1000): 34 (uncompressed bytes in this segment=7304) in 0.01 seconds
+0166.024 (0) Table 6z67J4d_wfnotifications: finishing file(s) (2, 1.3 KB)
+0166.043 (0) Table 6z67J4d_wfpendingissues: Total expected rows (via COUNT): 0
+0166.049 (0) Table 6z67J4d_wfpendingissues: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=864) in 0.01 seconds
+0166.067 (0) Table 6z67J4d_wfpendingissues: finishing file(s) (2, 0.4 KB)
+0166.084 (0) Table 6z67J4d_wfreversecache: Total expected rows (approximate): 0
+0166.090 (0) Table 6z67J4d_wfreversecache: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=526) in 0.01 seconds
+0166.109 (0) Table 6z67J4d_wfreversecache: finishing file(s) (2, 0.3 KB)
+0166.128 (0) Table 6z67J4d_wfsecurityevents: Total expected rows (via COUNT): 0
+0166.134 (0) Table 6z67J4d_wfsecurityevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=707) in 0.01 seconds
+0166.156 (0) Table 6z67J4d_wfsecurityevents: finishing file(s) (2, 0.4 KB)
+0166.174 (0) Table 6z67J4d_wfsnipcache: Total expected rows (via COUNT): 0
+0166.180 (0) Table 6z67J4d_wfsnipcache: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=743) in 0.01 seconds
+0166.198 (0) Table 6z67J4d_wfsnipcache: finishing file(s) (2, 0.4 KB)
+0166.219 (0) Table 6z67J4d_wfstatus: Total expected rows (via COUNT): 953
+0166.233 (0) Table 6z67J4d_wfstatus: Rows added in this batch (next record: 177533): 953 (uncompressed bytes in this segment=99335) in 0.02 seconds
+0166.252 (0) Table 6z67J4d_wfstatus: finishing file(s) (2, 16.1 KB)
+0166.269 (0) Table 6z67J4d_wftrafficrates: Total expected rows (approximate): 0
+0166.275 (0) Table 6z67J4d_wftrafficrates: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=591) in 0.01 seconds
+0166.293 (0) Table 6z67J4d_wftrafficrates: finishing file(s) (2, 0.3 KB)
+0166.312 (0) Table 6z67J4d_wfwaffailures: Total expected rows (via COUNT): 0
+0166.317 (0) Table 6z67J4d_wfwaffailures: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=552) in 0.01 seconds
+0166.335 (0) Table 6z67J4d_wfwaffailures: finishing file(s) (2, 0.3 KB)
+0166.354 (0) Table 6z67J4d_wpfm_backup: Total expected rows (via COUNT): 0
+0166.360 (0) Table 6z67J4d_wpfm_backup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=540) in 0.01 seconds
+0166.380 (0) Table 6z67J4d_wpfm_backup: finishing file(s) (2, 0.3 KB)
+0166.408 (0) Table 6z67J4d_wpforms_logs: Total expected rows (via COUNT): 0
+0166.414 (0) Table 6z67J4d_wpforms_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=766) in 0.02 seconds
+0166.441 (0) Table 6z67J4d_wpforms_logs: finishing file(s) (2, 0.4 KB)
+0166.469 (0) Table 6z67J4d_wpforms_payment_meta: Total expected rows (via COUNT): 0
+0166.483 (0) Table 6z67J4d_wpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=761) in 0.03 seconds
+0166.508 (0) Table 6z67J4d_wpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+0166.527 (0) Table 6z67J4d_wpforms_payments: Total expected rows (via COUNT): 0
+0166.539 (0) Table 6z67J4d_wpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1988) in 0.02 seconds
+0166.557 (0) Table 6z67J4d_wpforms_payments: finishing file(s) (2, 0.6 KB)
+0166.599 (0) Table 6z67J4d_wpforms_tasks_meta: Total expected rows (via COUNT): 3
+0166.605 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0166.620 (0) Table 6z67J4d_wpforms_tasks_meta: Rows added in this batch (next record: 6): 3 (uncompressed bytes in this segment=912) in 0.05 seconds
+0166.645 (0) Table 6z67J4d_wpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+0166.678 (0) Table 6z67J4d_wpmailsmtp_debug_events: Total expected rows (via COUNT): 129
+0166.684 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0166.699 (0) Table 6z67J4d_wpmailsmtp_debug_events: Rows added in this batch (next record: 129): 129 (uncompressed bytes in this segment=65898) in 0.04 seconds
+0166.720 (0) Table 6z67J4d_wpmailsmtp_debug_events: finishing file(s) (2, 3.9 KB)
+0166.762 (0) Table 6z67J4d_wpmailsmtp_tasks_meta: Total expected rows (via COUNT): 3
+0166.768 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0166.781 (0) Table 6z67J4d_wpmailsmtp_tasks_meta: Rows added in this batch (next record: 6): 3 (uncompressed bytes in this segment=995) in 0.04 seconds
+0166.806 (0) Table 6z67J4d_wpmailsmtp_tasks_meta: finishing file(s) (2, 0.5 KB)
+0166.834 (0) Table 6z67J4d_yoast_indexable: Total expected rows (via COUNT): 176
+0166.840 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0166.860 (0) Table 6z67J4d_yoast_indexable: Rows added in this batch (next record: 488): 176 (uncompressed bytes in this segment=107883) in 0.04 seconds
+0166.890 (0) Table 6z67J4d_yoast_indexable: finishing file(s) (2, 17.6 KB)
+0166.907 (0) Table 6z67J4d_yoast_indexable_hierarchy: Total expected rows (approximate): 174
+0166.921 (0) Table 6z67J4d_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 173 (uncompressed bytes in this segment=3733) in 0.02 seconds
+0166.942 (0) Table 6z67J4d_yoast_indexable_hierarchy: finishing file(s) (2, 0.8 KB)
+0166.963 (0) Table 6z67J4d_yoast_migrations: Total expected rows (via COUNT): 24
+0166.969 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0166.983 (0) Table 6z67J4d_yoast_migrations: Rows added in this batch (next record: 24): 24 (uncompressed bytes in this segment=1328) in 0.02 seconds
+0167.003 (0) Table 6z67J4d_yoast_migrations: finishing file(s) (2, 0.6 KB)
+0167.022 (0) Table 6z67J4d_yoast_primary_term: Total expected rows (via COUNT): 13
+0167.028 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0167.035 (0) Table 6z67J4d_yoast_primary_term: Rows added in this batch (next record: 17): 13 (uncompressed bytes in this segment=2042) in 0.02 seconds
+0167.052 (0) Table 6z67J4d_yoast_primary_term: finishing file(s) (2, 0.8 KB)
+0167.074 (0) Table 6z67J4d_yoast_seo_links: Total expected rows (approximate): 1287
+0167.103 (0) Table 6z67J4d_yoast_seo_links: Rows added in this batch (next record: 2509): 1287 (uncompressed bytes in this segment=184501) in 0.03 seconds
+0167.125 (0) Table 6z67J4d_yoast_seo_links: finishing file(s) (2, 21.4 KB)
+0167.135 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_options.table.tmpr971998.gz (1/93/fopen): adding to final database dump
+0167.144 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_options.table.gz (2/93/fopen): adding to final database dump
+0167.151 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_users.table.tmpr12.gz (3/93/fopen): adding to final database dump
+0167.158 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_users.table.gz (4/93/fopen): adding to final database dump
+0167.166 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_usermeta.table.tmpr524.gz (5/93/fopen): adding to final database dump
+0167.173 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_usermeta.table.gz (6/93/fopen): adding to final database dump
+0167.181 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_actions.table.tmpr433432.gz (7/93/fopen): adding to final database dump
+0167.188 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_actions.table.gz (8/93/fopen): adding to final database dump
+0167.193 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_claims.table.tmpr0.gz (9/93/fopen): adding to final database dump
+0167.199 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_claims.table.gz (10/93/fopen): adding to final database dump
+0167.207 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_groups.table.tmpr6.gz (11/93/fopen): adding to final database dump
+0167.214 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_groups.table.gz (12/93/fopen): adding to final database dump
+0167.220 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_logs.table.tmpr1300271.gz (13/93/fopen): adding to final database dump
+0167.226 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_actionscheduler_logs.table.gz (14/93/fopen): adding to final database dump
+0167.234 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_commentmeta.table.tmpr0.gz (15/93/fopen): adding to final database dump
+0167.241 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_commentmeta.table.gz (16/93/fopen): adding to final database dump
+0167.247 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_comments.table.tmpr0.gz (17/93/fopen): adding to final database dump
+0167.253 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_comments.table.gz (18/93/fopen): adding to final database dump
+0167.258 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_links.table.tmpr0.gz (19/93/fopen): adding to final database dump
+0167.263 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_links.table.gz (20/93/fopen): adding to final database dump
+0167.268 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_postmeta.table.gz (21/93/fopen): adding to final database dump
+0167.524 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_posts.table.tmpr11646.gz (22/93/fopen): adding to final database dump
+0167.602 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_posts.table.gz (23/93/fopen): adding to final database dump
+0167.608 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_snippets.table.tmpr11.gz (24/93/fopen): adding to final database dump
+0167.614 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_snippets.table.gz (25/93/fopen): adding to final database dump
+0167.619 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_term_relationships.table.tmpr100001.gz (26/93/fopen): adding to final database dump
+0167.625 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_term_relationships.table.gz (27/93/fopen): adding to final database dump
+0167.631 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_term_taxonomy.table.tmpr85.gz (28/93/fopen): adding to final database dump
+0167.642 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_term_taxonomy.table.gz (29/93/fopen): adding to final database dump
+0167.649 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_termmeta.table.tmpr19.gz (30/93/fopen): adding to final database dump
+0167.655 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_termmeta.table.gz (31/93/fopen): adding to final database dump
+0167.660 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_terms.table.tmpr85.gz (32/93/fopen): adding to final database dump
+0167.666 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_terms.table.gz (33/93/fopen): adding to final database dump
+0167.672 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_bwt_failed_submissions.table.tmpr0.gz (34/93/fopen): adding to final database dump
+0167.678 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_bwt_failed_submissions.table.gz (35/93/fopen): adding to final database dump
+0167.683 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_bwt_passed_submissions.table.tmpr0.gz (36/93/fopen): adding to final database dump
+0167.688 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_bwt_passed_submissions.table.gz (37/93/fopen): adding to final database dump
+0167.695 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_db7_forms.table.tmpr19.gz (38/93/fopen): adding to final database dump
+0167.700 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_db7_forms.table.gz (39/93/fopen): adding to final database dump
+0167.707 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_events.table.tmpr0.gz (40/93/fopen): adding to final database dump
+0167.712 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_events.table.gz (41/93/fopen): adding to final database dump
+0167.717 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_notes.table.tmpr0.gz (42/93/fopen): adding to final database dump
+0167.722 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_notes.table.gz (43/93/fopen): adding to final database dump
+0167.728 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_notes_users_relations.table.tmpr0.gz (44/93/fopen): adding to final database dump
+0167.733 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_notes_users_relations.table.gz (45/93/fopen): adding to final database dump
+0167.738 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_submissions.table.tmpr1047.gz (46/93/fopen): adding to final database dump
+0167.745 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_submissions.table.gz (47/93/fopen): adding to final database dump
+0167.750 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_submissions_actions_log.table.tmpr1992.gz (48/93/fopen): adding to final database dump
+0167.756 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_submissions_actions_log.table.gz (49/93/fopen): adding to final database dump
+0167.761 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_submissions_values.table.tmpr7556.gz (50/93/fopen): adding to final database dump
+0167.767 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_e_submissions_values.table.gz (51/93/fopen): adding to final database dump
+0167.773 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_entry.table.tmpr66.gz (52/93/fopen): adding to final database dump
+0167.779 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_entry.table.gz (53/93/fopen): adding to final database dump
+0167.784 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_entry_meta.table.tmpr720.gz (54/93/fopen): adding to final database dump
+0167.790 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_entry_meta.table.gz (55/93/fopen): adding to final database dump
+0167.796 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_reports.table.tmpr2.gz (56/93/fopen): adding to final database dump
+0167.802 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_reports.table.gz (57/93/fopen): adding to final database dump
+0167.807 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_frmt_form_views.table.gz (58/93/fopen): adding to final database dump
+0167.813 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_indexnow_failed_submissions.table.tmpr0.gz (59/93/fopen): adding to final database dump
+0167.819 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_indexnow_failed_submissions.table.gz (60/93/fopen): adding to final database dump
+0167.825 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_indexnow_passed_submissions.table.tmpr0.gz (61/93/fopen): adding to final database dump
+0167.830 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_indexnow_passed_submissions.table.gz (62/93/fopen): adding to final database dump
+0167.836 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_litespeed_url.table.tmpr0.gz (63/93/fopen): adding to final database dump
+0167.842 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_litespeed_url.table.gz (64/93/fopen): adding to final database dump
+0167.848 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_litespeed_url_file.table.tmpr0.gz (65/93/fopen): adding to final database dump
+0167.854 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_litespeed_url_file.table.gz (66/93/fopen): adding to final database dump
+0167.861 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxe_google_cats.table.tmpr505833.gz (67/93/fopen): adding to final database dump
+0167.867 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxe_google_cats.table.gz (68/93/fopen): adding to final database dump
+0167.873 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxe_posts.table.tmpr6.gz (69/93/fopen): adding to final database dump
+0167.879 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxe_posts.table.gz (70/93/fopen): adding to final database dump
+0167.884 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxe_templates.table.tmpr2.gz (71/93/fopen): adding to final database dump
+0167.890 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxe_templates.table.gz (72/93/fopen): adding to final database dump
+0167.895 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_files.table.tmpr3.gz (73/93/fopen): adding to final database dump
+0167.900 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_files.table.gz (74/93/fopen): adding to final database dump
+0167.906 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_hash.table.tmpr1.gz (75/93/fopen): adding to final database dump
+0167.912 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_hash.table.gz (76/93/fopen): adding to final database dump
+0167.918 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_history.table.tmpr2.gz (77/93/fopen): adding to final database dump
+0167.924 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_history.table.gz (78/93/fopen): adding to final database dump
+0167.929 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_images.table.tmpr0.gz (79/93/fopen): adding to final database dump
+0167.936 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_images.table.gz (80/93/fopen): adding to final database dump
+0167.944 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_imports.table.tmpr2.gz (81/93/fopen): adding to final database dump
+0167.950 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_imports.table.gz (82/93/fopen): adding to final database dump
+0167.956 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_posts.table.tmpr0.gz (83/93/fopen): adding to final database dump
+0167.961 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_posts.table.gz (84/93/fopen): adding to final database dump
+0167.968 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_templates.table.tmpr0.gz (85/93/fopen): adding to final database dump
+0167.973 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_pmxi_templates.table.gz (86/93/fopen): adding to final database dump
+0167.979 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_404.table.tmpr1074706.gz (87/93/fopen): adding to final database dump
+0167.986 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_404.table.gz (88/93/fopen): adding to final database dump
+0167.992 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_groups.table.tmpr3.gz (89/93/fopen): adding to final database dump
+0167.998 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_groups.table.gz (90/93/fopen): adding to final database dump
+0168.003 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_items.table.tmpr43.gz (91/93/fopen): adding to final database dump
+0168.008 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_items.table.gz (92/93/fopen): adding to final database dump
+0168.013 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_logs.table.tmpr6101.gz (93/93/fopen): adding to final database dump
+0168.019 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_redirection_logs.table.gz (94/93/fopen): adding to final database dump
+0168.024 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_feed_caches.table.tmpr11.gz (95/93/fopen): adding to final database dump
+0168.030 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_feed_caches.table.gz (96/93/fopen): adding to final database dump
+0168.036 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_feeds.table.tmpr2.gz (97/93/fopen): adding to final database dump
+0168.041 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_feeds.table.gz (98/93/fopen): adding to final database dump
+0168.046 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_instagram_feed_locator.table.tmpr0.gz (99/93/fopen): adding to final database dump
+0168.058 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_instagram_feed_locator.table.gz (100/93/fopen): adding to final database dump
+0168.063 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_instagram_feeds_posts.table.tmpr32.gz (101/93/fopen): adding to final database dump
+0168.069 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_instagram_feeds_posts.table.gz (102/93/fopen): adding to final database dump
+0168.075 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_instagram_posts.table.tmpr32.gz (103/93/fopen): adding to final database dump
+0168.081 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_instagram_posts.table.gz (104/93/fopen): adding to final database dump
+0168.088 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_sources.table.tmpr295.gz (105/93/fopen): adding to final database dump
+0168.094 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_sbi_sources.table.gz (106/93/fopen): adding to final database dump
+0168.102 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_tm_taskmeta.table.tmpr0.gz (107/93/fopen): adding to final database dump
+0168.109 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_tm_taskmeta.table.gz (108/93/fopen): adding to final database dump
+0168.114 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_tm_tasks.table.tmpr0.gz (109/93/fopen): adding to final database dump
+0168.120 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_tm_tasks.table.gz (110/93/fopen): adding to final database dump
+0168.126 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfauditevents.table.tmpr0.gz (111/93/fopen): adding to final database dump
+0168.132 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfauditevents.table.gz (112/93/fopen): adding to final database dump
+0168.137 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfblockediplog.table.tmpr1001.gz (113/93/fopen): adding to final database dump
+0168.149 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfblockediplog.table.gz (114/93/fopen): adding to final database dump
+0168.157 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfblocks7.table.tmpr0.gz (115/93/fopen): adding to final database dump
+0168.164 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfblocks7.table.gz (116/93/fopen): adding to final database dump
+0168.170 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfconfig.table.tmpr1001.gz (117/93/fopen): adding to final database dump
+0168.178 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfconfig.table.gz (118/93/fopen): adding to final database dump
+0168.184 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfcrawlers.table.tmpr1001.gz (119/93/fopen): adding to final database dump
+0168.189 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfcrawlers.table.gz (120/93/fopen): adding to final database dump
+0168.195 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wffilechanges.table.tmpr1.gz (121/93/fopen): adding to final database dump
+0168.201 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wffilechanges.table.gz (122/93/fopen): adding to final database dump
+0168.208 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wffilemods.table.gz (123/93/fopen): adding to final database dump
+0168.227 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfhits.table.tmpr362167.gz (124/93/fopen): adding to final database dump
+0168.234 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfhits.table.gz (125/93/fopen): adding to final database dump
+0168.240 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfhoover.table.tmpr0.gz (126/93/fopen): adding to final database dump
+0168.245 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfhoover.table.gz (127/93/fopen): adding to final database dump
+0168.251 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfissues.table.tmpr15421.gz (128/93/fopen): adding to final database dump
+0168.259 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfissues.table.gz (129/93/fopen): adding to final database dump
+0168.267 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfknownfilelist.table.gz (130/93/fopen): adding to final database dump
+0168.276 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wflivetraffichuman.table.tmpr1.gz (131/93/fopen): adding to final database dump
+0168.282 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wflivetraffichuman.table.gz (132/93/fopen): adding to final database dump
+0168.288 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wflocs.table.tmpr1.gz (133/93/fopen): adding to final database dump
+0168.295 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wflocs.table.gz (134/93/fopen): adding to final database dump
+0168.300 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wflogins.table.tmpr101084.gz (135/93/fopen): adding to final database dump
+0168.308 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wflogins.table.gz (136/93/fopen): adding to final database dump
+0168.314 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfls_2fa_secrets.table.tmpr0.gz (137/93/fopen): adding to final database dump
+0168.323 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfls_2fa_secrets.table.gz (138/93/fopen): adding to final database dump
+0168.330 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfls_role_counts.table.tmpr1.gz (139/93/fopen): adding to final database dump
+0168.337 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfls_role_counts.table.gz (140/93/fopen): adding to final database dump
+0168.344 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfls_settings.table.tmpr1001.gz (141/93/fopen): adding to final database dump
+0168.350 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfls_settings.table.gz (142/93/fopen): adding to final database dump
+0168.357 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfnotifications.table.tmpr1001.gz (143/93/fopen): adding to final database dump
+0168.363 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfnotifications.table.gz (144/93/fopen): adding to final database dump
+0168.369 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfpendingissues.table.tmpr0.gz (145/93/fopen): adding to final database dump
+0168.383 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfpendingissues.table.gz (146/93/fopen): adding to final database dump
+0168.392 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfreversecache.table.tmpr1.gz (147/93/fopen): adding to final database dump
+0168.401 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfreversecache.table.gz (148/93/fopen): adding to final database dump
+0168.410 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfsecurityevents.table.tmpr0.gz (149/93/fopen): adding to final database dump
+0168.416 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfsecurityevents.table.gz (150/93/fopen): adding to final database dump
+0168.422 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfsnipcache.table.tmpr0.gz (151/93/fopen): adding to final database dump
+0168.429 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfsnipcache.table.gz (152/93/fopen): adding to final database dump
+0168.434 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfstatus.table.tmpr177534.gz (153/93/fopen): adding to final database dump
+0168.441 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfstatus.table.gz (154/93/fopen): adding to final database dump
+0168.449 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wftrafficrates.table.tmpr1.gz (155/93/fopen): adding to final database dump
+0168.455 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wftrafficrates.table.gz (156/93/fopen): adding to final database dump
+0168.460 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfwaffailures.table.tmpr0.gz (157/93/fopen): adding to final database dump
+0168.467 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wfwaffailures.table.gz (158/93/fopen): adding to final database dump
+0168.486 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpfm_backup.table.tmpr0.gz (159/93/fopen): adding to final database dump
+0168.492 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpfm_backup.table.gz (160/93/fopen): adding to final database dump
+0168.504 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_logs.table.tmpr0.gz (161/93/fopen): adding to final database dump
+0168.511 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_logs.table.gz (162/93/fopen): adding to final database dump
+0168.519 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_payment_meta.table.tmpr0.gz (163/93/fopen): adding to final database dump
+0168.526 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_payment_meta.table.gz (164/93/fopen): adding to final database dump
+0168.532 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_payments.table.tmpr0.gz (165/93/fopen): adding to final database dump
+0168.537 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_payments.table.gz (166/93/fopen): adding to final database dump
+0168.543 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_tasks_meta.table.tmpr7.gz (167/93/fopen): adding to final database dump
+0168.549 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpforms_tasks_meta.table.gz (168/93/fopen): adding to final database dump
+0168.555 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpmailsmtp_debug_events.table.tmpr130.gz (169/93/fopen): adding to final database dump
+0168.562 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpmailsmtp_debug_events.table.gz (170/93/fopen): adding to final database dump
+0168.568 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpmailsmtp_tasks_meta.table.tmpr7.gz (171/93/fopen): adding to final database dump
+0168.575 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_wpmailsmtp_tasks_meta.table.gz (172/93/fopen): adding to final database dump
+0168.581 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_indexable.table.tmpr489.gz (173/93/fopen): adding to final database dump
+0168.587 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_indexable.table.gz (174/93/fopen): adding to final database dump
+0168.592 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_indexable_hierarchy.table.tmpr1001.gz (175/93/fopen): adding to final database dump
+0168.599 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_indexable_hierarchy.table.gz (176/93/fopen): adding to final database dump
+0168.604 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_migrations.table.tmpr25.gz (177/93/fopen): adding to final database dump
+0168.610 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_migrations.table.gz (178/93/fopen): adding to final database dump
+0168.617 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_primary_term.table.tmpr18.gz (179/93/fopen): adding to final database dump
+0168.623 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_primary_term.table.gz (180/93/fopen): adding to final database dump
+0168.629 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_seo_links.table.tmpr2510.gz (181/93/fopen): adding to final database dump
+0168.635 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db-table-6z67J4d_yoast_seo_links.table.gz (182/93/fopen): adding to final database dump
+0168.649 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz: finished writing out complete database file (57722.6 KB)
+0169.193 (0) Total database tables backed up: 93 (backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz, size: 59108052, sha1: 6727bcd9522f4e7383ec11871058c32b46e1098a, sha256: b0bb523383f510d8f8dd92415ecbfb9e515e0ab91d976a31b2a37a39dff92779)
+0169.229 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip: plugins: This file has already been successfully uploaded
+0169.235 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip: themes: This file has already been successfully uploaded
+0169.247 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip: uploads: This file has already been successfully uploaded
+0169.254 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip: uploads: This file has already been successfully uploaded
+0169.263 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip: uploads: This file has already been successfully uploaded
+0169.270 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip: mu-plugins: This file has already been successfully uploaded
+0169.278 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip: others: This file has already been successfully uploaded
+0169.286 (0) backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz: db: This file has not yet been successfully uploaded: will queue
+0169.292 (0) Saving backup history. Total backup size: 1.1 GB
+0169.312 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0169.333 (0) Cloud backup selection (1/1): googledrive with instance (1/1) (last)
+0169.341 (0) Beginning dispatch of backup to remote (googledrive) (instance identifier s-5ca9620ed93d2192dc78e5b641363bf3)
+0170.211 (0) Google Drive: quota usage: used=8801.8 MB, total=15360 MB, available=6558.2 MB
+0170.217 (0) Google Drive: backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz: Attempting to upload to Google Drive (into folder id: 1HPPJ2ZmEm5XAmaOVlw8R00enZiU7INbR)
+0171.708 (0) Googledrive chunked upload: 1.8 % uploaded (1048576 - increasing chunk size to 2048 KB - memory usage: 19.1 / 66)
+0172.403 (0) Googledrive chunked upload: 5.3 % uploaded (3145728 - increasing chunk size to 4096 KB - memory usage: 19.1 / 66)
+0173.120 (0) Googledrive chunked upload: 12.4 % uploaded (7340032 - increasing chunk size to 8192 KB - memory usage: 19.1 / 66)
+0174.050 (0) Googledrive chunked upload: 26.6 % uploaded (15728640 - increasing chunk size to 16384 KB - memory usage: 19.1 / 66)
+0175.111 (0) Googledrive chunked upload: 55 % uploaded (32505856 - increasing chunk size to 32768 KB - memory usage: 19.1 / 66)
+0178.173 (0) Googledrive chunked upload: 100 % uploaded (32505856)
+0178.192 (0) Google Drive: OK: Archive backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz uploaded in 7.97 seconds
+0178.198 (0) Recording as successfully uploaded: backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz
+0178.222 (0) Deleting local file: backup_2026-07-15-1346_Zealver_1a7f3a011304-db.gz: OK
+0178.234 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=5, retain_db=5
+0178.242 (0) Number of backup sets in history: 7; groups (db): 1
+0178.248 (0) Examining (for databases) backup set with group_id=0, nonce=1a7f3a011304, datestamp=1784103385 (Jul 15 2026 08:16:25)
+0178.253 (0) This backup set is the backup set just made, so will not be deleted.
+0178.253 (0) Examining (for databases) backup set with group_id=0, nonce=ae9a761df25e, datestamp=1783498779 (Jul 08 2026 08:19:39)
+0178.253 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0178.259 (0) Examining (for databases) backup set with group_id=0, nonce=fc28b7c54462, datestamp=1782893763 (Jul 01 2026 08:16:03)
+0178.259 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0178.259 (0) Examining (for databases) backup set with group_id=0, nonce=558330e43044, datestamp=1782288965 (Jun 24 2026 08:16:05)
+0178.259 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0178.259 (0) Examining (for databases) backup set with group_id=0, nonce=c1f8ec227bdd, datestamp=1781684166 (Jun 17 2026 08:16:06)
+0178.259 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0178.259 (0) Examining (for databases) backup set with group_id=0, nonce=37d87c4b37e7, datestamp=1781079413 (Jun 10 2026 08:16:53)
+0178.259 (0) 1781079413: db: this set includes a database (backup_2026-06-10-1346_Zealver_37d87c4b37e7-db.gz); db count is now 5
+0178.259 (0) 1781079413: db: over retain limit (5); will delete this database
+0180.914 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-db.gz: Deletion successful
+0180.933 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0180.939 (0) Examining (for databases) backup set with group_id=0, nonce=463a21bf7c85, datestamp=1680619611 (Apr 04 2023 14:46:51)
+0180.939 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+0180.939 (0) Number of backup sets in history: 7; groups (files): 1
+0180.945 (0) Examining (for files) backup set with nonce=1a7f3a011304, datestamp=1784103385 (Jul 15 2026 08:16:25)
+0180.945 (0) This backup set is the backup set just made, so will not be deleted.
+0180.950 (0) This backup set is the backup set just made, so will not be deleted.
+0180.950 (0) This backup set is the backup set just made, so will not be deleted.
+0180.950 (0) This backup set is the backup set just made, so will not be deleted.
+0180.950 (0) This backup set is the backup set just made, so will not be deleted.
+0180.950 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0180.956 (0) Examining (for files) backup set with nonce=ae9a761df25e, datestamp=1783498779 (Jul 08 2026 08:19:39)
+0180.956 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0180.956 (0) Examining (for files) backup set with nonce=fc28b7c54462, datestamp=1782893763 (Jul 01 2026 08:16:03)
+0180.956 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0180.956 (0) Examining (for files) backup set with nonce=558330e43044, datestamp=1782288965 (Jun 24 2026 08:16:05)
+0180.956 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0180.956 (0) Examining (for files) backup set with nonce=c1f8ec227bdd, datestamp=1781684166 (Jun 17 2026 08:16:06)
+0180.956 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0180.957 (0) Examining (for files) backup set with nonce=37d87c4b37e7, datestamp=1781079413 (Jun 10 2026 08:16:53)
+0180.957 (0) plugins: over retain limit (5); will delete this file entity
+0180.957 (0) themes: over retain limit (5); will delete this file entity
+0180.957 (0) uploads: over retain limit (5); will delete this file entity
+0180.957 (0) mu-plugins: over retain limit (5); will delete this file entity
+0180.957 (0) others: over retain limit (5); will delete this file entity
+0182.644 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-others.zip: Deletion successful
+0183.452 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-mu-plugins.zip: Deletion successful
+0184.438 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-uploads3.zip: Deletion successful
+0185.305 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-uploads2.zip: Deletion successful
+0185.966 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-uploads.zip: Deletion successful
+0187.728 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-themes.zip: Deletion successful
+0189.000 (0) Google Drive: backup_2026-06-10-1346_Zealver_37d87c4b37e7-plugins.zip: Deletion successful
+0189.019 (0) This backup set is now empty; will remove from history
+0189.025 (0) Deleting log file (log.37d87c4b37e7.txt)
+0189.032 (0) Examining (for files) backup set with nonce=463a21bf7c85, datestamp=1680619611 (Apr 04 2023 14:46:51)
+0189.038 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+0189.038 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+0189.038 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+0189.038 (0) This backup set (1680619611) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+0189.038 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0189.044 (0) Retain: saving new backup history (sets now: 6) and finishing retain operation
+0189.065 (0) Resume backup (1a7f3a011304, 0): finish run
+0189.082 (0) Decremented the semaphore (fd) by 1
+0189.096 (0) Semaphore (fd) unlocked
+0189.103 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0189.126 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-plugins.zip.list.tmp)
+0189.132 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-themes.zip.list.tmp)
+0189.139 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads.zip.list.tmp)
+0189.145 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads2.zip.list.tmp)
+0189.151 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-uploads3.zip.list.tmp)
+0189.157 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-mu-plugins.zip.list.tmp)
+0189.165 (0) Deleting zip manifest (backup_2026-07-15-1346_Zealver_1a7f3a011304-others.zip.list.tmp)
+0189.171 (0) No email will/can be sent - the user has not configured an email address.
+0189.177 (0) The backup succeeded and is now complete

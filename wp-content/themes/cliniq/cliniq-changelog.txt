@@ -1,0 +1,18 @@
+Version 1.0.9 - 30 March 23
+    - Fixed WP 6.2 issue
+Version 1.0.8 - 24 February 23
+    - Improved WooCommerce compatibility
+Version 1.0.7 - 9 September 22
+    - Minor bug fixes
+Version 1.0.6 - 8 September 22
+    - Minor bug fixes
+Version 1.0.5 - 6 September 22
+    - Import plugin update
+Version 1.0.4 - 16 August 22
+    - Fixed WooCommerce columns
+Version 1.0.3 - 27 January 22
+    - Added new Google Fonts
+Version 1.0.2 - 18 January 22
+    - Improved Bold Builder compatibility
+Version 1.0.1 - 7 December 21
+    - Minor bug fixes

@@ -1,0 +1,16 @@
+.vpf-component-toggle-group-buttons {
+	.components-toggle-group-control {
+		width: 100%;
+	}
+}
+
+.vpf-component-toggle-group-control {
+	> .components-base-control > .components-base-control__field {
+		margin-top: -8px;
+		margin-bottom: 0;
+	}
+
+	> .components-panel__body {
+		padding: 0;
+	}
+}
